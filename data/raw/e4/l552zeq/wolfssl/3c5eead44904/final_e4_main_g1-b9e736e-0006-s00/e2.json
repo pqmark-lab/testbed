@@ -1,0 +1,73 @@
+{
+  "run_id": "final_e4_main_g1-b9e736e-0006-s00",
+  "banner": {
+    "board": "l552zeq",
+    "fw": "b9e736ef20fd",
+    "wolfssl": "5.9.4",
+    "crypto": "asm",
+    "cell": "g",
+    "idle": "stop1",
+    "clock_hz": "110000000",
+    "baud": "921600",
+    "mtu": "1400",
+    "heap_capacity": "86736",
+    "stack_paint": "65536",
+    "rto_ms": "1000",
+    "retrans_rn": "3",
+    "throttle": "on",
+    "vdd_mv": "3328"
+  },
+  "footprint": {
+    "flash": 316712,
+    "static_ram": 101676,
+    "flash_by_origin": {
+      "wolfssl": 286027,
+      "e2_client": 25341,
+      "link_harness": 4039,
+      "libc_startup": 3233
+    }
+  },
+  "rows": 20,
+  "flights": 1920,
+  "not_ok": 0,
+  "complete": true,
+  "errors": [],
+  "profile": "leo_broad",
+  "link_seed": "1",
+  "cookie": "on",
+  "tags": "",
+  "server_mode": "per_trial",
+  "link_trials": 20,
+  "link_fault": false,
+  "dropped_trials": [],
+  "clock_hz": 110169886.59442213,
+  "server_margin": {
+    "trials": 20,
+    "min_ms": 800.6,
+    "median_ms": 907.7,
+    "flag_ms": 100.0,
+    "flagged_trials": [],
+    "by_trial_ms": {
+      "0": 14888.6,
+      "1": 812.3,
+      "2": 951.3,
+      "3": 909.7,
+      "4": 839.0,
+      "5": 800.6,
+      "6": 966.3,
+      "7": 905.7,
+      "8": 869.4,
+      "9": 821.5,
+      "10": 984.5,
+      "11": 940.9,
+      "12": 915.1,
+      "13": 870.3,
+      "14": 852.7,
+      "15": 827.4,
+      "16": 801.3,
+      "17": 959.4,
+      "18": 969.8,
+      "19": 946.7
+    }
+  }
+}

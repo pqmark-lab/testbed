@@ -1,0 +1,15 @@
+run,line,kind
+data/raw/e1/pico2/mlkem_native/7da6bd118a94/final_e1_pico2_m33-e4033f6-0007-s00,597,noise
+data/raw/e1/pico2/mlkem_native/7da6bd118a94/final_e1_pico2_m33-e4033f6-0007-s00,598,noise
+data/raw/e1/pico2/pqclean/0586a824fc0d/final_e1_pico2_m33-e4033f6-0003-s00,1011,noise
+data/raw/e1/pico2/pqclean/0586a824fc0d/final_e1_pico2_m33-e4033f6-0003-s00,1013,fields
+data/raw/e1/pico2/pqclean/0586a824fc0d/final_e1_pico2_m33-e4033f6-0003-s00,6118,noise
+data/raw/e1/pico2/pqclean/0586a824fc0d/final_e1_pico2_m33-e4033f6-0003-s00,6119,noise
+data/raw/e1/pico2_rv/mlkem_native/7da6bd118a94/final_e1_pico2_rv-c7fe62e-0005-s00,1246,noise
+data/raw/e1/pico2_rv/mlkem_native/7da6bd118a94/final_e1_pico2_rv-c7fe62e-0005-s00,1248,alg
+data/raw/e1/pico2_rv/mlkem_native/7da6bd118a94/final_e1_pico2_rv-c7fe62e-0006-s00,816,noise
+data/raw/e1/pico2_rv/mlkem_native/7da6bd118a94/final_e1_pico2_rv-c7fe62e-0006-s00,817,fields
+data/raw/e1/pico2_rv/mlkem_native/7da6bd118a94/final_e1_pico2_rv-c7fe62e-0007-s00,462,noise
+data/raw/e1/pico2_rv/mlkem_native/7da6bd118a94/final_e1_pico2_rv-c7fe62e-0007-s00,463,noise
+data/raw/e1/pico2_rv/pqclean/0586a824fc0d/final_e1_pico2_rv-c7fe62e-0001-s00,3474,noise
+data/raw/e1/pico2_rv/pqclean/0586a824fc0d/final_e1_pico2_rv-c7fe62e-0001-s00,3475,noise

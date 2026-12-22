@@ -1,0 +1,5 @@
+emulator: profile nb_iot (continuous), seed 1, trial phase restart, serial<->udp
+profile nb_iot, seed 1: ran 190.858 s, ended by stopped (trial phase restart, 30 trial markers)
+  mcu_to_ground  total    220  forward    208  drop     11  oversize      0  queue full      0  crc drop      1  bytes forwarded 55008
+  ground_to_mcu  total    270  forward    253  drop     17  oversize      0  queue full      0  crc drop      0  bytes forwarded 69418
+log: /home/ground/PQC_testbed/runs/e2_ground/final_e2_main-86b1a06-0043-s00/link.csv (+ link.csv.meta.json, link_trials.csv)

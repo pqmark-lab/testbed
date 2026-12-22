@@ -1,0 +1,4 @@
+trial,event,utc,t_s,pid,rc,note
+0,start,2026-12-02T05:33:00.965+00:00,0.010,560578,,e2_server --cell a --port 48055 --mtu 256 --cookie on --rto-s 1 --seed 2
+0,ready,2026-12-02T05:33:01.004+00:00,0.049,560578,,udp 48055 bound after 0.039 s
+0,stop,2026-12-02T05:36:01.025+00:00,180.070,560578,0,controller exit

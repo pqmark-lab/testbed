@@ -1,0 +1,12 @@
+{
+ "campaign": "final_e1_l552_open",
+ "commit": "07d0f97adb65f6347adb263fea6e1828dcf62104",
+ "file_sha256": "8cf4e0304537d231c31e17cea67fad1a44062ca0ac7a4fe1b7b6ee073dfe588f",
+ "first_trial": 0,
+ "image_sha256": "e6878c56dc0a2a42285d3dcfccf2677599c5568f4f3f47efb12a979174ce1d40",
+ "index": 12,
+ "qualified": true,
+ "run_id": "final_e1_l552_open-07d0f97-0012",
+ "segment": "final_e1_l552_open-07d0f97-0012-s00",
+ "summarise": true
+}

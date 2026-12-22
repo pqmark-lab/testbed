@@ -1,0 +1,128 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-07T14:45:08-05:00",
+  "board": {
+    "name": "Raspberry Pi Pico 2 (Cortex-M33 core)",
+    "mcu": "RP2350A (two Cortex-M33F and two Hazard3 RISC-V cores; core 0 used)",
+    "id": "pico2",
+    "probe": "cmsis-dap",
+    "probe_firmware": "2.0.0",
+    "debugprobe_firmware": "1.0.1",
+    "probe_vid_pid": "2e8a:000c",
+    "probe_serial": "PROBE-1",
+    "chip_id": "0x20004927",
+    "manufacturer": "0x927",
+    "part": "0x0004",
+    "revision": "2"
+  },
+  "clock": {
+    "sysclk_hz": 20000000,
+    "note": "XOSC 12 MHz -> PLL_SYS VCO 1200 MHz (FBDIV 100), POSTDIV 6 x 5 = 40 MHz, clk_sys /2 = 20 MHz; code in SRAM (pico2.ld), clk_peri = clk_sys",
+    "measured_hz": 20000263,
+    "measured_deviation": 1.3150310134601995e-05,
+    "clock_check": {
+      "path": "data/raw/e1/pico2/clockcheck/20261107T181221Z_ref_fwe4033f6525b4/clockcheck.json",
+      "sha256": "67343e6a667f41cdbf694f87fc559ac1369ce2dae48909aaeb470290807d6240",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 20204879.28619363,
+          "max_residual_s": 0.12599088692171675,
+          "span_s": 8.809195874,
+          "accepted": false
+        },
+        {
+          "attempt": 2,
+          "measured_hz": 20000263.00620269,
+          "max_residual_s": 0.00019432969445710226,
+          "span_s": 8.999872836,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "mlkem_native_c": "mlkem-native src/fips202/keccakf1600.c: portable C KeccakF1600 (same Van Keer 'simple' permutation as PQClean), stack contexts, x4 API as 4 sequential permutations"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0+dev-gacff23f (2026-09-05-14:14)",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "e4033f6525b4885d46c599211b337805c1c07bc7",
+    "dirty": false
+  },
+  "libs": {
+    "mlkem_native": {
+      "path": "libs/mlkem-native",
+      "commit": "7da6bd118a948b0f029deaf712b5c16c63e37d62",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m33 -mthumb -mfloat-abi=hard -mfpu=fpv5-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; libs -std=gnu99; link nosys.specs (full newlib)",
+  "seed": "1",
+  "iterations": "400",
+  "commands": [
+    "make -C firmware/harness BOARD=pico2 CLOCK=ref STACK_REGION=sram4_7 LIB=mlkem_native ITERATIONS=400 SEED=1 MSG_BYTES=59 UART=ftdi ALGS=ML-KEM-512",
+    "python -m orchestrator.capture --cfg interface/cmsis-dap.cfg --cfg target/rp2350.cfg --image build/harness/pico2-mlkem_native-ml-kem-512-ftdi/harness_pico2.elf --tty /dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-2-if00-port0 --baud 115200 --after '#end,' --until '\\n'"
+  ],
+  "images": {
+    "build/harness/pico2-mlkem_native-ml-kem-512-ftdi/harness_pico2.elf": "6645aa6865bd6674ae5e71cf22fa37415b720ee1f2350b9a7df70f192b5cb603"
+  },
+  "files": {
+    "harness_pico2.elf": "6645aa6865bd6674ae5e71cf22fa37415b720ee1f2350b9a7df70f192b5cb603",
+    "harness_pico2.map": "9bc9d9278e601b81d923647a4e31c30c680e813d0731a16b870171f978aa44ec",
+    "openocd.log": "94e7132e079724b51d9e80e16b103c7eebd13f6537708bfd95ebf8b2754f063b",
+    "segment.json": "8a34f4d1302b21678fea272f3292a7e3d10c3db52d9a637d3bf4405ecc3d39d9",
+    "serial.csv": "c24c6664667f410b27127784ea6c98b6fac5a08c1a85b769776e82449a4d4cfb"
+  },
+  "notes": [
+    "harness LIB=mlkem_native impl=c CLOCK=ref ALGS=ML-KEM-512 UART=ftdi; serial: UART0 GP0/GP1 via FTDI Friend #2 (/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-2-if00-port0), 115200 8N1, text mode",
+    "capture exit status 0"
+  ],
+  "campaign": {
+    "campaign": "final_e1_pico2_m33",
+    "commit": "e4033f6525b4885d46c599211b337805c1c07bc7",
+    "file_sha256": "5640c4b6567cd8b5af8c8feba6346f87d72b05d51e124c4df295dc6284d8d613",
+    "first_trial": 0,
+    "image_sha256": "6645aa6865bd6674ae5e71cf22fa37415b720ee1f2350b9a7df70f192b5cb603",
+    "index": 4,
+    "qualified": true,
+    "run_id": "final_e1_pico2_m33-e4033f6-0004",
+    "segment": "final_e1_pico2_m33-e4033f6-0004-s00",
+    "summarise": true
+  },
+  "algs": [
+    "ML-KEM-512"
+  ],
+  "stack_region": {
+    "region": "sram4_7",
+    "regions": [
+      "sram4_7"
+    ],
+    "stack_reserve": [
+      "0x20040000",
+      "0x20064000"
+    ],
+    "data_bss": [
+      "0x20006488",
+      "0x2000b4e8"
+    ],
+    "data_bss_regions": [
+      "sram0_3"
+    ],
+    "code": [
+      "0x20000000",
+      "0x20006480"
+    ],
+    "code_regions": [
+      "sram0_3"
+    ]
+  }
+}

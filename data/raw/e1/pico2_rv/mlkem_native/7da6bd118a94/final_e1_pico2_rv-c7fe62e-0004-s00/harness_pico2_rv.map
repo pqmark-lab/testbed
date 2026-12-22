@@ -1,0 +1,1102 @@
+Archive member included to satisfy reference by file (symbol)
+
+/home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcmp.o)
+                              /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o (memcmp)
+/home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memset.o)
+                              /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o (memset)
+/home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcpy.o)
+                              /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o (memcpy)
+/home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strlen.o)
+                              /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o (strlen)
+/home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strcmp.o)
+                              /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o (strcmp)
+
+Discarded input sections
+
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .text.kem_keypair_derand
+                0x00000000       0x1c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .text.kem_encaps_derand
+                0x00000000       0x20 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .text.bench_cycext_update
+                0x00000000       0x14 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .text.bench_counter_poll
+                0x00000000        0x2 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .text.bench_counter_name
+                0x00000000        0xa /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .text.bench_counter_now
+                0x00000000       0x12 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000      0x892 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x40 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x22 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x68 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x19 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x3b /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x57 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000      0x372 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x16 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x4a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x58 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000      0x1e5 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .text.bench_rng_current_seed
+                0x00000000        0xe /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .debug_macro   0x00000000      0x892 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .debug_macro   0x00000000       0x40 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000      0x892 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x40 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x22 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x68 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x19 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x5c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x3b /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x57 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000      0x372 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x16 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x4a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x58 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000      0x1e5 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x2e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .text.slip_crc16
+                0x00000000       0xc8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .text.slip_decoder_init
+                0x00000000       0x1a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .text.slip_decode_byte
+                0x00000000      0x16a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_macro   0x00000000      0x892 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_macro   0x00000000       0x40 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_macro   0x00000000       0x2e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_macro   0x00000000      0x892 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_macro   0x00000000       0x40 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_macro   0x00000000       0x2e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_macro   0x00000000      0x892 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_macro   0x00000000       0x40 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_macro   0x00000000       0x28 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_macro   0x00000000       0x2e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_macro   0x00000000       0x40 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .text.bench_platform_temp_c10
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x00000000      0x87a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x00000000       0x40 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlk_keccak_absorb_once.constprop.0
+                0x00000000      0x196 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_compress_d5
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_compress_d11
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_decompress_d5
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_decompress_d11
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_tobytes
+                0x00000000       0x2e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_frombytes
+                0x00000000       0x36 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_frommsg
+                0x00000000       0xd4 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_tomsg
+                0x00000000       0xba /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_tomont
+                0x00000000       0x3e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_reduce
+                0x00000000       0x4e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_add
+                0x00000000       0x1c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_sub
+                0x00000000       0x1c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_mulcache_compute
+                0x00000000       0x70 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_ntt
+                0x00000000       0xc8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_invntt_tomont
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_polyvec_compress_du
+                0x00000000       0x36 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_polyvec_decompress_du
+                0x00000000       0x36 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_polyvec_tobytes
+                0x00000000       0x4a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_polyvec_frombytes
+                0x00000000       0x56 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_polyvec_ntt
+                0x00000000       0xda /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_polyvec_invntt_tomont
+                0x00000000       0x2c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_polyvec_basemul_acc_montgomery_cached
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_polyvec_mulcache_compute
+                0x00000000       0x86 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_polyvec_reduce
+                0x00000000       0x62 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_polyvec_add
+                0x00000000       0x36 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_polyvec_tomont
+                0x00000000       0x52 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_poly_rej_uniform
+                0x00000000      0x1b8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_shake128_absorb_once
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_shake128_squeezeblocks
+                0x00000000       0x84 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_shake128_init
+                0x00000000        0x2 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_shake128_release
+                0x00000000       0x1e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_shake256
+                0x00000000      0x102 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_sha3_256
+                0x00000000       0x7c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_gen_matrix
+                0x00000000      0x16a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_keypair_derand
+                0x00000000       0xda /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_shake128x4_squeezeblocks
+                0x00000000      0x1c6 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_shake128x4_init
+                0x00000000        0x2 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_shake128x4_release
+                0x00000000       0x1e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_shake256x4
+                0x00000000      0x37c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_keccakf1600_extract_bytes
+                0x00000000       0xa6 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_keccakf1600_xor_bytes
+                0x00000000       0xca /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_keccakf1600x4_extract_bytes
+                0x00000000      0x290 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_keccakf1600x4_xor_bytes
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_keccakf1600x4_permute
+                0x00000000       0x3a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_keccakf1600_permute
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x11 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x22 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x68 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x19 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x3b /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x57 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000      0x372 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x16 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x4a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x58 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000      0x1e5 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text          0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcmp.o)
+ .data          0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcmp.o)
+ .bss           0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcmp.o)
+ .data          0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memset.o)
+ .text          0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcpy.o)
+ .data          0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcpy.o)
+ .bss           0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcpy.o)
+ .text          0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strlen.o)
+ .data          0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strlen.o)
+ .bss           0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strlen.o)
+ .data          0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strcmp.o)
+ .bss           0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strcmp.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x10000000         0x00400000         xr
+RAM              0x20000000         0x00080000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00000001                        _stack_sram4_7 = 0x1
+LOAD /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+LOAD /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+LOAD /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+LOAD /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+LOAD /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+LOAD /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+LOAD /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+LOAD /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+LOAD /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+LOAD /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+LOAD /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/libgcc.a
+START GROUP
+LOAD /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a
+END GROUP
+LOAD /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/libgcc.a
+START GROUP
+LOAD /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/libgcc.a
+LOAD /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a
+LOAD /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libnosys.a
+END GROUP
+                0x00024000                        _min_stack = DEFINED (_min_stack_bytes)?_min_stack_bytes:0x24000
+                0x20040000                        _stack_origin = DEFINED (_stack_sram4_7)?0x20040000:ORIGIN (RAM)
+                0x20064000                        _estack = (_stack_origin + _min_stack)
+                0x20000000                        _code_origin = DEFINED (_code_sram4_7)?DEFINED (_stack_sram4_7)?_estack:0x20040000:DEFINED (_stack_sram4_7)?ORIGIN (RAM):_estack
+
+.boot           0x10000000       0xf0
+ *(.vectors)
+ *(.embedded_block)
+ .embedded_block
+                0x10000000       0x20 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+                0x10000000                embedded_block
+ *(.boot*)
+ .boot          0x10000020       0xce /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+                0x10000020                reset_handler
+                0x100000dc                crt_c
+                0x100000f0                        . = ALIGN (0x4)
+ *fill*         0x100000ee        0x2 
+
+.stack          0x20040000    0x24000
+                0x20064000                        . = (. + _min_stack)
+ *fill*         0x20040000    0x24000 
+
+.text           0x20000000     0x6fe8 load address 0x100000f0
+                0x20000000                        _stext = .
+ *(.text*)
+ .text.crypto_adapter_trailer
+                0x20000000        0x2 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                0x20000000                crypto_adapter_trailer
+ .text.crypto_find
+                0x20000002       0x58 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                0x20000002                crypto_find
+ .text.kem_keypair
+                0x2000005a       0x18 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                0x2000005a                kem_keypair
+ .text.kem_encaps
+                0x20000072       0x1c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                0x20000072                kem_encaps
+ .text.kem_decaps
+                0x2000008e       0x1c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                0x2000008e                kem_decaps
+ .text.sig_keypair
+                0x200000aa       0x18 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                0x200000aa                sig_keypair
+ .text.sig_sign
+                0x200000c2       0x4c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                0x200000c2                sig_sign
+ .text.sig_verify
+                0x2000010e       0x26 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                0x2000010e                sig_verify
+ .text.sig_mu   0x20000134       0x20 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                0x20000134                sig_mu
+ .text.sig_sign_mu
+                0x20000154       0x4a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                0x20000154                sig_sign_mu
+ .text.stack_paint
+                0x2000019e       0x26 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .text.field_str
+                0x200001c4       0xdc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .text.bench_init
+                0x200002a0        0x2 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                0x200002a0                bench_init
+ .text.bench_measure
+                0x200002a2       0xdc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                0x200002a2                bench_measure
+ .text.bench_csv_header
+                0x2000037e        0xa /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                0x2000037e                bench_csv_header
+ .text.bench_format_csv
+                0x20000388      0x926 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                0x20000388                bench_format_csv
+ .text.bench_set_output
+                0x20000cae        0xa /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                0x20000cae                bench_set_output
+ .text.bench_emit_line
+                0x20000cb8       0x68 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                0x20000cb8                bench_emit_line
+ .text.bench_emit
+                0x20000d20       0x78 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                0x20000d20                bench_emit
+ .text.bench_rng_seed
+                0x20000d98      0x24e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+                0x20000d98                bench_rng_seed
+ .text.bench_rng_save
+                0x20000fe6       0x4e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+                0x20000fe6                bench_rng_save
+ .text.bench_rng_restore
+                0x20001034       0x56 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+                0x20001034                bench_rng_restore
+ .text.randombytes
+                0x2000108a      0x170 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+                0x2000108a                randombytes
+ .text.op_kem_decaps_bad
+                0x200011fa       0x1e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .text.op_kem_decaps
+                0x20001218       0x1e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .text.op_kem_encaps
+                0x20001236       0x1e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .text.op_kem_keypair
+                0x20001254       0x16 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .text.op_sig_verify
+                0x2000126a       0x22 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .text.op_sig_sign_mu
+                0x2000128c       0x1e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .text.op_sig_sign
+                0x200012aa       0x24 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .text.op_sig_keypair
+                0x200012ce       0x16 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .text.bench_suite_run
+                0x200012e4      0x668 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+                0x200012e4                bench_suite_run
+ .text.slip_encode
+                0x2000194c      0x1ea /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+                0x2000194c                slip_encode
+ .text.startup.main
+                0x20001b36      0x5ec /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+                0x20001b36                main
+ .text.bench_platform_init
+                0x20002122      0x13c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+                0x20002122                bench_platform_init
+ .text.bench_platform_trigger
+                0x2000225e       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+                0x2000225e                bench_platform_trigger
+ .text.bench_platform_write
+                0x2000226e       0x32 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+                0x2000226e                bench_platform_write
+ .text.bench_platform_board
+                0x200022a0        0xa /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+                0x200022a0                bench_platform_board
+ .text.bench_platform_vdd_mv
+                0x200022aa       0x16 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+                0x200022aa                bench_platform_vdd_mv
+ .text.mlk_poly_compress_d5_c
+                0x200022c0       0xd2 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlk_poly_compress_d11_c
+                0x20002392      0x190 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlk_poly_decompress_d5_c
+                0x20002522      0x132 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlk_poly_decompress_d11_c
+                0x20002654      0x186 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlk_poly_invntt_tomont_c
+                0x200027da      0x124 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlk_polyvec_basemul_acc_montgomery_cached_c
+                0x200028fe      0x126 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlk_keccakf1600x4_xor_bytes_c
+                0x20002a24      0x326 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlk_keccakf1600_permute_c
+                0x20002d4a     0x10d4 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlk_keccak_absorb_once.constprop.1
+                0x20003e1e      0x198 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlk_keccakf1600x4_xor_bytes_c.constprop.0
+                0x20003fb6       0x4c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlk_keccak_absorb_once_x4.constprop.0
+                0x20004002      0x266 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .text.mlkem1024_indcpa_dec
+                0x20004268      0x394 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x20004268                mlkem1024_indcpa_dec
+ .text.mlkem1024_check_pk
+                0x200045fc      0x1d6 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x200045fc                mlkem1024_check_pk
+ .text.mlkem1024_check_sk
+                0x200047d2      0x17c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x200047d2                mlkem1024_check_sk
+ .text.mlkem1024_poly_cbd2
+                0x2000494e      0x102 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x2000494e                mlkem1024_poly_cbd2
+ .text.mlkem1024_poly_getnoise_eta2
+                0x20004a50       0xa2 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x20004a50                mlkem1024_poly_getnoise_eta2
+ .text.mlkem1024_poly_getnoise_eta1_4x
+                0x20004af2      0x208 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x20004af2                mlkem1024_poly_getnoise_eta1_4x
+ .text.mlkem1024_sha3_512
+                0x20004cfa      0x2fc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x20004cfa                mlkem1024_sha3_512
+ .text.mlkem1024_shake128x4_absorb_once
+                0x20004ff6      0x274 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x20004ff6                mlkem1024_shake128x4_absorb_once
+ .text.mlkem1024_poly_rej_uniform_x4
+                0x2000526a      0x5a2 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x2000526a                mlkem1024_poly_rej_uniform_x4
+ .text.mlkem1024_indcpa_enc
+                0x2000580c      0x610 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x2000580c                mlkem1024_indcpa_enc
+ .text.mlkem1024_enc_derand
+                0x20005e1c       0xfc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x20005e1c                mlkem1024_enc_derand
+ .text.mlkem1024_enc
+                0x20005f18       0x4c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x20005f18                mlkem1024_enc
+ .text.mlkem1024_dec
+                0x20005f64      0x218 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x20005f64                mlkem1024_dec
+ .text.mlkem1024_indcpa_keypair_derand
+                0x2000617c      0x5f8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x2000617c                mlkem1024_indcpa_keypair_derand
+ .text.mlkem1024_keypair
+                0x20006774       0xfe /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                0x20006774                mlkem1024_keypair
+ .text.memcmp   0x20006872       0x48 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcmp.o)
+                0x20006872                memcmp
+ .text          0x200068ba       0xa8 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memset.o)
+                0x200068ba                memset
+ .text.memcpy   0x20006962       0xe8 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcpy.o)
+                0x20006962                memcpy
+ .text.strlen   0x20006a4a       0x64 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strlen.o)
+                0x20006a4a                strlen
+ .text          0x20006aae      0x11e /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strcmp.o)
+                0x20006aae                strcmp
+ *(.rodata*)
+ *fill*         0x20006bcc        0x0 
+ .rodata.field_str.str1.4
+                0x20006bcc       0xe5 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                                  0x6 (size before relaxing)
+ .rodata.bench_measure.str1.4
+                0x20006cb1        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                                 0x1c (size before relaxing)
+ .rodata.bench_format_csv.str1.4
+                0x20006cb1        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                                  0xd (size before relaxing)
+ .rodata.bench_emit_line.str1.4
+                0x20006cb1        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                                  0x2 (size before relaxing)
+ *fill*         0x20006cb1        0x3 
+ .rodata.digits.1
+                0x20006cb4       0x11 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ *fill*         0x20006cc5        0x3 
+ .rodata.header
+                0x20006cc8       0xbb /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ *fill*         0x20006d83        0x1 
+ .rodata.counter_name
+                0x20006d84        0xd /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .rodata.bench_suite_run.str1.4
+                0x20006d91        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+                                 0x7d (size before relaxing)
+ .rodata.str1.4
+                0x20006d91        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+                                 0x2e (size before relaxing)
+ *fill*         0x20006d91        0x3 
+ .rodata.crypto_adapter
+                0x20006d94       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+                0x20006d94                crypto_adapter
+ .rodata.ml_kem
+                0x20006da4       0x4c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .rodata.main.str1.4
+                0x20006df0        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+                                  0x6 (size before relaxing)
+ .rodata.str1.4
+                0x20006df0        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+                                  0xc (size before relaxing)
+ .rodata.bench_platform_board.str1.4
+                0x20006df0        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+                                  0x9 (size before relaxing)
+ .rodata.mlk_KeccakF_RoundConstants
+                0x20006df0       0xc0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ *fill*         0x20006eb0       0x10 
+ .rodata.mlk_zetas
+                0x20006ec0      0x100 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ *(.srodata*)
+ .srodata.cst8  0x20006fc0       0x20 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .srodata.algs  0x20006fe0        0x4 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .srodata.algs.0
+                0x20006fe4        0x4 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+                0x20006fe8                        . = ALIGN (0x4)
+                0x20006fe8                        _etext = .
+                0x100000f0                        _stext_lma = LOADADDR (.text)
+
+.rela.dyn       0x20006fe8        0x0 load address 0x100070d8
+ .rela.boot     0x20006fe8        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .rela.embedded_block
+                0x20006fe8        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+
+.ARM.exidx
+ *(.ARM.exidx*)
+                0x100070d8                        _sidata = LOADADDR (.data)
+
+.data           0x20006fe8        0x0 load address 0x100070d8
+                0x20006fe8                        . = ALIGN (0x4)
+                0x20006fe8                        _sdata = .
+ *(.data*)
+ *(.sdata*)
+                0x20006fe8                        . = ALIGN (0x4)
+                0x20006fe8                        _edata = .
+                0x200077e8                        __global_pointer$ = (_sdata + 0x800)
+
+.bss            0x20006fe8     0x5060 load address 0x100070d8
+                0x20006fe8                        . = ALIGN (0x4)
+                0x20006fe8                        _sbss = .
+ *(.sbss*)
+ .sbss.output_mode
+                0x20006fe8        0x4 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ *fill*         0x20006fec        0x4 
+ .sbss.current_seed
+                0x20006ff0        0x8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ *(.bss*)
+ .bss.frame.0   0x20006ff8      0x406 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ *fill*         0x200073fe        0x2 
+ .bss.s         0x20007400       0x20 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .bss.mu        0x20007420       0x40 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .bss.sig_mu_out
+                0x20007460     0x1213 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ *fill*         0x20008673        0x1 
+ .bss.msg       0x20008674      0x400 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .bss.sig       0x20008a74     0x1213 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ *fill*         0x20009c87        0x1 
+ .bss.ss_bad    0x20009c88       0x20 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .bss.ss_dec    0x20009ca8       0x20 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .bss.ss_enc    0x20009cc8       0x20 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .bss.ct        0x20009ce8      0x620 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .bss.sk        0x2000a308     0x1320 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .bss.pk        0x2000b628      0xa20 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ *(COMMON)
+                0x2000c048                        . = ALIGN (0x4)
+                0x2000c048                        _ebss = .
+                0x2000c048                        end = _ebss
+                0x20040000                        _heap_limit = (DEFINED (_stack_sram4_7) && ! (DEFINED (_code_sram4_7)))?0x20040000:(ORIGIN (RAM) + LENGTH (RAM))
+                0x00000001                        ASSERT ((ADDR (.boot) == ORIGIN (FLASH)), pico2.ld: the vectors and IMAGE_DEF block must start the flash image)
+                0x00000001                        ASSERT (((embedded_block - ORIGIN (FLASH)) < 0x1000), pico2.ld: the IMAGE_DEF block must be in the first 4 kB of flash)
+                0x00000001                        ASSERT ((DEFINED (_stack_sram4_7) || (_estack <= 0x20040000)), pico2.ld: the stack reserve exceeds SRAM0-3 (256 kB))
+                0x00000001                        ASSERT ((! (DEFINED (_stack_sram4_7)) || (_estack <= 0x20080000)), pico2.ld: the stack reserve exceeds SRAM4-7 (256 kB))
+                0x00000001                        ASSERT (((! (DEFINED (_stack_sram4_7)) || DEFINED (_code_sram4_7)) || (_ebss <= 0x20040000)), pico2.ld (stack sram4_7): code, data and .bss overflow SRAM0-3)
+                0x00000001                        ASSERT ((! (DEFINED (_code_sram4_7)) || ((_stext >= 0x20040000) && (_ebss <= 0x20080000))), pico2.ld (code sram4_7): code, data and .bss outside SRAM4-7)
+                0x00000001                        ASSERT ((_ebss <= (ORIGIN (RAM) + LENGTH (RAM))), pico2.ld: code, data and .bss overflow SRAM0-7)
+OUTPUT(/home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness_pico2_rv.elf elf32-littleriscv)
+
+.debug_info     0x00000000    0x1294b
+ .debug_info    0x00000000      0xa26 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_info    0x00000a26     0x12f8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_info    0x00001d1e      0x344 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .debug_info    0x00002062     0x16b8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_info    0x0000371a      0x4f6 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_info    0x00003c10      0x3de /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_info    0x00003fee      0x451 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_info    0x0000443f      0x18c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_info    0x000045cb      0x300 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_info    0x000048cb     0xe080 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+
+.debug_abbrev   0x00000000     0x1a49
+ .debug_abbrev  0x00000000      0x162 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_abbrev  0x00000162      0x4d1 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_abbrev  0x00000633      0x1f0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .debug_abbrev  0x00000823      0x31c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_abbrev  0x00000b3f      0x1da /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_abbrev  0x00000d19      0x10f /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_abbrev  0x00000e28      0x21f /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_abbrev  0x00001047      0x107 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_abbrev  0x0000114e      0x1cc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_abbrev  0x0000131a      0x72f /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+
+.debug_loclists
+                0x00000000    0x125ff
+ .debug_loclists
+                0x00000000      0x856 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_loclists
+                0x00000856     0x12ac /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_loclists
+                0x00001b02      0x363 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .debug_loclists
+                0x00001e65      0x798 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_loclists
+                0x000025fd      0x8bc /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_loclists
+                0x00002eb9      0xdcd /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_loclists
+                0x00003c86       0x3b /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_loclists
+                0x00003cc1       0x95 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_loclists
+                0x00003d56     0xe8a9 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+
+.debug_aranges  0x00000000      0x4d0
+ .debug_aranges
+                0x00000000       0x78 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_aranges
+                0x00000078       0x80 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_aranges
+                0x000000f8       0x40 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .debug_aranges
+                0x00000138       0x60 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_aranges
+                0x00000198       0x38 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_aranges
+                0x000001d0       0x18 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_aranges
+                0x000001e8       0x20 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_aranges
+                0x00000208       0x28 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_aranges
+                0x00000230       0x48 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_aranges
+                0x00000278      0x258 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+
+.debug_rnglists
+                0x00000000     0x21ee
+ .debug_rnglists
+                0x00000000       0x55 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_rnglists
+                0x00000055      0x168 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_rnglists
+                0x000001bd       0xa3 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .debug_rnglists
+                0x00000260      0x1a1 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_rnglists
+                0x00000401       0xa5 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_rnglists
+                0x000004a6       0x65 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_rnglists
+                0x0000050b       0x1a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_rnglists
+                0x00000525       0x65 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_rnglists
+                0x0000058a     0x1c64 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+
+.debug_macro    0x00000000    0x2a0fb
+ .debug_macro   0x00000000      0x11c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x0000011c      0x892 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x000009ae       0x40 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x000009ee      0x189 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00000b77      0x34e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00000ec5       0x2e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00000ef3       0x22 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00000f15       0x68 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00000f7d       0x19 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00000f96       0x5c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00000ff2       0x3b /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x0000102d       0x34 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00001061       0x57 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x000010b8      0x372 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x0000142a       0x16 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00001440       0x4a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x0000148a       0x34 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x000014be       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x000014ce       0x58 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00001526      0x1e5 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x0000170b       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x0000171b       0x3c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00001757      0x15d /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x000018b4       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x000018c4       0x5c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x00001920       0x2e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_macro   0x0000194e       0x4a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .debug_macro   0x00001998      0x150 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00001ae8       0x28 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_macro   0x00001b10       0x4f /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_macro   0x00001b5f       0x8a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_macro   0x00001be9       0xb8 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_macro   0x00001ca1       0x11 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_macro   0x00001cb2       0xc0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_macro   0x00001d72       0x89 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_macro   0x00001dfb       0x62 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_macro   0x00001e5d      0x87a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_macro   0x000026d7      0x21a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_macro   0x000028f1       0x22 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_macro   0x00002913       0xeb /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x000029fe      0x17f /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x00002b7d      0x226 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x00002da3     0x2f30 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x00005cd3    0x1aae5 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x000207b8     0x4042 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x000247fa      0x27b /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x00024a75      0xbdf /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x00025654     0x2084 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x000276d8      0xf33 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x0002860b      0x1d3 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_macro   0x000287de      0xa13 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x000291f1      0x88c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029a7d       0x5c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029ad9       0x16 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029aef       0xac /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029b9b       0x81 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029c1c       0x94 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029cb0       0x12 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029cc2       0x2e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029cf0       0x3c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029d2c       0x28 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029d54       0x10 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029d64       0x3f /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029da3       0x3c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029ddf       0x97 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029e76       0x1d /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029e93       0x1c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029eaf       0x5a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029f09       0x3a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029f43       0x22 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029f65       0x70 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x00029fd5       0x86 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x0002a05b       0x34 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x0002a08f       0x11 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x0002a0a0       0x2b /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x0002a0cb       0x12 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .debug_macro   0x0002a0dd       0x1e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+
+.debug_line     0x00000000    0x18e27
+ .debug_line    0x00000000      0x681 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_line    0x00000681     0x1a2a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_line    0x000020ab      0x92b /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .debug_line    0x000029d6     0x100d /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_line    0x000039e3      0xf4e /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_line    0x00004931       0x78 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .debug_line    0x000049a9      0xceb /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_line    0x00005694      0x169 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_line    0x000057fd      0x69a /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_line    0x00005e97    0x12f90 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+
+.debug_str      0x00000000   0x1075e0
+ .debug_str     0x00000000   0x1075e0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                               0x6b54 (size before relaxing)
+ .debug_str     0x001075e0        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                               0x6dbb (size before relaxing)
+ .debug_str     0x001075e0        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+                               0x3bc2 (size before relaxing)
+ .debug_str     0x001075e0        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+                               0x6e22 (size before relaxing)
+ .debug_str     0x001075e0        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+                               0x3c6d (size before relaxing)
+ .debug_str     0x001075e0        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+                               0x47c8 (size before relaxing)
+ .debug_str     0x001075e0        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+                               0x3dd2 (size before relaxing)
+ .debug_str     0x001075e0        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+                               0x4bc9 (size before relaxing)
+ .debug_str     0x001075e0        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+                              0xfd649 (size before relaxing)
+ .debug_str     0x001075e0        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                               0xb5d2 (size before relaxing)
+
+.debug_line_str
+                0x00000000      0x8b3
+ .debug_line_str
+                0x00000000      0x8b3 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                                0x2db (size before relaxing)
+ .debug_line_str
+                0x000008b3        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                                0x2de (size before relaxing)
+ .debug_line_str
+                0x000008b3        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+                                0x15c (size before relaxing)
+ .debug_line_str
+                0x000008b3        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+                                0x2fb (size before relaxing)
+ .debug_line_str
+                0x000008b3        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+                                0x14d (size before relaxing)
+ .debug_line_str
+                0x000008b3        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+                                0x1ca (size before relaxing)
+ .debug_line_str
+                0x000008b3        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+                                0x188 (size before relaxing)
+ .debug_line_str
+                0x000008b3        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+                                0x1cf (size before relaxing)
+ .debug_line_str
+                0x000008b3        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+                                0x292 (size before relaxing)
+ .debug_line_str
+                0x000008b3        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                                0x4a2 (size before relaxing)
+
+.comment        0x00000000       0x33
+ .comment       0x00000000       0x33 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcmp.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcpy.o)
+                                 0x34 (size before relaxing)
+ .comment       0x00000033        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strlen.o)
+                                 0x34 (size before relaxing)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcmp.o)
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcpy.o)
+ .note.GNU-stack
+                0x00000000        0x0 /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strlen.o)
+
+.riscv.attributes
+                0x00000000       0x89
+ .riscv.attributes
+                0x00000000       0x85 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .riscv.attributes
+                0x00000085       0x89 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .riscv.attributes
+                0x0000010e       0x85 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .riscv.attributes
+                0x00000193       0x85 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .riscv.attributes
+                0x00000218       0x85 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .riscv.attributes
+                0x0000029d       0x85 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/adapter_mlkem_native.o
+ .riscv.attributes
+                0x00000322       0x85 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .riscv.attributes
+                0x000003a7       0x89 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .riscv.attributes
+                0x00000430       0x85 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .riscv.attributes
+                0x000004b5       0x85 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o
+ .riscv.attributes
+                0x0000053a       0x4e /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcmp.o)
+ .riscv.attributes
+                0x00000588       0x4c /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memset.o)
+ .riscv.attributes
+                0x000005d4       0x4e /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-memcpy.o)
+ .riscv.attributes
+                0x00000622       0x4e /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strlen.o)
+ .riscv.attributes
+                0x00000670       0x4c /home/user/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin/../lib/gcc/riscv-none-elf/15.2.0/../../../../riscv-none-elf/lib/libc.a(libc_a-strcmp.o)
+
+.debug_frame    0x00000000     0x11c0
+ .debug_frame   0x00000000      0x140 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/crypto_iface.o
+ .debug_frame   0x00000140      0x178 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench.o
+ .debug_frame   0x000002b8       0xb0 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_rng.o
+ .debug_frame   0x00000368      0x108 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/bench_suite.o
+ .debug_frame   0x00000470       0x50 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/slip.o
+ .debug_frame   0x000004c0       0x4c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/harness/main_board.o
+ .debug_frame   0x0000050c       0x38 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/startup.o
+ .debug_frame   0x00000544       0x70 /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/board/platform.o
+ .debug_frame   0x000005b4      0xc0c /home/user/PQC_testbed/build/harness/pico2_rv-mlkem_native-ml-kem-1024-ftdi/libs/mlkem-native/mlkem/mlkem_native.c.o

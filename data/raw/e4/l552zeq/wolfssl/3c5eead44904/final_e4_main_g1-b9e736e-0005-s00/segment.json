@@ -1,0 +1,12 @@
+{
+ "campaign": "final_e4_main_g1",
+ "commit": "b9e736ef20fd376e082b82b5fccd1546b4c544e3",
+ "file_sha256": "9de231362234aa093680b790f26c3ba195ec266c22a3377adc683ed2d9f4b5b2",
+ "first_trial": 0,
+ "image_sha256": "e2b089d2ec64fd4baa15a541769746822980a53b82b9cd1486ab544bfd130ff8",
+ "index": 5,
+ "qualified": true,
+ "run_id": "final_e4_main_g1-b9e736e-0005",
+ "segment": "final_e4_main_g1-b9e736e-0005-s00",
+ "summarise": false
+}

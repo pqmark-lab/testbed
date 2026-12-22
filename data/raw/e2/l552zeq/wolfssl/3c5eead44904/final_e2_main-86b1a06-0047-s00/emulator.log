@@ -1,0 +1,6 @@
+emulator: flight_collapse_server: profile nb_iot: a 7992 B flight takes 3197 ms at 20000 bit/s, more than RTO = 2000 ms
+emulator: profile nb_iot (continuous), seed 1, trial phase restart, serial<->udp
+profile nb_iot, seed 1: ran 325.970 s, ended by stopped (trial phase restart, 30 trial markers)
+  mcu_to_ground  total    367  forward    350  drop     16  oversize      0  queue full      0  crc drop      1  bytes forwarded 62947
+  ground_to_mcu  total    922  forward    530  drop     25  oversize      0  queue full    367  crc drop      0  bytes forwarded 399478
+log: /home/ground/PQC_testbed/runs/e2_ground/final_e2_main-86b1a06-0047-s00/link.csv (+ link.csv.meta.json, link_trials.csv)

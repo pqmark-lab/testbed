@@ -1,0 +1,144 @@
+{
+  "samples": 477218624,
+  "power_on_sample": 1116832,
+  "trigger_edges": 40,
+  "trigger_pulses": 20,
+  "trials": 20,
+  "v_supply": 3.327,
+  "v_supply_source": "vrefint",
+  "lost_samples": 0,
+  "clock_log_flags": [
+    {
+      "sample": 9200032,
+      "short": 12161
+    },
+    {
+      "sample": 21599680,
+      "short": 2011
+    },
+    {
+      "sample": 37102112,
+      "short": 3523
+    },
+    {
+      "sample": 39203552,
+      "short": 8627
+    },
+    {
+      "sample": 47402848,
+      "short": 4359
+    },
+    {
+      "sample": 60901440,
+      "short": 8777
+    },
+    {
+      "sample": 66003712,
+      "short": 5734
+    },
+    {
+      "sample": 72299616,
+      "short": 3676
+    },
+    {
+      "sample": 72801280,
+      "short": 2459
+    },
+    {
+      "sample": 101102656,
+      "short": 15438
+    },
+    {
+      "sample": 113502464,
+      "short": 12298
+    },
+    {
+      "sample": 116602368,
+      "short": 2611
+    },
+    {
+      "sample": 138301600,
+      "short": 3188
+    },
+    {
+      "sample": 175601920,
+      "short": 10707
+    },
+    {
+      "sample": 206704992,
+      "short": 6619
+    },
+    {
+      "sample": 236602944,
+      "short": 3264
+    },
+    {
+      "sample": 244905472,
+      "short": 5004
+    },
+    {
+      "sample": 295502080,
+      "short": 7725
+    },
+    {
+      "sample": 302705312,
+      "short": 4127
+    },
+    {
+      "sample": 315202496,
+      "short": 5398
+    },
+    {
+      "sample": 325506496,
+      "short": 4430
+    },
+    {
+      "sample": 388505888,
+      "short": 3165
+    },
+    {
+      "sample": 391605696,
+      "short": 7476
+    },
+    {
+      "sample": 398903872,
+      "short": 6045
+    },
+    {
+      "sample": 412307296,
+      "short": 4283
+    },
+    {
+      "sample": 428108224,
+      "short": 3072
+    },
+    {
+      "sample": 432708384,
+      "short": 5542
+    },
+    {
+      "sample": 436205216,
+      "short": 2905
+    },
+    {
+      "sample": 437905920,
+      "short": 2084
+    },
+    {
+      "sample": 441206784,
+      "short": 8328
+    },
+    {
+      "sample": 452603904,
+      "short": 2383
+    },
+    {
+      "sample": 471204064,
+      "short": 2354
+    }
+  ],
+  "join": "20 pulses joined to 20 trials",
+  "pulse_vs_counter_ms_max": 83.37299999996321,
+  "mean_gap_ma": 3.3854054624073475,
+  "lost_samples_in_pulses": 0
+}

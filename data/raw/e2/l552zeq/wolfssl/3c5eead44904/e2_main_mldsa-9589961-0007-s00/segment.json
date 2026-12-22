@@ -1,0 +1,11 @@
+{
+ "campaign": "e2_main_mldsa",
+ "commit": "95899614214795db331012b0b122ecdfe844868e",
+ "file_sha256": "e0a8049e734acfe112a250e64c3769d62a6dcd85ef2ca8fa3245254eb6cdca08",
+ "first_trial": 0,
+ "image_sha256": "5c960203f617bca535bd3bb864ae506087125d6e8ccc9e0688bf7c3da2ec29c6",
+ "index": 7,
+ "run_id": "e2_main_mldsa-9589961-0007",
+ "segment": "e2_main_mldsa-9589961-0007-s00",
+ "summarise": true
+}

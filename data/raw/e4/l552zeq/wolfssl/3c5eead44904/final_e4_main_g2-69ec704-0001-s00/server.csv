@@ -1,0 +1,61 @@
+trial,event,utc,t_s,pid,rc,note
+0,start,2026-11-11T05:08:13.537+00:00,0.002,65272,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 1 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+0,ready,2026-11-11T05:08:13.544+00:00,0.009,65272,,udp 48049 bound after 0.006 s
+0,stop,2026-11-11T05:12:20.728+00:00,247.193,65272,0,after trial 0 (ok)
+1,start,2026-11-11T05:12:20.729+00:00,247.194,65284,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 2 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+1,ready,2026-11-11T05:12:20.735+00:00,247.201,65284,,udp 48049 bound after 0.006 s
+1,stop,2026-11-11T05:16:23.960+00:00,490.425,65284,0,after trial 1 (ok)
+2,start,2026-11-11T05:16:23.961+00:00,490.426,65291,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 3 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+2,ready,2026-11-11T05:16:23.967+00:00,490.433,65291,,udp 48049 bound after 0.006 s
+2,stop,2026-11-11T05:20:54.630+00:00,761.095,65291,0,after trial 2 (e4_fail)
+3,start,2026-11-11T05:20:54.631+00:00,761.096,65300,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 4 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+3,ready,2026-11-11T05:20:54.637+00:00,761.103,65300,,udp 48049 bound after 0.006 s
+3,stop,2026-11-11T05:25:14.513+00:00,1020.979,65300,0,after trial 3 (e4_fail)
+4,start,2026-11-11T05:25:14.514+00:00,1020.980,65305,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 5 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+4,ready,2026-11-11T05:25:14.521+00:00,1020.986,65305,,udp 48049 bound after 0.006 s
+4,stop,2026-11-11T05:28:00.781+00:00,1187.247,65305,0,after trial 4 (ok)
+5,start,2026-11-11T05:28:00.783+00:00,1187.248,65308,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 6 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+5,ready,2026-11-11T05:28:00.789+00:00,1187.254,65308,,udp 48049 bound after 0.006 s
+5,stop,2026-11-11T05:30:34.843+00:00,1341.309,65308,0,after trial 5 (ok)
+6,start,2026-11-11T05:30:34.844+00:00,1341.310,65310,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 7 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+6,ready,2026-11-11T05:30:34.851+00:00,1341.316,65310,,udp 48049 bound after 0.006 s
+6,stop,2026-11-11T05:35:04.946+00:00,1611.411,65310,0,after trial 6 (e4_fail)
+7,start,2026-11-11T05:35:04.947+00:00,1611.413,65317,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 8 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+7,ready,2026-11-11T05:35:04.954+00:00,1611.419,65317,,udp 48049 bound after 0.006 s
+7,stop,2026-11-11T05:39:35.587+00:00,1882.052,65317,0,after trial 7 (e4_fail)
+8,start,2026-11-11T05:39:35.588+00:00,1882.053,65320,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 9 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+8,ready,2026-11-11T05:39:35.594+00:00,1882.060,65320,,udp 48049 bound after 0.006 s
+8,stop,2026-11-11T05:43:57.449+00:00,2143.914,65320,0,after trial 8 (e4_fail)
+9,start,2026-11-11T05:43:57.450+00:00,2143.916,65327,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 10 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+9,ready,2026-11-11T05:43:57.457+00:00,2143.922,65327,,udp 48049 bound after 0.006 s
+9,stop,2026-11-11T05:48:27.503+00:00,2413.969,65327,0,after trial 9 (e4_fail)
+10,start,2026-11-11T05:48:27.505+00:00,2413.970,65331,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 11 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+10,ready,2026-11-11T05:48:27.511+00:00,2413.977,65331,,udp 48049 bound after 0.006 s
+10,stop,2026-11-11T05:51:43.839+00:00,2610.304,65331,0,after trial 10 (ok)
+11,start,2026-11-11T05:51:43.840+00:00,2610.306,65334,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 12 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+11,ready,2026-11-11T05:51:43.847+00:00,2610.312,65334,,udp 48049 bound after 0.006 s
+11,stop,2026-11-11T05:55:38.660+00:00,2845.126,65334,0,after trial 11 (ok)
+12,start,2026-11-11T05:55:38.661+00:00,2845.127,65343,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 13 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+12,ready,2026-11-11T05:55:38.668+00:00,2845.133,65343,,udp 48049 bound after 0.006 s
+12,stop,2026-11-11T06:00:11.515+00:00,3117.981,65343,0,after trial 12 (e4_fail)
+13,start,2026-11-11T06:00:11.517+00:00,3117.982,65347,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 14 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+13,ready,2026-11-11T06:00:11.523+00:00,3117.989,65347,,udp 48049 bound after 0.006 s
+13,stop,2026-11-11T06:04:40.391+00:00,3386.857,65347,0,after trial 13 (e4_fail)
+14,start,2026-11-11T06:04:40.393+00:00,3386.858,65354,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 15 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+14,ready,2026-11-11T06:04:40.399+00:00,3386.864,65354,,udp 48049 bound after 0.006 s
+14,stop,2026-11-11T06:09:09.476+00:00,3655.942,65354,0,after trial 14 (e4_fail)
+15,start,2026-11-11T06:09:09.478+00:00,3655.943,65358,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 16 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+15,ready,2026-11-11T06:09:09.484+00:00,3655.950,65358,,udp 48049 bound after 0.006 s
+15,stop,2026-11-11T06:13:35.532+00:00,3921.997,65358,0,after trial 15 (e4_fail)
+16,start,2026-11-11T06:13:35.533+00:00,3921.998,65364,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 17 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+16,ready,2026-11-11T06:13:35.539+00:00,3922.005,65364,,udp 48049 bound after 0.006 s
+16,stop,2026-11-11T06:17:29.742+00:00,4156.207,65364,0,after trial 16 (ok)
+17,start,2026-11-11T06:17:29.743+00:00,4156.209,65371,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 18 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+17,ready,2026-11-11T06:17:29.750+00:00,4156.215,65371,,udp 48049 bound after 0.006 s
+17,stop,2026-11-11T06:20:45.274+00:00,4351.740,65371,0,after trial 17 (ok)
+18,start,2026-11-11T06:20:45.275+00:00,4351.741,65373,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 19 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors
+18,ready,2026-11-11T06:20:45.282+00:00,4351.747,65373,,udp 48049 bound after 0.006 s
+18,stop,2026-11-11T06:25:13.143+00:00,4619.609,65373,0,after trial 18 (e4_fail)
+19,start,2026-11-11T06:25:13.145+00:00,4619.610,65382,,e2_server --cell g --port 48049 --mtu 256 --cookie on --rto-s 5 --seed 20 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors --e4-scheme
+19,ready,2026-11-11T06:25:13.151+00:00,4619.617,65382,,udp 48049 bound after 0.006 s
+19,stop,2026-11-11T06:28:20.730+00:00,4807.195,65382,0,after trial 19 (ok)

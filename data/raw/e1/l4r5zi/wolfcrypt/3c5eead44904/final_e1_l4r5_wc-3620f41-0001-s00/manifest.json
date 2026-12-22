@@ -1,0 +1,119 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-08T06:04:02-05:00",
+  "board": {
+    "name": "NUCLEO-L4R5ZI-P",
+    "mcu": "STM32L4R5ZIT6P (Cortex-M4F)",
+    "id": "l4r5zi",
+    "stlink_firmware": "V2J35M26",
+    "stlink_vid_pid": "0483:374B",
+    "target_voltage_v": "3.246689",
+    "dbgmcu_idcode": "0x101f6470",
+    "dev_id": "0x470",
+    "rev_id": "0x101f"
+  },
+  "clock": {
+    "sysclk_hz": 20000000,
+    "note": "HSI16 -> PLL M=1 N=10 R=/8, range 1, 0 WS, I/D-cache + prefetch (pqm4 CLOCK_BENCHMARK)",
+    "measured_hz": 20012083,
+    "measured_deviation": 0.0006041595168717606,
+    "clock_check": {
+      "path": "data/raw/e1/l4r5zi/clockcheck/20261108T094747Z_ref_fw3620f41e9c6b/clockcheck.json",
+      "sha256": "a74e0a4f4a9e6e0f7597958e707cbc54fe561500e2b0965635ab7ad636d45411",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 20012083.190337434,
+          "max_residual_s": 0.0013100436756856258,
+          "span_s": 8.993083664,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "wolfcrypt_generic": "wolfSSL wolfcrypt/src/sha3.c: wolfCrypt's portable C Keccak-f[1600] (BlockSha3), the E2 client's CRYPTO=generic configuration"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "3620f41e9c6baac709ddd4a6822bc2ec88d7c5c8",
+    "dirty": false
+  },
+  "libs": {
+    "wolfcrypt": {
+      "path": "libs/wolfssl",
+      "commit": "3c5eead44904df64e6a5a1f4ebdce377d35a849a",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m4 -mthumb -mfloat-abi=hard -mfpu=fpv4-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; libs -std=gnu99; link nosys.specs (full newlib)",
+  "seed": "1",
+  "iterations": "400",
+  "commands": [
+    "make -C firmware/harness BOARD=l4r5zi CLOCK=ref STACK_REGION=sram1 LIB=wolfcrypt ITERATIONS=400 SEED=1 MSG_BYTES=59 UART=vcp CRYPTO=generic ALGS=ML-KEM-512 ML-KEM-768 ML-KEM-1024 ML-DSA-44 ML-DSA-65 ML-DSA-87",
+    "python -m orchestrator.capture --cfg interface/stlink.cfg --cfg target/stm32l4x.cfg --image build/harness/l4r5zi-wolfcrypt-ml-kem-512+ml-kem-768+ml-kem-1024+ml-dsa-44+ml-dsa-65+ml-dsa-87-generic-stksram1/harness_l4r5zi.elf --tty /dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L4R5-if02 --baud 115200 --after '#end,' --until '\\n'"
+  ],
+  "images": {
+    "build/harness/l4r5zi-wolfcrypt-ml-kem-512+ml-kem-768+ml-kem-1024+ml-dsa-44+ml-dsa-65+ml-dsa-87-generic-stksram1/harness_l4r5zi.elf": "48c27af703af40327388e916a43192e385220fbe27cf303f6627f731a6efab4a"
+  },
+  "files": {
+    "attempts.csv": "427f88be479d2f035bf5efb1bf13d71dadb819240ed84804afc750e4a7e5343c",
+    "attempts.json": "0dcec7ec8bb3b631f0a4641d540231f25c1b3ba57416d3e75b468d29ab256e32",
+    "harness_l4r5zi.elf": "48c27af703af40327388e916a43192e385220fbe27cf303f6627f731a6efab4a",
+    "harness_l4r5zi.map": "3b1bf53bf28ab0d9af60970285d41fc6bd280a53d6228dd429aab4a285f448c7",
+    "openocd.log": "23285bcb756abd310caa1370d4de9acf1655efc69b55c3e53a8fd2a731bba7ce",
+    "segment.json": "f606931828f31ee2df053b26d25bac430ad3bbebd7b61bf9ce9224db3ca3d729",
+    "serial.csv": "9afb9a9d88bdf38717c05b7cb9d9a4279c2397ce27257f48e457a165f5f8fea9"
+  },
+  "notes": [
+    "harness LIB=wolfcrypt impl=wolfcrypt_generic CLOCK=ref ALGS=ML-KEM-512 ML-KEM-768 ML-KEM-1024 ML-DSA-44 ML-DSA-65 ML-DSA-87 UART=vcp; serial: LPUART1 via ST-LINK VCP (/dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L4R5-if02), 115200 8N1, text mode",
+    "capture exit status 0",
+    "e1_attempts exit 0: attempts.csv/attempts.json, ML-DSA signing attempts by host replay, signature digest checked per iteration"
+  ],
+  "campaign": {
+    "campaign": "final_e1_l4r5_wc",
+    "commit": "3620f41e9c6baac709ddd4a6822bc2ec88d7c5c8",
+    "file_sha256": "cbfc19376258dc32724164a774b0b3e5bfda2ed92ee1e741cb8899c294e51655",
+    "first_trial": 0,
+    "image_sha256": "48c27af703af40327388e916a43192e385220fbe27cf303f6627f731a6efab4a",
+    "index": 1,
+    "qualified": true,
+    "run_id": "final_e1_l4r5_wc-3620f41-0001",
+    "segment": "final_e1_l4r5_wc-3620f41-0001-s00",
+    "summarise": true
+  },
+  "algs": [
+    "ML-KEM-512",
+    "ML-KEM-768",
+    "ML-KEM-1024",
+    "ML-DSA-44",
+    "ML-DSA-65",
+    "ML-DSA-87"
+  ],
+  "stack_region": {
+    "region": "sram1",
+    "regions": [
+      "sram1"
+    ],
+    "stack_reserve": [
+      "0x20000000",
+      "0x20002000"
+    ],
+    "data_bss": [
+      "0x20002000",
+      "0x2000782c"
+    ],
+    "data_bss_regions": [
+      "sram1"
+    ]
+  }
+}

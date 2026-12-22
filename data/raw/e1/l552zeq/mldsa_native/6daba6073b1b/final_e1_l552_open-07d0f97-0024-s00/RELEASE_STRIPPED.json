@@ -1,0 +1,13 @@
+{
+  "vendor": null,
+  "rule": "strip (untracked)",
+  "why": "a git-ignored capture (a PPK2 dump, 7 MB to over 700 MB): not in the repository; kept in the private raw archive, its SHA-256 here",
+  "kept": null,
+  "removed": [
+    {
+      "file": "ppk2_raw.bin",
+      "sha256": "f07d566ca4405edf592080fdbb62f67a900496bfba65f25138ecf479ff4536b5",
+      "why": "a git-ignored capture (a PPK2 dump, 7 MB to over 700 MB): not in the repository; kept in the private raw archive, its SHA-256 here"
+    }
+  ]
+}

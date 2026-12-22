@@ -1,0 +1,39 @@
+# E4 rerun (the decision of 2026-11-17, item 1): final_e4_main_g2's leo_narrow phase-240 arm, re-measured after
+# the ground's late-server swap was fixed (b2338e49). The original runs (final_e4_main_g2-69ec704-0000..0004) had 10-16 of
+# 20 trials per scheme start against the previous trial's server (e2.json server_margin; orchestrator/server_late.py).
+# Settings, seeds and order exactly as campaigns/final/final_e4_main_g2.yaml (a frozen copy of e4_main_g2.yaml at
+# 44159d4): cell g, asm, IDLE=stop1, the Pi ground pi4b (FTDI 1 ms), energy recorded, leo_narrow phase 240, RTO 5 s,
+# 20 trials, the last with a corrupted signature; seed_base 1, link_seed 1, so trial k pairs with the original's trial
+# k. Own tag: e4-g2p240-rerun-<date>. The originals stay in data/raw, superseded for this arm in run_validity.csv.
+name: e4_g2p240_rerun
+description: >
+  E4 rerun of final_e4_main_g2's leo_narrow phase-240 arm after the late-server fix (b2338e49): five verifiers, cell g,
+  asm, IDLE=stop1, pi4b, RTO 5 s, 20 trials, the last with a corrupted signature; energy recorded.
+valid_from_commit: b2338e49
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: false
+defaults:
+  e2:
+    crypto: asm
+    cookie: "on"
+    client_rto_ms: 1000
+    server_rto_ms: 1000
+    client_retrans_rn: 3
+    server_retrans_rn: 3
+    mtu: auto
+    baud: 921600
+    server: own
+    allow_rto_collapse: false
+    app_timeout_ms: 30000
+    throttle: "on"
+    energy: true
+    ground: pi4b
+    ground_ftdi_latency_ms: 1   # the ground's FTDI timer, required (the decision of 2026-11-07)
+    idle: stop1
+blocks:
+  - experiment: e2
+    board: l552zeq
+    fixed: {profile: leo_narrow, pass_phase: 240, trials: 20, cell: g, client_rto_ms: 5000, server_rto_ms: 5000}
+    sweep: {e4: [ecdsa, lms, mldsa44, mldsa44_extmu, slhdsa128s]}

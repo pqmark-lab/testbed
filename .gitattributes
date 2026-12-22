@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.pdf binary
+# raw data byte-exact: the manifests hash the files as written
+data/raw/** -text
+# toolchain licence texts verbatim (CRLF in the Arm toolchain's file): SHA-256 recorded in licenses/toolchain/SOURCES.md
+licenses/toolchain/** -text

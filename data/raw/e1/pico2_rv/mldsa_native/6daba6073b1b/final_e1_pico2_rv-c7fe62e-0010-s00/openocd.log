@@ -1,0 +1,51 @@
+Open On-Chip Debugger 0.12.0+dev-gacff23f (2026-09-05-14:14)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : [rp2350.rv0] Hardware thread awareness created
+Info : [rp2350.rv1] Hardware thread awareness created
+ocd_process_reset_inner
+Warn : An adapter speed is not selected in the init scripts. OpenOCD will try to run the adapter at very low speed (100 kHz).
+Warn : To remove this warnings and achieve reasonable communication speed with the target, set "adapter speed" or "jtag_rclk" in the init scripts.
+Info : Using CMSIS-DAPv2 interface with VID:PID=0x2e8a:0x000c, serial=PROBE-1
+Warn : ***
+Warn : *** Old Raspberry Pi Debugprobe firmware detected (1.0.1)
+Warn : *** Using low-performance workaround
+Warn : *** Please update to the latest release at:
+Warn : *** https://github.com/raspberrypi/debugprobe/releases/latest
+Warn : ***
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: Atomic commands supported
+Info : CMSIS-DAP: Test domain timer supported
+Info : CMSIS-DAP: FW Version = 2.0.0
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 0 SWDIO/TMS = 0 TDI = 0 TDO = 0 nTRST = 0 nRESET = 0
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 100 kHz
+Info : SWD DPIDR 0x4c013477 DPv3
+Info : [rp2350.rv0] datacount=1 progbufsize=2
+Info : [rp2350.rv0] Disabling abstract command reads from CSRs.
+Info : [rp2350.rv0] Disabling abstract command writes to CSRs.
+Info : [rp2350.rv0] Core 0 could not be made part of halt group 1.
+Info : [rp2350.rv0] Examined RISC-V core
+Info : [rp2350.rv0]  XLEN=32, misa=0x40901105
+Info : [rp2350.rv0] Examination succeed
+Info : [rp2350.rv1] datacount=1 progbufsize=2
+Info : [rp2350.rv1] Disabling abstract command reads from CSRs.
+Info : [rp2350.rv1] Disabling abstract command writes to CSRs.
+Info : [rp2350.rv1] Core 1 could not be made part of halt group 1.
+Info : [rp2350.rv1] Examined RISC-V core
+Info : [rp2350.rv1]  XLEN=32, misa=0x40901105
+Info : [rp2350.rv1] Examination succeed
+Info : [rp2350.rv0] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+Info : RP2350 rev 2, QSPI Flash win w25q32fv/jv id = 0x1640ef size = 4096 KiB in 1024 sectors
+Info : RP2xxx ROM API function FC @ 7d6a
+** Programming Started **
+Info : Padding image section 1 at 0x10008cc0 with 64 bytes (bank write end alignment)
+Warn : Adding extra erase range, 0x10008d00 .. 0x10008fff
+** Programming Finished **
+** Verify Started **
+** Verified OK **
+** Resetting Target **
+shutdown command invoked

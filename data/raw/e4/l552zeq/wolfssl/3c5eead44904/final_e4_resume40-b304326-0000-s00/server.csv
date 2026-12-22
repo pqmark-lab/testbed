@@ -1,0 +1,31 @@
+trial,event,utc,t_s,pid,rc,note
+0,start,2026-11-11T11:35:38.520+00:00,0.002,68954,,e2_server --cell g --port 57637 --mtu 256 --cookie on --rto-s 5 --seed 1 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors --e4-scheme ecdsa
+0,ready,2026-11-11T11:35:38.527+00:00,0.009,68954,,udp 57637 bound after 0.006 s
+0,stop,2026-11-11T11:39:40.079+00:00,241.561,68954,0,after trial 0 (ok)
+1,start,2026-11-11T11:39:40.081+00:00,241.562,68965,,e2_server --cell g --port 57637 --mtu 256 --cookie on --rto-s 5 --seed 2 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors --e4-scheme ecdsa
+1,ready,2026-11-11T11:39:40.087+00:00,241.568,68965,,udp 57637 bound after 0.006 s
+1,stop,2026-11-11T11:43:16.257+00:00,457.738,68965,0,after trial 1 (ok)
+2,start,2026-11-11T11:43:16.258+00:00,457.739,68971,,e2_server --cell g --port 57637 --mtu 256 --cookie on --rto-s 5 --seed 3 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors --e4-scheme ecdsa
+2,ready,2026-11-11T11:43:16.264+00:00,457.746,68971,,udp 57637 bound after 0.006 s
+2,stop,2026-11-11T11:49:59.562+00:00,861.043,68971,0,after trial 2 (ok)
+3,start,2026-11-11T11:49:59.563+00:00,861.044,68977,,e2_server --cell g --port 57637 --mtu 256 --cookie on --rto-s 5 --seed 4 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors --e4-scheme ecdsa
+3,ready,2026-11-11T11:49:59.569+00:00,861.050,68977,,udp 57637 bound after 0.006 s
+3,stop,2026-11-11T11:55:20.491+00:00,1181.973,68977,0,after trial 3 (ok)
+4,start,2026-11-11T11:55:20.493+00:00,1181.974,68982,,e2_server --cell g --port 57637 --mtu 256 --cookie on --rto-s 5 --seed 5 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors --e4-scheme ecdsa
+4,ready,2026-11-11T11:55:20.499+00:00,1181.980,68982,,udp 57637 bound after 0.006 s
+4,stop,2026-11-11T11:57:55.959+00:00,1337.440,68982,0,after trial 4 (ok)
+5,start,2026-11-11T11:57:55.960+00:00,1337.442,68986,,e2_server --cell g --port 57637 --mtu 256 --cookie on --rto-s 5 --seed 6 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors --e4-scheme ecdsa
+5,ready,2026-11-11T11:57:55.967+00:00,1337.448,68986,,udp 57637 bound after 0.006 s
+5,stop,2026-11-11T12:00:27.416+00:00,1488.897,68986,0,after trial 5 (ok)
+6,start,2026-11-11T12:00:27.417+00:00,1488.899,68988,,e2_server --cell g --port 57637 --mtu 256 --cookie on --rto-s 5 --seed 7 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors --e4-scheme ecdsa
+6,ready,2026-11-11T12:00:27.424+00:00,1488.905,68988,,udp 57637 bound after 0.006 s
+6,stop,2026-11-11T12:06:27.631+00:00,1849.112,68988,0,after trial 6 (ok)
+7,start,2026-11-11T12:06:27.632+00:00,1849.113,68992,,e2_server --cell g --port 57637 --mtu 256 --cookie on --rto-s 5 --seed 8 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors --e4-scheme ecdsa
+7,ready,2026-11-11T12:06:27.638+00:00,1849.120,68992,,udp 57637 bound after 0.006 s
+7,stop,2026-11-11T12:12:32.260+00:00,2213.741,68992,0,after trial 7 (ok)
+8,start,2026-11-11T12:12:32.261+00:00,2213.742,68997,,e2_server --cell g --port 57637 --mtu 256 --cookie on --rto-s 5 --seed 9 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors --e4-scheme ecdsa
+8,ready,2026-11-11T12:12:32.267+00:00,2213.749,68997,,udp 57637 bound after 0.006 s
+8,stop,2026-11-11T12:19:06.144+00:00,2607.625,68997,0,after trial 8 (ok)
+9,start,2026-11-11T12:19:06.145+00:00,2607.626,69010,,e2_server --cell g --port 57637 --mtu 256 --cookie on --rto-s 5 --seed 10 --certs /home/ground/PQC_testbed/data/certs/test --e4-dir /home/ground/PQC_testbed/ground/e4_vectors --e4-scheme ecdsa --e4-corrupt
+9,ready,2026-11-11T12:19:06.151+00:00,2607.633,69010,,udp 57637 bound after 0.006 s
+9,stop,2026-11-11T12:22:59.749+00:00,2841.230,69010,0,after trial 9 (ok)

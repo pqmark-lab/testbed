@@ -1,0 +1,68 @@
+# FINAL MATRIX, DRAFT (2026-11-05, the decision; reviewed before any run, the runner refuses a draft):
+# Reviewed 2026-11-05 17:07Z: window 3 for every cell; 100 trials on leo_narrow and ideal, 30 on leo_broad,
+# ot_serial and nb_iot (pairing by seed with the source runs holds for any n <= the source's); idle busy.
+# E2: cells a-h x ideal / leo_broad / ot_serial / nb_iot / leo_narrow, as e2_main, under today's rules. A frozen copy of campaigns/e2_main.yaml with throttle: "on", ground: pi4b added to its defaults (today's rules); valid_from_commit 44159d4. Source header follows.
+# The main E2 campaign (stage 10b), from e2_full_draft.yaml with the
+# parameters decided: cookie on, window 3 on both sides, CRYPTO=asm,
+# 921600 baud, own ground server, MTU from the profile, 100 trials. The
+# DTLS initial retransmission timeout (both sides) follows the link:
+# 1 s on ideal, leo_broad and ot_serial, 2 s on nb_iot, 5 s on leo_narrow.
+# valid_from_commit: HEAD after stage 10b items 1-3 (clock-check rejection,
+# flaky test, device-watcher test with its link-fault fixes).
+name: final_e2_main
+description: >
+  All eight cells over ideal, leo_broad (pass phases 0, 120, 240 s),
+  leo_narrow (phases 0, 120, 240 s), nb_iot and ot_serial; 100 trials on
+  leo_narrow and ideal, 30 on leo_broad, ot_serial and nb_iot (the
+  review, 2026-11-05); cookie on, window 3, RTO 1 s / 2 s (nb_iot) / 5 s
+  (leo_narrow).
+valid_from_commit: 44159d4
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: true
+defaults:
+  e2:
+    crypto: asm
+    cookie: "on"
+    client_rto_ms: 1000
+    server_rto_ms: 1000
+    client_retrans_rn: 3
+    server_retrans_rn: 3
+    mtu: auto
+    baud: 921600
+    trials: 100
+    server: own
+    allow_rto_collapse: false
+    app_timeout_ms: 30000
+    throttle: "on"
+    ground: pi4b
+    ground_ftdi_latency_ms: 1   # the ground's FTDI timer, required (the decision of 2026-11-07)
+blocks:
+  - experiment: e2              # RTO 1 s, 100 trials
+    board: l552zeq
+    sweep:
+      cell: [a, b, c, d, e, f, g, h]
+      profile: [ideal]
+      pass_phase: [null]        # continuous profile
+  - experiment: e2              # RTO 1 s, 30 trials
+    board: l552zeq
+    fixed: {trials: 30}
+    sweep:
+      cell: [a, b, c, d, e, f, g, h]
+      profile: [leo_broad, ot_serial]
+      pass_phase: [0, 120, 240]   # leo_broad only; ot_serial is continuous: one run each
+  - experiment: e2              # RTO 2 s, 30 trials
+    board: l552zeq
+    fixed: {client_rto_ms: 2000, server_rto_ms: 2000, trials: 30}
+    sweep:
+      cell: [a, b, c, d, e, f, g, h]
+      profile: [nb_iot]
+      pass_phase: [null]        # continuous profile
+  - experiment: e2              # RTO 5 s
+    board: l552zeq
+    fixed: {client_rto_ms: 5000, server_rto_ms: 5000}
+    sweep:
+      cell: [a, b, c, d, e, f, g, h]
+      profile: [leo_narrow]
+      pass_phase: [0, 120, 240]

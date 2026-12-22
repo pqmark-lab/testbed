@@ -1,0 +1,19 @@
+comparison,a,b,metric,n,b_lower,nonzero,sign_p,median_diff,min_diff,max_diff
+"stop1lp (final_e3b_lp) vs wfi (final_e3_main), cell a, ideal",final_e3_main-a842f5f-0000-s00,final_e3b_lp-a858bbb-0000-s00,hs_mj,30,30,30,1.862645149230957e-09,-0.147,-0.1797,-0.1053
+"stop1lp (final_e3b_lp) vs wfi (final_e3_main), cell a, ideal",final_e3_main-a842f5f-0000-s00,final_e3b_lp-a858bbb-0000-s00,hs_ms,30,0,30,1.862645149230957e-09,8.275,6.14,9.66
+"stop1lp (final_e3b_lp) vs wfi (final_e3_main), cell a, ideal",final_e3_main-a842f5f-0000-s00,final_e3b_lp-a858bbb-0000-s00,echo_mj,30,0,30,1.862645149230957e-09,0.0247,0.0039,0.0603
+"stop1lp (final_e3b_lp) vs wfi (final_e3_main), cell a, ideal",final_e3_main-a842f5f-0000-s00,final_e3b_lp-a858bbb-0000-s00,key_update_mj,30,6,30,0.001430906355381012,0.0157,-0.0324,0.1352
+"stop1lp (final_e3b_lp) vs wfi (final_e3_main), cell a, ideal",final_e3_main-a842f5f-0000-s00,final_e3b_lp-a858bbb-0000-s00,key_update_ms,30,0,30,1.862645149230957e-09,2.73,1.36,4.18
+"stop1lp (final_e3b_lp) vs wfi (final_e3_main), cell a, ideal",final_e3_main-a842f5f-0000-s00,final_e3b_lp-a858bbb-0000-s00,idle_mean_ma,30,30,30,1.862645149230957e-09,-5.078,-5.0847,-5.0639
+"stop1lp (final_e3b_lp) vs busy (final_e3_main), cell a, ideal",final_e3_main-a842f5f-0010-s00,final_e3b_lp-a858bbb-0000-s00,hs_mj,30,30,30,1.862645149230957e-09,-0.6117,-0.6963,-0.5702
+"stop1lp (final_e3b_lp) vs busy (final_e3_main), cell a, ideal",final_e3_main-a842f5f-0010-s00,final_e3b_lp-a858bbb-0000-s00,hs_ms,30,0,30,1.862645149230957e-09,8.21,6.86,10.18
+"stop1lp (final_e3b_lp) vs busy (final_e3_main), cell a, ideal",final_e3_main-a842f5f-0010-s00,final_e3b_lp-a858bbb-0000-s00,echo_mj,30,30,30,1.862645149230957e-09,-0.0452,-0.0603,-0.0276
+"stop1lp (final_e3b_lp) vs busy (final_e3_main), cell a, ideal",final_e3_main-a842f5f-0010-s00,final_e3b_lp-a858bbb-0000-s00,key_update_mj,30,30,30,1.862645149230957e-09,-0.0496,-0.0777,-0.0098
+"stop1lp (final_e3b_lp) vs busy (final_e3_main), cell a, ideal",final_e3_main-a842f5f-0010-s00,final_e3b_lp-a858bbb-0000-s00,key_update_ms,30,0,30,1.862645149230957e-09,2.665,1.01,4.06
+"stop1lp (final_e3b_lp) vs busy (final_e3_main), cell a, ideal",final_e3_main-a842f5f-0010-s00,final_e3b_lp-a858bbb-0000-s00,idle_mean_ma,30,30,30,1.862645149230957e-09,-12.1144,-12.1574,-12.0928
+"stop1lp (final_e3b_lp) vs stop1 (final_e3b_main), cell a, ideal",final_e3b_main-6bcabfa-0000-s00,final_e3b_lp-a858bbb-0000-s00,hs_mj,30,0,30,1.862645149230957e-09,0.1979,0.1662,0.2502
+"stop1lp (final_e3b_lp) vs stop1 (final_e3b_main), cell a, ideal",final_e3b_main-6bcabfa-0000-s00,final_e3b_lp-a858bbb-0000-s00,hs_ms,30,0,30,1.862645149230957e-09,8.175,6.26,10.11
+"stop1lp (final_e3b_lp) vs stop1 (final_e3b_main), cell a, ideal",final_e3b_main-6bcabfa-0000-s00,final_e3b_lp-a858bbb-0000-s00,echo_mj,30,0,30,1.862645149230957e-09,0.0444,0.0368,0.0679
+"stop1lp (final_e3b_lp) vs stop1 (final_e3b_main), cell a, ideal",final_e3b_main-6bcabfa-0000-s00,final_e3b_lp-a858bbb-0000-s00,key_update_mj,30,0,30,1.862645149230957e-09,0.0458,0.0292,0.0665
+"stop1lp (final_e3b_lp) vs stop1 (final_e3b_main), cell a, ideal",final_e3b_main-6bcabfa-0000-s00,final_e3b_lp-a858bbb-0000-s00,key_update_ms,30,0,30,1.862645149230957e-09,2.755,1.47,3.92
+"stop1lp (final_e3b_lp) vs stop1 (final_e3b_main), cell a, ideal",final_e3b_main-6bcabfa-0000-s00,final_e3b_lp-a858bbb-0000-s00,idle_mean_ma,30,30,30,1.862645149230957e-09,-0.2382,-0.2438,-0.2347

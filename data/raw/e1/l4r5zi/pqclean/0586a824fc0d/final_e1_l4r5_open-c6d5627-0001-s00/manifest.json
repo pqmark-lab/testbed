@@ -1,0 +1,124 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-08T02:13:06-05:00",
+  "board": {
+    "name": "NUCLEO-L4R5ZI-P",
+    "mcu": "STM32L4R5ZIT6P (Cortex-M4F)",
+    "id": "l4r5zi",
+    "stlink_firmware": "V2J35M26",
+    "stlink_vid_pid": "0483:374B",
+    "target_voltage_v": "3.246689",
+    "dbgmcu_idcode": "0x101f6470",
+    "dev_id": "0x470",
+    "rev_id": "0x101f"
+  },
+  "clock": {
+    "sysclk_hz": 20000000,
+    "note": "HSI16 -> PLL M=1 N=10 R=/8, range 1, 0 WS, I/D-cache + prefetch (pqm4 CLOCK_BENCHMARK)",
+    "measured_hz": 20013338,
+    "measured_deviation": 0.000666901716156465,
+    "clock_check": {
+      "path": "data/raw/e1/l4r5zi/clockcheck/20261108T055802Z_ref_fwc6d56271a2a7/clockcheck.json",
+      "sha256": "72867e5500be25cdcf3fee61a043f0c5206b076e407ebad02c7101c45a83db42",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 20013338.03432313,
+          "max_residual_s": 0.0011013936413173638,
+          "span_s": 8.993588676,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "pqclean_m4keccak": "pqm4 mupq/common/fips202.c + common/keccakf1600.S (Armv7-M assembly, bit-interleaved)"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "c6d56271a2a7988bfb8cdf99d74960e42fa8c58f",
+    "dirty": false
+  },
+  "libs": {
+    "pqclean": {
+      "path": "libs/PQClean",
+      "commit": "0586a824fc0d49df0b6b6e9179d8d15d06d0974f",
+      "dirty": false
+    },
+    "pqm4": {
+      "path": "libs/pqm4",
+      "commit": "5e5cc76d0b072ee7077e58afcbc619a1a67a53b4",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m4 -mthumb -mfloat-abi=hard -mfpu=fpv4-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; libs -std=gnu99; link nosys.specs (full newlib)",
+  "seed": "1",
+  "iterations": "400",
+  "commands": [
+    "make -C firmware/harness BOARD=l4r5zi CLOCK=ref STACK_REGION=sram1 LIB=pqclean ITERATIONS=400 SEED=1 MSG_BYTES=59 UART=vcp FIPS202=pqm4 ALGS=ML-KEM-512 ML-KEM-768 ML-KEM-1024 ML-DSA-44 ML-DSA-65 ML-DSA-87",
+    "python -m orchestrator.capture --cfg interface/stlink.cfg --cfg target/stm32l4x.cfg --image build/harness/l4r5zi-pqclean-pqm4keccak-ml-kem-512+ml-kem-768+ml-kem-1024+ml-dsa-44+ml-dsa-65+ml-dsa-87-stksram1/harness_l4r5zi.elf --tty /dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L4R5-if02 --baud 115200 --after '#end,' --until '\\n'"
+  ],
+  "images": {
+    "build/harness/l4r5zi-pqclean-pqm4keccak-ml-kem-512+ml-kem-768+ml-kem-1024+ml-dsa-44+ml-dsa-65+ml-dsa-87-stksram1/harness_l4r5zi.elf": "0e65dbb47e47d012e7257dbdd24e71fb85fb76853d53a61e1166f29646e9300f"
+  },
+  "files": {
+    "attempts.csv": "427f88be479d2f035bf5efb1bf13d71dadb819240ed84804afc750e4a7e5343c",
+    "attempts.json": "0dcec7ec8bb3b631f0a4641d540231f25c1b3ba57416d3e75b468d29ab256e32",
+    "harness_l4r5zi.elf": "0e65dbb47e47d012e7257dbdd24e71fb85fb76853d53a61e1166f29646e9300f",
+    "harness_l4r5zi.map": "817fe28e75fcb86cc7946bc651e3cc93f35f8e7b22061ac49b811dfcab031d6a",
+    "openocd.log": "bc8033aea6eeba8c36c43e26dbddc581834b4145f58affd6d4522cce6c8236bb",
+    "segment.json": "ba5140766bc483610b4c44642802d33917aa3220bf3959f42b2bd22719d43f71",
+    "serial.csv": "29b7010537ec078cd119582cf567cd962fa5b04adf6853238838a9f6e8def38a"
+  },
+  "notes": [
+    "harness LIB=pqclean impl=pqclean_m4keccak CLOCK=ref ALGS=ML-KEM-512 ML-KEM-768 ML-KEM-1024 ML-DSA-44 ML-DSA-65 ML-DSA-87 UART=vcp; serial: LPUART1 via ST-LINK VCP (/dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L4R5-if02), 115200 8N1, text mode",
+    "capture exit status 0",
+    "e1_attempts exit 0: attempts.csv/attempts.json, ML-DSA signing attempts by host replay, signature digest checked per iteration"
+  ],
+  "campaign": {
+    "campaign": "final_e1_l4r5_open",
+    "commit": "c6d56271a2a7988bfb8cdf99d74960e42fa8c58f",
+    "file_sha256": "708030bc19960d7726a1e2cf9a55bf3407372622655e17bee8e71a9e3770de73",
+    "first_trial": 0,
+    "image_sha256": "0e65dbb47e47d012e7257dbdd24e71fb85fb76853d53a61e1166f29646e9300f",
+    "index": 1,
+    "qualified": false,
+    "run_id": "final_e1_l4r5_open-c6d5627-0001",
+    "segment": "final_e1_l4r5_open-c6d5627-0001-s00",
+    "summarise": true
+  },
+  "algs": [
+    "ML-KEM-512",
+    "ML-KEM-768",
+    "ML-KEM-1024",
+    "ML-DSA-44",
+    "ML-DSA-65",
+    "ML-DSA-87"
+  ],
+  "stack_region": {
+    "region": "sram1",
+    "regions": [
+      "sram1"
+    ],
+    "stack_reserve": [
+      "0x20000000",
+      "0x20024000"
+    ],
+    "data_bss": [
+      "0x20024000",
+      "0x20029060"
+    ],
+    "data_bss_regions": [
+      "sram1"
+    ]
+  }
+}

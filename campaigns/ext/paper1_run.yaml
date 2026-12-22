@@ -1,0 +1,93 @@
+# The dedicated paper-1 run (the decision of 2026-11-11 item B; 100 trials per arm for cell b at phase 240,
+# 2026-11-13; start, 2026-11-16 02:53Z, the maintainer's decision: paper 1 first, submission target 6 December).
+# One commit for every arm, the final campaign's rules (Pi ground pi4b, FTDI 1 ms, own server, cookie on,
+# CRYPTO=asm, 921600 baud, MTU from the profile), and e2_main's seeds (seed_base 1, link_seed 1), so trial k of
+# every arm pairs with trial k of the others and of its October source (orchestrator/e2_pair.py).
+# Tagged extension; it does not enter the final matrix's claim. Own tag: paper1-run-<date>.
+#
+# Arms (B1-B4 here; B5, the host reproductions with stock wolfSSL, runs from scripts/, not the runner):
+#   B1 rate limit off against on, window 3: cells a and b, leo_narrow phases 0 and 240, RTO 5 s both sides (as
+#      e2_main / e2_throttle); 30 trials, cell b at phase 240 100 trials per arm. Sources: e2_main 0048/0050/0051,
+#      e2_main_mldsa 0007; e2_throttle 0000-0003.
+#   B2 acknowledgement window 16 and 255 with the rate limit on (window 3 is B1's), cells a and b, phases 0 and 240;
+#      window 255 with it off, cell b, phases 0 and 240 (as e2_rn255 0000 and e2_main_mldsa 0000). 30 trials.
+#   B3 the lost HelloRetryRequest: cookie off against on, cell a, leo_narrow phase 0, 100 trials each, rate limit on,
+#      window 3, RTO 5 s: the share of handshakes that stall when the HRR is lost, stated as a rate.
+#   B4 RTO 1 s against 5 s, cells a and f, leo_narrow phase 0, 30 trials each (the October runs had 10), rate limit
+#      on, window 3; the 1 s arm needs allow_rto_collapse (its RTO is shorter than one 256 B frame at the horizon).
+name: paper1_run
+description: >
+  The dedicated paper-1 run: rate limit off/on, acknowledgement windows, the lost HelloRetryRequest (cookie off/on)
+  and RTO 1 s against 5 s, on leo_narrow, one commit, paired by trial with e2_main's seeds.
+valid_from_commit: 90a835e5
+seed_base: 1
+link_seed: 1
+summarise: false
+defaults:
+  e2:
+    crypto: asm
+    cookie: "on"
+    client_rto_ms: 5000
+    server_rto_ms: 5000
+    client_retrans_rn: 3
+    server_retrans_rn: 3
+    mtu: auto
+    baud: 921600
+    trials: 30
+    server: own
+    allow_rto_collapse: false
+    app_timeout_ms: 30000
+    profile: leo_narrow
+    throttle: "on"
+    ground: pi4b
+    ground_ftdi_latency_ms: 1
+    tags: paper1_run
+blocks:
+  # B1: rate limit off against on, window 3
+  - experiment: e2
+    board: l552zeq
+    fixed: {throttle: "off"}
+    sweep: {cell: [a], pass_phase: [0, 240]}
+  - experiment: e2
+    board: l552zeq
+    fixed: {throttle: "on"}
+    sweep: {cell: [a], pass_phase: [0, 240]}
+  - experiment: e2
+    board: l552zeq
+    fixed: {throttle: "off", cell: b, pass_phase: 0}
+  - experiment: e2
+    board: l552zeq
+    fixed: {throttle: "on", cell: b, pass_phase: 0}
+  - experiment: e2
+    board: l552zeq
+    fixed: {throttle: "off", cell: b, pass_phase: 240, trials: 100}
+  - experiment: e2
+    board: l552zeq
+    fixed: {throttle: "on", cell: b, pass_phase: 240, trials: 100}
+  # B2: windows 16 and 255, rate limit on; window 255, rate limit off (cell b)
+  - experiment: e2
+    board: l552zeq
+    fixed: {client_retrans_rn: 16, server_retrans_rn: 16}
+    sweep: {cell: [a, b], pass_phase: [0, 240]}
+  - experiment: e2
+    board: l552zeq
+    fixed: {client_retrans_rn: 255, server_retrans_rn: 255}
+    sweep: {cell: [a, b], pass_phase: [0, 240]}
+  - experiment: e2
+    board: l552zeq
+    fixed: {client_retrans_rn: 255, server_retrans_rn: 255, throttle: "off", cell: b}
+    sweep: {pass_phase: [0, 240]}
+  # B3: the lost HelloRetryRequest, cookie off against on
+  - experiment: e2
+    board: l552zeq
+    fixed: {cell: a, pass_phase: 0, trials: 100}
+    sweep: {cookie: ["off", "on"]}
+  # B4: RTO 1 s against 5 s
+  - experiment: e2
+    board: l552zeq
+    fixed: {client_rto_ms: 1000, server_rto_ms: 1000, allow_rto_collapse: true, pass_phase: 0}
+    sweep: {cell: [a, f]}
+  - experiment: e2
+    board: l552zeq
+    fixed: {pass_phase: 0}
+    sweep: {cell: [a, f]}

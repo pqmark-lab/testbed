@@ -1,0 +1,12 @@
+{
+ "campaign": "paper1_run",
+ "commit": "85230a61482f72575b9c99fdcb90c3cd13e9a58b",
+ "file_sha256": "14d101e9917afb895201573b2bd00c9239736062142a0cd12401dbbfc4824467",
+ "first_trial": 0,
+ "image_sha256": "9a277fa73059896ef933ae75cde8132f8a89a9c0a5c6928b1d4d7e4b6ce25860",
+ "index": 0,
+ "qualified": true,
+ "run_id": "paper1_run-85230a6-0000",
+ "segment": "paper1_run-85230a6-0000-s00",
+ "summarise": false
+}

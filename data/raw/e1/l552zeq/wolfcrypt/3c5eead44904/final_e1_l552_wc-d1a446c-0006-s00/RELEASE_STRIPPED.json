@@ -1,0 +1,17 @@
+{
+  "vendor": "wolfcrypt",
+  "rule": "strip (gpl)",
+  "why": "a GPLv3 binary (wolfSSL): rebuild it from the manifest's commit and commands (the export README)",
+  "kept": null,
+  "removed": [
+    {
+      "file": "harness_l552zeq.elf",
+      "sha256": "90e34a237be35ca2f0443f83ed22b04abd50e066a577e48cd1b7c16f76f9f602"
+    },
+    {
+      "file": "ppk2_raw.bin",
+      "sha256": "e6ec14e181bea0e27b2c080b0eb1f413e4ce93b58140d6efc0392b38c8e2093a",
+      "why": "a git-ignored capture (a PPK2 dump, 7 MB to over 700 MB): not in the repository; kept in the private raw archive, its SHA-256 here"
+    }
+  ]
+}

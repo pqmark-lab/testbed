@@ -1,0 +1,39 @@
+# Broadband LEO pass (S/X-band class), 8 minutes horizon to horizon.
+# Rate follows elevation e(t) = sin(pi * t / 480):
+#   rate_bps = 100000 + 900000 e         (100 kbps -> 1 Mbps -> 100 kbps)
+#   delay_ms = 8 - 5 e                   (assumption: same slant-range delay as leo_narrow)
+# Loss is 1 % independent, except one 50 ms burst of 30 % loss at
+# t = 240.000-240.050 s, written as two pairs of breakpoints at the same
+# t_s (a step up and a step down).
+name: leo_broad
+description: 8 min broadband LEO pass, 100 kbps-1 Mbps with elevation, 1 % loss, 50 ms burst of 30 % loss at t = 240 s.
+delay_ms: 8
+rate_bps: 100000
+# Assumption: 1500 bytes (Ethernet-class payload).
+mtu_bytes: 1500
+# Assumption: 64 KiB transmit buffer per direction (radio modem class).
+queue_limit_bytes: 65536
+gilbert_elliott:
+  p_good_to_bad: 0.0
+  p_bad_to_good: 1.0
+  p_loss_good: 0.01
+  p_loss_bad: 0.01
+pass:
+  duration_s: 480
+  breakpoints:
+    - {t_s:   0,     rate_bps:  100000, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 8.0}
+    - {t_s:  40,     rate_bps:  332937, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 6.7}
+    - {t_s:  80,     rate_bps:  550000, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 5.5}
+    - {t_s: 120,     rate_bps:  736396, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 4.5}
+    - {t_s: 160,     rate_bps:  879423, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 3.7}
+    - {t_s: 200,     rate_bps:  969333, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 3.2}
+    - {t_s: 240,     rate_bps: 1000000, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 3.0}
+    - {t_s: 240,     rate_bps: 1000000, p_loss_good: 0.30, p_loss_bad: 0.30, delay_ms: 3.0}
+    - {t_s: 240.050, rate_bps: 1000000, p_loss_good: 0.30, p_loss_bad: 0.30, delay_ms: 3.0}
+    - {t_s: 240.050, rate_bps: 1000000, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 3.0}
+    - {t_s: 280,     rate_bps:  969333, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 3.2}
+    - {t_s: 320,     rate_bps:  879423, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 3.7}
+    - {t_s: 360,     rate_bps:  736396, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 4.5}
+    - {t_s: 400,     rate_bps:  550000, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 5.5}
+    - {t_s: 440,     rate_bps:  332937, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 6.7}
+    - {t_s: 480,     rate_bps:  100000, p_loss_good: 0.01, p_loss_bad: 0.01, delay_ms: 8.0}

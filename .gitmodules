@@ -1,0 +1,27 @@
+[submodule "libs/pqm4"]
+	path = libs/pqm4
+	url = https://github.com/mupq/pqm4
+[submodule "libs/mlkem-native"]
+	path = libs/mlkem-native
+	url = https://github.com/pq-code-package/mlkem-native
+[submodule "libs/mldsa-native"]
+	path = libs/mldsa-native
+	url = https://github.com/pq-code-package/mldsa-native
+[submodule "libs/PQClean"]
+	path = libs/PQClean
+	url = https://github.com/PQClean/PQClean
+[submodule "libs/liboqs"]
+	path = libs/liboqs
+	url = https://github.com/open-quantum-safe/liboqs
+[submodule "libs/wolfssl"]
+	path = libs/wolfssl
+	url = https://github.com/wolfSSL/wolfssl
+[submodule "libs/libcrux"]
+	path = libs/libcrux
+	url = https://github.com/cryspen/libcrux.git
+[submodule "libs/slhdsa-c"]
+	path = libs/slhdsa-c
+	url = https://github.com/pq-code-package/slhdsa-c.git
+[submodule "libs/pico-sdk"]
+	path = libs/pico-sdk
+	url = https://github.com/raspberrypi/pico-sdk

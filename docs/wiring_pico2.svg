@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="1000" height="560" fill="#ffffff"/>
+  <text x="20" y="28" font-size="17" font-weight="bold">Raspberry Pi Pico 2 — Debug Probe (SWD), FTDI data link, PPK2 (3V3 injection, later)</text>
+  <text x="20" y="48" fill="#555">Component side up, micro-USB at the top. Pin 1 = top-left, "1" printed beside it (square pads = GND). DEBUG on the bottom edge. 2026-11-05; datasheet-checked; to be meter-checked.</text>
+
+  <!-- Pico body -->
+  <rect x="330" y="80" width="240" height="420" rx="8" fill="#1f6f43" stroke="#0f3d24" stroke-width="2"/>
+  <rect x="425" y="70" width="50" height="22" fill="#bbb" stroke="#666"/>
+  <text x="450" y="85" text-anchor="middle" font-size="11">micro-USB</text>
+  <rect x="380" y="225" width="140" height="140" fill="#2c2c2c" stroke="#000"/>
+  <text x="450" y="300" text-anchor="middle" fill="#fff" font-size="14">RP2350</text>
+  <rect x="410" y="180" width="60" height="26" fill="#333" stroke="#000"/>
+  <text x="440" y="197" text-anchor="middle" fill="#fff" font-size="11">BOOTSEL</text>
+  <!-- DEBUG connector -->
+  <rect x="420" y="490" width="60" height="18" fill="#eee" stroke="#000"/>
+  <text x="450" y="503" text-anchor="middle" font-size="10">DEBUG  SWCLK·GND·SWDIO</text>
+  <text x="450" y="524" text-anchor="middle" font-size="10" fill="#555">left to right = connector pins 1·2·3</text>
+
+  <!-- left pins 1..5 -->
+  <g font-size="11">
+    <circle cx="340" cy="100" r="5" fill="#ffd54a" stroke="#000"/>
+    <text x="352" y="104">1  GP0  UART0 TX</text>
+    <circle cx="340" cy="122" r="5" fill="#ffd54a" stroke="#000"/><text x="352" y="126">2  GP1  UART0 RX</text>
+    <circle cx="340" cy="144" r="5" fill="#ffd54a" stroke="#000"/><rect x="335" y="139" width="10" height="10" fill="none" stroke="#000"/><text x="352" y="148">3  GND</text>
+    <circle cx="340" cy="166" r="5" fill="#ffd54a" stroke="#000"/><text x="352" y="170">4  GP2  trigger</text>
+    <text x="352" y="195" fill="#ccc">5 … 20 ↓</text>
+  </g>
+  <!-- right pins 40..36 -->
+  <g font-size="11">
+    <circle cx="560" cy="100" r="5" fill="#ffd54a" stroke="#000"/><text x="548" y="104" text-anchor="end" fill="#fff">VBUS  40</text>
+    <circle cx="560" cy="122" r="5" fill="#ffd54a" stroke="#000"/><text x="548" y="126" text-anchor="end" fill="#fff">VSYS  39</text>
+    <circle cx="560" cy="144" r="5" fill="#ffd54a" stroke="#000"/><rect x="555" y="139" width="10" height="10" fill="none" stroke="#000"/><text x="548" y="148" text-anchor="end" fill="#fff">GND  38</text>
+    <circle cx="560" cy="166" r="5" fill="#ffd54a" stroke="#000"/><text x="548" y="170" text-anchor="end" fill="#fff">3V3_EN  37</text>
+    <circle cx="560" cy="188" r="5" fill="#ffd54a" stroke="#000"/><text x="548" y="192" text-anchor="end" fill="#fff">3V3(OUT)  36</text>
+    <text x="548" y="217" text-anchor="end" fill="#ccc">↑ 21 … 35</text>
+  </g>
+  <!-- left labels placed outside board for contrast -->
+  <g font-size="11" fill="#000">
+    <rect x="345" y="92" width="118" height="80" fill="#ffffffcc"/>
+    <text x="352" y="104">1  GP0  UART0 TX</text>
+    <text x="352" y="126">2  GP1  UART0 RX</text>
+    <text x="352" y="148">3  GND</text>
+    <text x="352" y="170">4  GP2  trigger</text>
+  </g>
+
+  <!-- FTDI -->
+  <rect x="40" y="90" width="150" height="100" rx="6" fill="#f4f4f4" stroke="#333"/>
+  <text x="115" y="110" text-anchor="middle" font-weight="bold">FTDI Friend #2</text>
+  <text x="60" y="134">RX</text><text x="60" y="156">TX</text><text x="60" y="178">GND</text>
+  <text x="130" y="178" fill="#b00" font-size="11">VCC: open</text>
+  <line x1="80" y1="130" x2="335" y2="100" stroke="#0057b8" stroke-width="2"/>
+  <line x1="80" y1="152" x2="335" y2="122" stroke="#0057b8" stroke-width="2"/>
+  <line x1="90" y1="174" x2="335" y2="144" stroke="#000" stroke-width="2"/>
+  <text x="200" y="118" fill="#0057b8" font-size="11">GP0 TX → FTDI RX</text>
+  <text x="200" y="146" fill="#0057b8" font-size="11">GP1 RX ← FTDI TX</text>
+  <text x="40" y="210" fill="#555" font-size="11">USB → WSL (usbipd). Harness 115200 bit/s 8N1, 3.3 V logic.</text>
+
+  <!-- Debug probe -->
+  <rect x="40" y="430" width="200" height="90" rx="6" fill="#f4f4f4" stroke="#333"/>
+  <text x="140" y="450" text-anchor="middle" font-weight="bold">Raspberry Pi Debug Probe</text>
+  <rect x="60" y="465" width="40" height="18" fill="#ddd" stroke="#333"/><text x="80" y="478" text-anchor="middle" font-size="11">D</text>
+  <rect x="120" y="465" width="40" height="18" fill="#ddd" stroke="#333"/><text x="140" y="478" text-anchor="middle" font-size="11">U</text>
+  <text x="60" y="505" font-size="11">D = SWD (used)   U = UART (not used)</text>
+  <path d="M100 474 C 250 474, 300 499, 420 499" fill="none" stroke="#c60" stroke-width="3"/>
+  <text x="230" y="465" fill="#c60" font-size="11">JST-SH ↔ JST-SH cable, port D ↔ DEBUG</text>
+  <text x="40" y="540" fill="#555" font-size="11">USB → WSL (usbipd). OpenOCD: interface/cmsis-dap.cfg + target/rp2350.cfg.</text>
+
+  <!-- PPK2 -->
+  <rect x="660" y="90" width="210" height="150" rx="6" fill="#fff6e5" stroke="#b8860b" stroke-dasharray="6 3"/>
+  <text x="765" y="110" text-anchor="middle" font-weight="bold">Nordic PPK2 (D5, later)</text>
+  <text x="675" y="134">VOUT  3.300 V, source meter</text>
+  <text x="675" y="156">GND</text>
+  <text x="675" y="178">Logic VCC ← pin 36 (measured rail)</text>
+  <text x="675" y="200">Logic D0 ← GP2 (pin 4)</text>
+  <text x="675" y="222">Logic GND ← any GND</text>
+  <line x1="665" y1="130" x2="565" y2="188" stroke="#b8860b" stroke-width="2" stroke-dasharray="6 3"/>
+  <line x1="665" y1="152" x2="565" y2="144" stroke="#b8860b" stroke-width="2" stroke-dasharray="6 3"/>
+  <text x="590" y="250" fill="#b8860b" font-size="11">VOUT → 3V3(OUT) pin 36</text>
+  <!-- 3V3_EN strap -->
+  <path d="M565 166 L 600 166 L 600 144 L 565 144" fill="none" stroke="#b00" stroke-width="2" stroke-dasharray="4 2"/>
+  <text x="590" y="268" fill="#b00" font-size="11">3V3_EN (37) strapped to GND (38): regulator off</text>
+  <text x="660" y="300" fill="#b00" font-size="11">PPK2 powering the board ⇒ micro-USB unplugged.</text>
+  <text x="660" y="318" fill="#555" font-size="11">Today: USB power only, no PPK2, pin 37 open.</text>
+
+  <!-- Policy -->
+  <text x="660" y="360" font-weight="bold">USB sides (the project's policy)</text>
+  <text x="660" y="380" font-size="12">Debug Probe → WSL (data)</text>
+  <text x="660" y="398" font-size="12">FTDI #2 → WSL (data)</text>
+  <text x="660" y="416" font-size="12">Pico micro-USB → power only; BOOTSEL → Windows</text>
+  <text x="660" y="434" font-size="12">Existing L552 / L4R5 / PPK2: leave attached</text>
+</svg>

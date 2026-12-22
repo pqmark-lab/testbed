@@ -1,0 +1,17 @@
+{
+  "vendor": null,
+  "rule": "strip (build_path)",
+  "why": "the image carries its build directory's path in its flashed bytes; changing them would change what was measured, so the image is withheld (the export README)",
+  "kept": null,
+  "removed": [
+    {
+      "file": "harness_l552zeq.elf",
+      "sha256": "d61b8d135496f3494e40facd4e0742c3dcdc27a8646652c46262b00048270241"
+    },
+    {
+      "file": "ppk2_raw.bin",
+      "sha256": "469404f0441163f77e49b2a7351f4dc3f6314b6a1862797eba16aa3bc68b55dc",
+      "why": "a git-ignored capture (a PPK2 dump, 7 MB to over 700 MB): not in the repository; kept in the private raw archive, its SHA-256 here"
+    }
+  ]
+}

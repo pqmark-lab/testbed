@@ -1,0 +1,52 @@
+PQMark Testbed, release 1.0
+Copyright 2026 The authors
+
+The testbed's own code (firmware, emulator, ground, orchestrator, scripts, tests), its campaign files (campaigns) and
+its release files (release) are licensed under the Apache License, Version 2.0 (LICENSE). Its data (data/raw,
+data/processed), the dataset exported from it, its documentation (docs) and its paper folders (papers) are licensed
+under the Creative Commons Attribution 4.0 International licence (LICENSE-DATA).
+
+Third-party software
+--------------------
+The libraries below are referenced as git submodules under libs/, pinned at the commits given; they are not part
+of this repository and keep their own licences, as stated in their own files at those commits. A firmware image
+under data/raw that links one of them is a combined work under the licences of the code it contains.
+
+| submodule | upstream | pinned | licence (as the project states it) |
+| --- | --- | --- | --- |
+| libs/mlkem-native | https://github.com/pq-code-package/mlkem-native | 7da6bd118a94 | Apache-2.0 OR ISC OR MIT (LICENSE) |
+| libs/mldsa-native | https://github.com/pq-code-package/mldsa-native | 6daba6073b1b | Apache-2.0 OR ISC OR MIT (LICENSE) |
+| libs/slhdsa-c | https://github.com/pq-code-package/slhdsa-c | aab31cdb07e7 | Apache-2.0 OR ISC OR MIT (SPDX headers, LICENSE) |
+| libs/PQClean | https://github.com/PQClean/PQClean | 0586a824fc0d | per scheme; the ML-KEM and ML-DSA "clean" schemes used here: public domain (CC0), each scheme's LICENSE |
+| libs/pqm4 | https://github.com/mupq/pqm4 | 5e5cc76d0b07 | per implementation directory, each with its own LICENSE or COPYING (README "License") |
+| libs/libcrux | https://github.com/cryspen/libcrux | 42d68bd49b24 | MIT or Apache-2.0 (SPDX headers; LICENSE, LICENSE-MIT) |
+| libs/wolfssl | https://github.com/wolfSSL/wolfssl | 3c5eead44904 (v5.9.4-stable) | GPLv3 with the exceptions in LICENSING, or commercial (COPYING, LICENSING) |
+| libs/pico-sdk | https://github.com/raspberrypi/pico-sdk | 079c6f390236 | BSD-3-Clause, Copyright (c) 2020 Raspberry Pi (Trading) Ltd. (LICENSE.TXT) |
+| libs/liboqs | https://github.com/open-quantum-safe/liboqs | fd44469daeff | MIT, with parts under other licences (LICENSE.txt) |
+
+Licence texts
+-------------
+The firmware images in this release contain the testbed's code and code from some of the libraries above; their
+licences' texts are in data/raw/licenses/, verbatim from the pinned submodules: pico-sdk-LICENSE.txt
+(BSD-3-Clause), mlkem-native-LICENSE.txt and mldsa-native-LICENSE.txt (Apache-2.0 OR ISC OR MIT),
+pqclean-ml-kem-ml-dsa-clean-LICENSE.txt (public domain, CC0). The testbed's LICENSE (Apache-2.0) and LICENSE-DATA
+(CC BY 4.0, the data) are copied beside that directory, in data/raw/.
+
+Every image also contains parts of its toolchain's runtime libraries: newlib's C library (libc.a: memcpy, memset,
+strlen, malloc, stdio and atexit support), in some images libgloss's system-call stubs (libnosys.a), and in some
+libgcc's helpers. Their texts, verbatim from the toolchains (licenses/toolchain/SOURCES.md says where each comes
+from), are in the same directory:
+- the Arm images (NUCLEO-L552ZE-Q, NUCLEO-L4R5ZI-P, the Pico 2's Cortex-M33), built with the Arm GNU Toolchain
+  13.3.Rel1: arm-gnu-toolchain-13.3.rel1-newlib-libgloss.txt (newlib and libgloss, a collection of licences
+  by file);
+- the Pico 2's Hazard3 (RISC-V) images, built with xPack GNU RISC-V Embedded GCC 15.2.0-1:
+  xpack-riscv-15.2.0-1-newlib-COPYING.NEWLIB and xpack-riscv-15.2.0-1-newlib-COPYING.LIBGLOSS;
+- libgcc, in both: GPLv3 with the GCC Runtime Library Exception 3.1, gcc-COPYING.RUNTIME, which places no
+  condition on the compiled images.
+
+Not redistributed
+-----------------
+- Images that link wolfSSL or wolfCrypt are GPLv3 binaries and are not in this release: each run directory that
+  lost one names it, with its SHA-256, in RELEASE_STRIPPED.json; its build commands are in the run's manifest, and
+  wolfSSL's source is at the pinned commit above.
+- What else this release leaves out, and why, is in README.md and EXPORT_CHANGES.md.

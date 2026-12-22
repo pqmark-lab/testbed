@@ -1,0 +1,16 @@
+# Industrial (OT) serial link, e.g. a leased-line or radio modem carrying
+# Modbus/DNP3-style traffic. Continuous: runs until --duration or Ctrl-C.
+name: ot_serial
+description: Continuous 9600 bps serial link, 50 ms one-way delay, 2 % independent loss.
+delay_ms: 50
+rate_bps: 9600
+# Assumption: 256 bytes, the Modbus RTU maximum ADU size.
+mtu_bytes: 256
+# Assumption: 4096-byte transmit buffer per direction (small modem/UART FIFO class).
+queue_limit_bytes: 4096
+# Independent (Bernoulli) loss: the model never enters the bad state.
+gilbert_elliott:
+  p_good_to_bad: 0.0
+  p_bad_to_good: 1.0
+  p_loss_good: 0.02
+  p_loss_bad: 0.02

@@ -1,0 +1,112 @@
+{
+  "samples": 500765664,
+  "power_on_sample": 1106912,
+  "trigger_edges": 40,
+  "trigger_pulses": 20,
+  "trials": 20,
+  "v_supply": 3.328,
+  "v_supply_source": "vrefint",
+  "lost_samples": 0,
+  "clock_log_flags": [
+    {
+      "sample": 21203232,
+      "short": 21522
+    },
+    {
+      "sample": 27300352,
+      "short": 2620
+    },
+    {
+      "sample": 56302080,
+      "short": 2976
+    },
+    {
+      "sample": 71802144,
+      "short": 5854
+    },
+    {
+      "sample": 78101824,
+      "short": 9533
+    },
+    {
+      "sample": 79099968,
+      "short": 10906
+    },
+    {
+      "sample": 91499680,
+      "short": 4328
+    },
+    {
+      "sample": 111102560,
+      "short": 8263
+    },
+    {
+      "sample": 115301120,
+      "short": 3345
+    },
+    {
+      "sample": 123201632,
+      "short": 2773
+    },
+    {
+      "sample": 137503360,
+      "short": 2881
+    },
+    {
+      "sample": 153503232,
+      "short": 2635
+    },
+    {
+      "sample": 162803392,
+      "short": 7696
+    },
+    {
+      "sample": 165903264,
+      "short": 5285
+    },
+    {
+      "sample": 183304640,
+      "short": 2266
+    },
+    {
+      "sample": 347105792,
+      "short": 28538
+    },
+    {
+      "sample": 419107584,
+      "short": 10315
+    },
+    {
+      "sample": 425308064,
+      "short": 14684
+    },
+    {
+      "sample": 427404928,
+      "short": 8649
+    },
+    {
+      "sample": 474607584,
+      "short": 2103
+    },
+    {
+      "sample": 485007360,
+      "short": 3139
+    },
+    {
+      "sample": 491409216,
+      "short": 2280
+    },
+    {
+      "sample": 496606208,
+      "short": 4460
+    },
+    {
+      "sample": 497308672,
+      "short": 6589
+    }
+  ],
+  "join": "20 pulses joined to 20 trials",
+  "pulse_vs_counter_ms_max": 125.99100000003818,
+  "mean_gap_ma": 3.3936010969570636,
+  "lost_samples_in_pulses": 0
+}

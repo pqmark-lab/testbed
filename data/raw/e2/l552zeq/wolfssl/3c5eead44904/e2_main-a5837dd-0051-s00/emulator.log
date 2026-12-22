@@ -1,0 +1,5 @@
+emulator: profile leo_narrow (pass), seed 1, trial phase 0.0, serial<->udp
+profile leo_narrow, seed 1: ran 16129.850 s, ended by stopped (trial phase 0.0, 56 trial markers)
+  mcu_to_ground  total 144756  forward 139966  drop   4731  oversize     56  queue full      0  crc drop      3  bytes forwarded 11175108  (4 of the drops were queued at link close)
+  ground_to_mcu  total 151060  forward 140239  drop   4775  oversize      0  queue full   6046  crc drop      0  bytes forwarded 8290098
+log: data/raw/e2/l552zeq/wolfssl/3c5eead44904/e2_main-a5837dd-0051-s00/link.csv (+ link.csv.meta.json, link_trials.csv)

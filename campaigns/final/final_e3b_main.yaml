@@ -1,0 +1,40 @@
+# FINAL MATRIX, DRAFT (2026-11-05, the decision; reviewed before any run, the runner refuses a draft):
+# E3b: Stop 1. A frozen copy of campaigns/e3b_main.yaml; valid_from_commit 44159d4. Source header follows.
+# E3b main campaign (stage 16b): e3_main's ideal cells with the client in Stop 1 between link events (IDLE=stop1;
+# USART2 on HSI16 kept on in Stop, LPTIM1 on LSE every 5 ms, PLL re-locked on wake). 60 s sessions, echo every 10 s,
+# key update at 30 s, energy recorded. Seeds as in e3_main (seed_base 1), so trial k pairs with e3_main's wfi runs.
+name: final_e3b_main
+description: >
+  E3b: cells a, g, f, h, asm, IDLE=stop1, ideal, 30 trials; 60 s sessions, echo every 10 s, key update at 30 s,
+  energy recorded.
+valid_from_commit: 44159d4
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: false
+defaults:
+  e2:
+    crypto: asm
+    cookie: "on"
+    client_rto_ms: 1000
+    server_rto_ms: 1000
+    client_retrans_rn: 3
+    server_retrans_rn: 3
+    mtu: auto
+    baud: 921600
+    server: own
+    allow_rto_collapse: false
+    app_timeout_ms: 30000
+    throttle: "on"
+    energy: true
+    ground: pi4b
+    ground_ftdi_latency_ms: 1   # the ground's FTDI timer, required (the decision of 2026-11-07)
+    idle: stop1
+    session_ms: 60000
+    echo_ms: 10000
+    ku_ms: 30000
+blocks:
+  - experiment: e2
+    board: l552zeq
+    fixed: {profile: ideal, pass_phase: null, trials: 30}
+    sweep: {cell: [a, g, f, h]}

@@ -1,0 +1,12 @@
+{
+ "campaign": "e4_g2p240_rerun",
+ "commit": "f686c6604eef6a6595712feb1aa0f36e3290e79e",
+ "file_sha256": "78cd6519736ea4557e87843e8e9a82ea95caf4c850977dd912e27fc156a88603",
+ "first_trial": 0,
+ "image_sha256": "6ee638d958a7062d89e7184553c3be4404671aa9ae2e462c6f241c06c52e994f",
+ "index": 0,
+ "qualified": true,
+ "run_id": "e4_g2p240_rerun-f686c66-0000",
+ "segment": "e4_g2p240_rerun-f686c66-0000-s00",
+ "summarise": false
+}

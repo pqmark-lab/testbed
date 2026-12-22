@@ -1,0 +1,112 @@
+# Boards the orchestrator can drive. One entry per board; adding a board means
+# one entry here and one firmware/<board>/ folder (platform.c, startup.c, .ld).
+# USB devices are identified by VID:PID and serial number (what the Windows-side
+# watcher re-attaches and what the runner waits for under /dev/serial/by-id).
+l552zeq:
+  name: NUCLEO-L552ZE-Q
+  mcu: STM32L552ZET6Q (Cortex-M33F, TrustZone disabled)
+  firmware_dir: firmware/l552zeq
+  flash: {method: openocd, interface: interface/stlink.cfg, target: target/stm32l5x.cfg}
+  usb:
+    stlink: {vid_pid: "0483:374b", serial: "STLINK-L552-1", role: "flash, probe, VCP (E2 text lines)"}
+    ftdi:   {vid_pid: "0403:6001", serial: "FTDI-1", role: "data link: E1 rows (UART=ftdi), E2 SLIP"}
+    ppk2:   {vid_pid: "1915:c00a", serial: "PPK2-1", role: "supply and energy (VOUT on JP5)"}
+  # The PPK2 was on the Pico 2 from 2026-11-06 (D5) to 2026-11-08 03:27Z (the maintainer "PPK2 on L552": JP5 open, VOUT to
+  # JP5 pin 2, trigger PF15, logic VCC on the rail); back here for the final L552 groups and E2-E4.
+  by_id:
+    vcp: usb-STMicroelectronics_STM32_STLink_STLINK-L552-1-if02
+    ftdi: usb-FTDI_FT232R_USB_UART_FTDI-1-if00-port0
+    ppk2: usb-Nordic_Semiconductor_PPK2_PPK2-1-if01
+  powered_by: ppk2            # the MCU runs from the PPK2's VOUT (JP5 open): hold it on for every capture
+  trigger_pin: PF15
+  energy_capable: true
+  clocks_hz: {ref: 20000000, nominal: 110000000, hsi16: 16000000}
+  experiments: [e1, e2, e3]
+  e1_uart: ftdi
+  # E3 idle current at nominal clock (110 MHz), the PPK2 as supply at its 3.3 V setpoint, E2 client in a 60 s DTLS
+  # session on the Pi ground (cell a, asm, ideal): mean over the idle stretches of 10 trials each, campaign
+  # e3_qual at 51f101b7 (2026-11-01; busy e3_qual-51f101b-0000, wfi e3_qual-51f101b-0001, paired by seed).
+  idle_ma_busy: 12.34   # IDLE=busy: the client spins between link events (every image before E3)
+  idle_ma_wfi: 5.28     # IDLE=wfi: WFI, woken by the USART2 receive interrupt or a 1 ms SysTick
+# The second NUCLEO-L552ZE-Q (2026-11-06, the decision 12:45Z: board-to-board variance for paper 2), a second unit of
+# l552zeq, which stays the named reference. It runs the identical image (build_as: l552zeq, so the image's own board
+# string reads l552zeq); its manifests record id l552zeq_b and unit_of l552zeq, and e1_summary.read_rows labels its rows
+# l552zeq_b from them. Bought with the Pico 2 parts (Mouser, 2 Nov 2026, the maintainer). Powered from its ST-LINK USB (no
+# PPK2); its only data link is the ST-LINK VCP (UART=vcp: FTDI #1 is on the Pi, FTDI #2 on the Pico).
+l552zeq_b:
+  name: NUCLEO-L552ZE-Q (second unit)
+  mcu: STM32L552ZET6Q (Cortex-M33F, TrustZone disabled); DBGMCU_IDCODE 0x20016472
+  firmware_dir: firmware/l552zeq
+  build_as: l552zeq
+  unit_of: l552zeq
+  flash: {method: openocd, interface: interface/stlink.cfg, target: target/stm32l5x.cfg}
+  usb:
+    stlink: {vid_pid: "0483:374b", serial: "STLINK-L552-2", role: "flash, probe, VCP (E1 rows, UART=vcp)"}
+  by_id:
+    vcp: usb-STMicroelectronics_STM32_STLink_STLINK-L552-2-if02
+  trigger_pin: PF15
+  energy_capable: false
+  clocks_hz: {ref: 20000000, nominal: 110000000, hsi16: 16000000}
+  experiments: [e1]
+  e1_uart: vcp
+  qualified: true      # 2026-11-06, the abbreviated checklist for a second unit (the decision 12:45Z, item 3)
+  qualified_by: docs/qualification/l552zeq_b.md
+l4r5zi:
+  name: NUCLEO-L4R5ZI-P
+  mcu: STM32L4R5ZIT6P (Cortex-M4F)
+  firmware_dir: firmware/l4r5zi
+  flash: {method: openocd, interface: interface/stlink.cfg, target: target/stm32l4x.cfg}
+  usb:
+    stlink: {vid_pid: "0483:374b", serial: "STLINK-L4R5", role: "flash, probe, VCP (E1 rows)"}
+  by_id:
+    vcp: usb-STMicroelectronics_STM32_STLink_STLINK-L4R5-if02
+  powered_by: usb
+  trigger_pin: PC7            # also drives LD1
+  energy_capable: false       # no PPK2 wiring on this board
+  clocks_hz: {ref: 20000000}
+  experiments: [e1]
+  e1_uart: vcp
+# Raspberry Pi Pico 2 (RP2350), 2026-11-05: compile-only (firmware/pico2, docs/pico2_bringup.md). Not in any
+# campaign until qualified per docs/ONBOARDING.md on the board: no USB devices recorded yet (the FTDI and, after D1,
+# the probe get their serials at the bench); no energy until D5 (the PPK2 wiring) is settled.
+pico2:
+  name: Raspberry Pi Pico 2 (Cortex-M33 core)
+  mcu: RP2350 (two Cortex-M33F cores and two Hazard3 RISC-V cores; core 0 used)
+  firmware_dir: firmware/pico2
+  # SWD through the Raspberry Pi Debug Probe with Raspberry Pi's OpenOCD (toolchains.yaml openocd_rpi; the system
+  # OpenOCD 0.12.0 has no RP2350 target). The runner's flash path (capture.flash, manifest.BOARDS) does not drive it yet;
+  # BOOTSEL + UF2 on Windows stays the fallback. Bench 2026-11-05 (the maintainer; docs/wiring_pico2.md).
+  flash: {method: openocd, toolchain: openocd_rpi, interface: interface/cmsis-dap.cfg, target: target/rp2350.cfg}
+  usb:
+    probe: {vid_pid: "2e8a:000c", serial: "PROBE-1", role: "SWD (flash, reset, halt), port D; UART port U = the data link since 2026-11-22 (data_port probe)"}
+    ftdi:  {vid_pid: "0403:6001", serial: "FTDI-2", role: "data link (FTDI #2, GP0/GP1), harness UART=ftdi"}
+  by_id:
+    ftdi: usb-FTDI_FT232R_USB_UART_FTDI-2-if00-port0
+    probe_uart: usb-Raspberry_Pi_Debug_Probe__CMSIS-DAP__PROBE-1-if01
+  # The data link: GP0/GP1/GND moved from FTDI #2 to the Debug Probe's UART port U
+  # (the maintainer, 2026-11-22 ~19:10Z; FTDI #2 unplugged, its cable now powers the Pico through the hub).
+  data_port: probe
+  powered_by: none      # unplugged for the final campaign (2026-11-08); the PPK2 was on pin 36 2026-11-06..08 (D5)
+  trigger_pin: GPIO2
+  energy_capable: true   # the energy check of 2026-11-07 (docs/qualification/pico2.md): trigger, idle, supply basis setpoint
+  clocks_hz: {ref: 20000000, nominal: 150000000}
+  experiments: [e1]
+  e1_uart: ftdi        # its only link (UART0 on GP0/GP1, FTDI #2)
+  qualified: true      # the ok, 2026-11-05 23:10Z: E1 on both cores
+  qualified_by: docs/qualification/pico2.md
+  toolchain: arm_gcc
+pico2_rv:
+  name: Raspberry Pi Pico 2 (Hazard3 RISC-V core)
+  mcu: RP2350 (the same chip, a Hazard3 core)
+  firmware_dir: firmware/pico2
+  flash: {method: openocd, toolchain: openocd_rpi, interface: interface/cmsis-dap.cfg, target: target/rp2350-riscv.cfg}
+  usb: {}  # the same board and devices as pico2 (listed there once, so the watcher attaches each once)
+  powered_by: none    # the same board as pico2: unplugged for the final campaign (2026-11-08)
+  trigger_pin: GPIO2
+  energy_capable: false
+  clocks_hz: {ref: 20000000, nominal: 150000000}
+  experiments: [e1]   # E1 (cycles, stack, flash); energy_capable stays false until D5 (the PPK2's 3V3 injection)
+  e1_uart: ftdi        # its only link (UART0 on GP0/GP1, FTDI #2)
+  qualified: true      # the ok, 2026-11-05 23:10Z: E1 on both cores
+  qualified_by: docs/qualification/pico2.md
+  toolchain: riscv_gcc

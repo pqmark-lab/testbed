@@ -1,0 +1,12 @@
+{
+ "campaign": "final_e3_main",
+ "commit": "a842f5f74a17aa27d5ba4d5194b69c5f2d3ef368",
+ "file_sha256": "84c0fcae4d15e75ec884e34d36856d96608e4a18ca14a43f06a884d9bdcdf5ac",
+ "first_trial": 0,
+ "image_sha256": "5e4411de98a986dc1b8b89dcd9245470e7fbbd78aeaf13a9c1838fd1bab79a6d",
+ "index": 1,
+ "qualified": true,
+ "run_id": "final_e3_main-a842f5f-0001",
+ "segment": "final_e3_main-a842f5f-0001-s00",
+ "summarise": false
+}

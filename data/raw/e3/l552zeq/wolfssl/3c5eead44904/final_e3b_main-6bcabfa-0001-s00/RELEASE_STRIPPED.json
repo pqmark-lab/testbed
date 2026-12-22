@@ -1,0 +1,27 @@
+{
+  "vendor": "wolfssl",
+  "rule": "strip (gpl)",
+  "why": "a GPLv3 binary (wolfSSL): rebuild it from the manifest's commit and commands (the export README)",
+  "kept": null,
+  "removed": [
+    {
+      "file": "e2_client_l552zeq.elf",
+      "sha256": "cdbea5d4de8cb1f0a94b421fce4054eecef27af971b74010eedfeb4158a2ff98"
+    },
+    {
+      "file": "e2_client_l552zeq.map",
+      "sha256": "a871118cff5cc0104797b76646910e8cd64e4e03947fe1ee8ac2c250239ce0dc",
+      "why": "no released number needs it and it carries private values (paths, serials, host names); kept in the working record, its SHA-256 here"
+    },
+    {
+      "file": "ground_check.json",
+      "sha256": "4d04f613e647fe31e1e2b455d827b584a27d2e604a645cfd3ba261c5fb99dafb",
+      "why": "no released number needs it and it carries private values (paths, serials, host names); kept in the working record, its SHA-256 here"
+    },
+    {
+      "file": "ppk2_raw.bin",
+      "sha256": "b2d68e423a660b0f96e941509d3c3893fe74ee0e775ce07ea5292261ebb7af9a",
+      "why": "a git-ignored capture (a PPK2 dump, 7 MB to over 700 MB): not in the repository; kept in the private raw archive, its SHA-256 here"
+    }
+  ]
+}

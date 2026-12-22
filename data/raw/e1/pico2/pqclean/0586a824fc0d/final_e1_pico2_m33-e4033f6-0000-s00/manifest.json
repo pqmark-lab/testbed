@@ -1,0 +1,136 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-07T13:53:03-05:00",
+  "board": {
+    "name": "Raspberry Pi Pico 2 (Cortex-M33 core)",
+    "mcu": "RP2350A (two Cortex-M33F and two Hazard3 RISC-V cores; core 0 used)",
+    "id": "pico2",
+    "probe": "cmsis-dap",
+    "probe_firmware": "2.0.0",
+    "debugprobe_firmware": "1.0.1",
+    "probe_vid_pid": "2e8a:000c",
+    "probe_serial": "PROBE-1",
+    "chip_id": "0x20004927",
+    "manufacturer": "0x927",
+    "part": "0x0004",
+    "revision": "2"
+  },
+  "clock": {
+    "sysclk_hz": 20000000,
+    "note": "XOSC 12 MHz -> PLL_SYS VCO 1200 MHz (FBDIV 100), POSTDIV 6 x 5 = 40 MHz, clk_sys /2 = 20 MHz; code in SRAM (pico2.ld), clk_peri = clk_sys",
+    "measured_hz": 20000263,
+    "measured_deviation": 1.3150310134601995e-05,
+    "clock_check": {
+      "path": "data/raw/e1/pico2/clockcheck/20261107T181221Z_ref_fwe4033f6525b4/clockcheck.json",
+      "sha256": "67343e6a667f41cdbf694f87fc559ac1369ce2dae48909aaeb470290807d6240",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 20204879.28619363,
+          "max_residual_s": 0.12599088692171675,
+          "span_s": 8.809195874,
+          "accepted": false
+        },
+        {
+          "attempt": 2,
+          "measured_hz": 20000263.00620269,
+          "max_residual_s": 0.00019432969445710226,
+          "span_s": 8.999872836,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "pqclean_c": "PQClean common/fips202.c: portable C KeccakF1600 (Van Keer 'simple', 2 rounds unrolled, 64-bit lanes), contexts malloc'd"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0+dev-gacff23f (2026-09-05-14:14)",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "e4033f6525b4885d46c599211b337805c1c07bc7",
+    "dirty": false
+  },
+  "libs": {
+    "pqclean": {
+      "path": "libs/PQClean",
+      "commit": "0586a824fc0d49df0b6b6e9179d8d15d06d0974f",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m33 -mthumb -mfloat-abi=hard -mfpu=fpv5-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; libs -std=gnu99; link nosys.specs (full newlib)",
+  "seed": "1",
+  "iterations": "400",
+  "commands": [
+    "make -C firmware/harness BOARD=pico2 CLOCK=ref STACK_REGION=sram4_7 LIB=pqclean ITERATIONS=400 SEED=1 MSG_BYTES=59 UART=ftdi FIPS202=pqclean ALGS=ML-KEM-512 ML-KEM-768 ML-KEM-1024 ML-DSA-44 ML-DSA-65 ML-DSA-87",
+    "python -m orchestrator.capture --cfg interface/cmsis-dap.cfg --cfg target/rp2350.cfg --image build/harness/pico2-pqclean-ml-kem-512+ml-kem-768+ml-kem-1024+ml-dsa-44+ml-dsa-65+ml-dsa-87-ftdi/harness_pico2.elf --tty /dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-2-if00-port0 --baud 115200 --after '#end,' --until '\\n'"
+  ],
+  "images": {
+    "build/harness/pico2-pqclean-ml-kem-512+ml-kem-768+ml-kem-1024+ml-dsa-44+ml-dsa-65+ml-dsa-87-ftdi/harness_pico2.elf": "06e49ed37341842f109ad51494d83a7fae2c8a5e8929517d2d01d5809716a16d"
+  },
+  "files": {
+    "attempts.csv": "427f88be479d2f035bf5efb1bf13d71dadb819240ed84804afc750e4a7e5343c",
+    "attempts.json": "0dcec7ec8bb3b631f0a4641d540231f25c1b3ba57416d3e75b468d29ab256e32",
+    "harness_pico2.elf": "06e49ed37341842f109ad51494d83a7fae2c8a5e8929517d2d01d5809716a16d",
+    "harness_pico2.map": "47e7e3f250688bdf0138eb8701d67d904eeeeae29756e86415118ebb6f276288",
+    "openocd.log": "307feec47de3102e2bc15e15c4094d6ed0178e918906a8d280c9caccf799d96f",
+    "segment.json": "9f96f4e8a7431fde9977f7fcbcdf1b70bb5e474718c41017c9c7024ec59c3849",
+    "serial.csv": "d0a1c0544bdcd9d4804975fc0b4b9e3ccdb018a81699615d1d4f9dab548418fc"
+  },
+  "notes": [
+    "harness LIB=pqclean impl=pqclean_c CLOCK=ref ALGS=ML-KEM-512 ML-KEM-768 ML-KEM-1024 ML-DSA-44 ML-DSA-65 ML-DSA-87 UART=ftdi; serial: UART0 GP0/GP1 via FTDI Friend #2 (/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-2-if00-port0), 115200 8N1, text mode",
+    "capture exit status 0",
+    "e1_attempts exit 0: attempts.csv/attempts.json, ML-DSA signing attempts by host replay, signature digest checked per iteration"
+  ],
+  "campaign": {
+    "campaign": "final_e1_pico2_m33",
+    "commit": "e4033f6525b4885d46c599211b337805c1c07bc7",
+    "file_sha256": "5640c4b6567cd8b5af8c8feba6346f87d72b05d51e124c4df295dc6284d8d613",
+    "first_trial": 0,
+    "image_sha256": "06e49ed37341842f109ad51494d83a7fae2c8a5e8929517d2d01d5809716a16d",
+    "index": 0,
+    "qualified": true,
+    "run_id": "final_e1_pico2_m33-e4033f6-0000",
+    "segment": "final_e1_pico2_m33-e4033f6-0000-s00",
+    "summarise": true
+  },
+  "algs": [
+    "ML-KEM-512",
+    "ML-KEM-768",
+    "ML-KEM-1024",
+    "ML-DSA-44",
+    "ML-DSA-65",
+    "ML-DSA-87"
+  ],
+  "stack_region": {
+    "region": "sram4_7",
+    "regions": [
+      "sram4_7"
+    ],
+    "stack_reserve": [
+      "0x20040000",
+      "0x20064000"
+    ],
+    "data_bss": [
+      "0x2000e728",
+      "0x20013e64"
+    ],
+    "data_bss_regions": [
+      "sram0_3"
+    ],
+    "code": [
+      "0x20000000",
+      "0x2000e720"
+    ],
+    "code_regions": [
+      "sram0_3"
+    ]
+  }
+}

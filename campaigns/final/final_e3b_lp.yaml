@@ -1,0 +1,43 @@
+# FINAL MATRIX, DRAFT (2026-11-05, the decision; reviewed before any run, the runner refuses a draft):
+# E3b: stop1lp. A frozen copy of campaigns/e3b_lp.yaml; valid_from_commit 44159d4. Source header follows.
+# E3b variant stop1lp (the project, 2026-11-02 16:10Z; approved within the E3b ok): cell a, ideal, the client
+# in Stop 1 with HSI16 off (USART2 wakes on a start bit, HSI16 started on demand) and a 50 ms LPTIM tick; the ground
+# sends a one-byte wake preamble (SLIP END) before any frame that follows >= 20 ms of silence (emulator
+# --wake-preamble-ms). Same sessions and seeds as e3b_main and e3_main, so trial k pairs with both (stop1, wfi).
+# Measured as before: idle current, wake latency, SLIP CRC drops; the expectation stated in advance: idle
+# ~100-150 uA, handshake ~2 % of a pass.
+name: final_e3b_lp
+description: >
+  E3b stop1lp: cell a, asm, ideal, pi4b, 60 s sessions (echo 10 s, key update 30 s), 30 trials, IDLE=stop1lp,
+  wake preamble after 20 ms of silence; energy recorded.
+valid_from_commit: 44159d4
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: false
+defaults:
+  e2:
+    crypto: asm
+    cookie: "on"
+    client_rto_ms: 1000
+    server_rto_ms: 1000
+    client_retrans_rn: 3
+    server_retrans_rn: 3
+    mtu: auto
+    baud: 921600
+    server: own
+    allow_rto_collapse: false
+    app_timeout_ms: 30000
+    throttle: "on"
+    energy: true
+    ground: pi4b
+    ground_ftdi_latency_ms: 1   # the ground's FTDI timer, required (the decision of 2026-11-07)
+    idle: stop1lp
+    session_ms: 60000
+    echo_ms: 10000
+    ku_ms: 30000
+    wake_preamble_ms: 20
+blocks:
+  - experiment: e2
+    board: l552zeq
+    fixed: {profile: ideal, pass_phase: null, trials: 30, cell: a}

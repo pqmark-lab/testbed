@@ -1,0 +1,126 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-08T18:58:59-05:00",
+  "board": {
+    "name": "NUCLEO-L552ZE-Q",
+    "mcu": "STM32L552ZET6Q (Cortex-M33F, TrustZone disabled)",
+    "id": "l552zeq",
+    "stlink_firmware": "V2J34M25",
+    "stlink_vid_pid": "0483:374B",
+    "target_voltage_v": "3.261214",
+    "dbgmcu_idcode": "0x20016472",
+    "dev_id": "0x472",
+    "rev_id": "0x2001"
+  },
+  "clock": {
+    "sysclk_hz": 110000000,
+    "note": "HSI16 -> PLL M=4 N=55 R=/2, range 0, 5 WS, ICACHE on",
+    "measured_hz": 110183301,
+    "measured_deviation": 0.0016663704295347692,
+    "clock_check": {
+      "path": "data/raw/e1/l552zeq/clockcheck/20261108T222900Z_nominal_fwd1a446c71cb4/clockcheck.json",
+      "sha256": "618be46056d0f72e54e98c6d12d8490bd48878a0e8262039fa13e172eb73dc32",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 110215218.6113115,
+          "max_residual_s": 0.006682996463467969,
+          "span_s": 8.984455089,
+          "accepted": false
+        },
+        {
+          "attempt": 2,
+          "measured_hz": 110183300.74724881,
+          "max_residual_s": 0.000993159152221143,
+          "span_s": 8.98598823,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "wolfcrypt_generic": "wolfSSL wolfcrypt/src/sha3.c: wolfCrypt's portable C Keccak-f[1600] (BlockSha3), the E2 client's CRYPTO=generic configuration"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "d1a446c71cb4e3ee28f54a9c047578c4737ac66f",
+    "dirty": false
+  },
+  "libs": {
+    "wolfcrypt": {
+      "path": "libs/wolfssl",
+      "commit": "3c5eead44904df64e6a5a1f4ebdce377d35a849a",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m33 -mthumb -mfloat-abi=hard -mfpu=fpv5-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; libs -std=gnu99; link nosys.specs (full newlib)",
+  "seed": "1",
+  "iterations": "400",
+  "commands": [
+    "make -C firmware/harness BOARD=l552zeq CLOCK=nominal STACK_REGION=sram1 LIB=wolfcrypt ITERATIONS=400 SEED=1 MSG_BYTES=59 UART=vcp CRYPTO=generic ALGS=ML-KEM-512 ML-KEM-768 ML-KEM-1024 ML-DSA-44 ML-DSA-65 ML-DSA-87",
+    "python -m orchestrator.capture --cfg interface/stlink.cfg --cfg target/stm32l5x.cfg --image build/harness/l552zeq-wolfcrypt-ml-kem-512+ml-kem-768+ml-kem-1024+ml-dsa-44+ml-dsa-65+ml-dsa-87-nominal-generic-stksram1/harness_l552zeq.elf --tty /dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L552-1-if02 --baud 115200 --after '#end,' --until '\\n'"
+  ],
+  "images": {
+    "build/harness/l552zeq-wolfcrypt-ml-kem-512+ml-kem-768+ml-kem-1024+ml-dsa-44+ml-dsa-65+ml-dsa-87-nominal-generic-stksram1/harness_l552zeq.elf": "a8834002ac6dd264455d8122733dd0afca1c9135c1e48e219b5109275e2ab6af"
+  },
+  "files": {
+    "attempts.csv": "427f88be479d2f035bf5efb1bf13d71dadb819240ed84804afc750e4a7e5343c",
+    "attempts.json": "0dcec7ec8bb3b631f0a4641d540231f25c1b3ba57416d3e75b468d29ab256e32",
+    "harness_l552zeq.elf": "a8834002ac6dd264455d8122733dd0afca1c9135c1e48e219b5109275e2ab6af",
+    "harness_l552zeq.map": "3d94be03f38addf469cb6a7fea05a95461d3edb40456c5a5da92c1c42fcd60cd",
+    "openocd.log": "024dc3eb0980a26195836e0c75d5b3d4453e46bb53cf4b0ad5a29294d7945b35",
+    "segment.json": "e47ba4d585c00f0a0e5712e2fe5f555add2072fbb9786402278cf3a4e51cc6ae",
+    "serial.csv": "a192dfb33e4a86b1157a1bd6eec6a4de560499101d73133daf28d7ce5e4294ee"
+  },
+  "notes": [
+    "harness LIB=wolfcrypt impl=wolfcrypt_generic CLOCK=nominal ALGS=ML-KEM-512 ML-KEM-768 ML-KEM-1024 ML-DSA-44 ML-DSA-65 ML-DSA-87 UART=vcp; serial: LPUART1 via ST-LINK VCP (/dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L552-1-if02), 115200 8N1, text mode",
+    "capture exit status 0",
+    "e1_attempts exit 0: attempts.csv/attempts.json, ML-DSA signing attempts by host replay, signature digest checked per iteration"
+  ],
+  "campaign": {
+    "campaign": "final_e1_l552_wc",
+    "commit": "d1a446c71cb4e3ee28f54a9c047578c4737ac66f",
+    "file_sha256": "150bd90109cc53a4807af7cbd0cc0dc07659a5cf9c7c3e96c8be93e60eedc33a",
+    "first_trial": 0,
+    "image_sha256": "a8834002ac6dd264455d8122733dd0afca1c9135c1e48e219b5109275e2ab6af",
+    "index": 3,
+    "qualified": true,
+    "run_id": "final_e1_l552_wc-d1a446c-0003",
+    "segment": "final_e1_l552_wc-d1a446c-0003-s00",
+    "summarise": true
+  },
+  "algs": [
+    "ML-KEM-512",
+    "ML-KEM-768",
+    "ML-KEM-1024",
+    "ML-DSA-44",
+    "ML-DSA-65",
+    "ML-DSA-87"
+  ],
+  "stack_region": {
+    "region": "sram1",
+    "regions": [
+      "sram1"
+    ],
+    "stack_reserve": [
+      "0x20000000",
+      "0x20002000"
+    ],
+    "data_bss": [
+      "0x20002000",
+      "0x2000782c"
+    ],
+    "data_bss_regions": [
+      "sram1"
+    ]
+  }
+}

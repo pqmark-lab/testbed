@@ -1,0 +1,35 @@
+{
+ "tag": "pqmark-source-v11",
+ "commit": "8098b51164f5832537ea10a83fb472d11caee4d7",
+ "bundle_date": "2026-12-13",
+ "submodules": {
+  "libs/PQClean": "0586a824fc0d49df0b6b6e9179d8d15d06d0974f",
+  "libs/libcrux": "42d68bd49b244b09bd02626c6ffa95e54dc64f91",
+  "libs/liboqs": "fd44469daeffe6b28f031f54f9bb66cbae69a572",
+  "libs/mldsa-native": "6daba6073b1b51097e36c20c5ba61f644d0273cc",
+  "libs/mlkem-native": "7da6bd118a948b0f029deaf712b5c16c63e37d62",
+  "libs/pico-sdk": "079c6f39023649b154152db30f1d781e884879bc",
+  "libs/pqm4": "5e5cc76d0b072ee7077e58afcbc619a1a67a53b4",
+  "libs/slhdsa-c": "aab31cdb07e776f8cb1e697be8b1dd67adf3715c",
+  "libs/wolfssl": "3c5eead44904df64e6a5a1f4ebdce377d35a849a"
+ },
+ "options": {
+  "public": true,
+  "bundle_tag": "pqmark-data-v11",
+  "base_url": null,
+  "vendor_free": true,
+  "e2_paired": true,
+  "e2_paired_findings": false,
+  "release": "1.0",
+  "public_tag": "v1.0",
+  "dataset_doi": "10.5281/zenodo.25175173",
+  "experiments": [
+   "E1",
+   "E2",
+   "E2-paired",
+   "E3",
+   "E4"
+  ],
+  "exclude_libraries": null
+ }
+}

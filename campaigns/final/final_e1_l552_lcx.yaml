@@ -1,0 +1,31 @@
+# FINAL MATRIX, DRAFT (2026-11-05, the decision; reviewed before any run, the runner refuses a draft):
+# E1 L552: libcrux. A frozen copy of campaigns/e1_pol_lcx.yaml; valid_from_commit 44159d4. Source header follows.
+# Stage 15 step 4, run group 1b (2026-10-30, the maintainer): libcrux's ML-KEM on the L552 with the whole stack in
+# SRAM1 (STACK_REGION=sram1). Only its ML-DSA-65 is excluded from the L552 (registry not_on: its stack
+# exceeds SRAM1); ML-KEM-768/1024 stay, in the -Os build (libcrux_os), the one that fits the L552's flash, as
+# e1_lcx_ref2 / _nominal / _energy measured them: one set per image, cycles at ref and nominal (400
+# iterations), energy at both clocks (100 iterations, IDLE_MS 8000). Run after the open group, before
+# wolfCrypt.
+name: final_e1_l552_lcx
+description: >
+  L552ZE-Q, stack in SRAM1: libcrux_os ML-KEM-768 and ML-KEM-1024, cycles at ref and nominal (400 iterations),
+  energy at both clocks (100 iterations).
+valid_from_commit: 44159d4
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: true
+defaults:
+  e1: {lib: libcrux, impl: libcrux_os, clock: ref, iterations: 400, msg_bytes: 59, energy: false, idle_ms: 0,
+       algs: [ML-KEM-768], stack_region: sram1, uart: vcp}
+# Amendment after the tag (2026-11-08, the decision 03:40Z): uart: vcp, since FTDI #1 is on the Pi for E2-E4 and
+# FTDI #2 unplugged; the vcp image differs from the ftdi image by at most 0.011 % in cycles on L552 #1 (2026-11-06,
+# 20 rows); the energy path is unchanged (the PPK2 meters the MCU rail at JP5). Each manifest records the uart.
+blocks:
+  - experiment: e1
+    board: l552zeq
+    sweep: {clock: [ref, nominal], algs: [[ML-KEM-768], [ML-KEM-1024]]}
+  - experiment: e1
+    board: l552zeq
+    fixed: {energy: true, iterations: 100, idle_ms: 8000}
+    sweep: {clock: [ref, nominal], algs: [[ML-KEM-768], [ML-KEM-1024]]}

@@ -1,0 +1,3 @@
+#e2_client,board=host,fw=85230a61482f,wolfssl=5.9.4,cell=a,kex=X25519MLKEM768,auth=p256,rto_ms=1000,retrans_rn=3,throttle=off,link=slip_fd
+e2_raw_schema,board,fw,lib,lib_commit,cell,kex,auth,mtu,seed,trial,counter,result,err,total,handshake,app,flights,bytes_up,bytes_down,datagrams_up,datagrams_down,records_up,records_down,app_bytes_up,app_bytes_down,timeouts,retx_rounds,retx_datagrams,retx_bytes,rx_dropped,rx_overruns,flight_overflow,peak_stack,stack_saturated,peak_heap,heap_allocs,heap_failures,hs_result,app_result,app_retries,rx_crc_dropped
+#flight_header,trial,idx,phase,dir,datagrams,bytes,records,t_first,t_last

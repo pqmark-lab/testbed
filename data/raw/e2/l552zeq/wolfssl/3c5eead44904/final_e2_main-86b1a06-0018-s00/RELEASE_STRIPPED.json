@@ -1,0 +1,22 @@
+{
+  "vendor": "wolfssl",
+  "rule": "strip (gpl)",
+  "why": "a GPLv3 binary (wolfSSL): rebuild it from the manifest's commit and commands (the export README)",
+  "kept": null,
+  "removed": [
+    {
+      "file": "e2_client_l552zeq.elf",
+      "sha256": "2a5abf1248ecfcbf0260386e2a5143a2342292362e3be67a171ae5d2688d1bd6"
+    },
+    {
+      "file": "e2_client_l552zeq.map",
+      "sha256": "94de458350bbbd2400d86c904b9df3eb87314764ad3d2479ab290aa6e4ae0457",
+      "why": "no released number needs it and it carries private values (paths, serials, host names); kept in the working record, its SHA-256 here"
+    },
+    {
+      "file": "ground_check.json",
+      "sha256": "da154ab3b65a11fd03b2d462d6a202b886febc0b6a7293107a693fe51d9a19ae",
+      "why": "no released number needs it and it carries private values (paths, serials, host names); kept in the working record, its SHA-256 here"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "argv": [
+    "--profile",
+    "leo_narrow",
+    "--seed",
+    "1",
+    "--serial",
+    "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-1-if00-port0",
+    "--baud",
+    "921600",
+    "--udp-bind",
+    "127.0.0.1:45523",
+    "--udp-peer",
+    "127.0.0.1:50729",
+    "--log",
+    "/home/ground/PQC_testbed/runs/e2_ground/paper1_run-85230a6-0021-s00/link.csv",
+    "--rto-ms",
+    "1000",
+    "--mtu",
+    "256",
+    "--allow-rto-collapse",
+    "--flight",
+    "client:1000:240",
+    "--flight",
+    "server:1000:919",
+    "--trial-phase",
+    "0"
+  ],
+  "emulator_version": "0.2.0",
+  "flight_check": [
+    {
+      "collapse": false,
+      "flight_bytes": 240,
+      "flight_ms": 800.0,
+      "rto_ms": 1000.0,
+      "side": "client"
+    },
+    {
+      "collapse": true,
+      "flight_bytes": 919,
+      "flight_ms": 3063.3,
+      "rto_ms": 1000.0,
+      "side": "server"
+    }
+  ],
+  "mode": "serial_udp",
+  "numpy": "2.5.4",
+  "profile_name": "leo_narrow",
+  "profile_path": "/home/ground/PQC_testbed/emulator/profiles/leo_narrow.yaml",
+  "profile_sha256": "af307a047c10631e9808e0af76c5dbf3d9118324858a5b74d8e18cdf5544f45a",
+  "python": "3.13.5",
+  "rto_check_mtu": 256,
+  "rto_ms": 1000.0,
+  "seed": 1,
+  "started_utc": "2026-11-16T19:14:52.835+00:00",
+  "summary": {
+    "directions": {
+      "ground_to_mcu": {
+        "bytes_forwarded": 101035,
+        "crc_drop": 0,
+        "drop": 72,
+        "drop_closed": 0,
+        "drop_queue_full": 0,
+        "flushed": 0,
+        "forward": 853,
+        "oversize": 0,
+        "total": 925
+      },
+      "mcu_to_ground": {
+        "bytes_forwarded": 55900,
+        "crc_drop": 1,
+        "drop": 67,
+        "drop_closed": 0,
+        "drop_queue_full": 0,
+        "flushed": 0,
+        "forward": 797,
+        "oversize": 0,
+        "total": 865
+      }
+    },
+    "duration_s": 435.773955,
+    "profile": "leo_narrow",
+    "reason": "stopped",
+    "seed": 1,
+    "trial_phase": "0.0",
+    "trials": 30
+  },
+  "tags": [
+    "allow_rto_collapse",
+    "flight_collapse_server"
+  ],
+  "trial_phase": 0.0,
+  "trials_log": "link_trials.csv",
+  "wake_preamble_gap_s": null,
+  "wake_preamble_ms": null,
+  "wake_preambles": 0
+}

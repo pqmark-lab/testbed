@@ -1,0 +1,16 @@
+# Not Python packages, not installed by pip: the toolchains (README.md "Toolchains"; registry toolchains.yaml):
+# Arm GNU 13.3.Rel1, xPack RISC-V GCC 15.2.0-1 (2026-11-05, the Pico 2), picotool 2.3.1; the pico-sdk submodule;
+# R1's quality tools (2026-11-29, README "Toolchains"): NIST SP 800-90B EntropyAssessment v1.1.8 and SP 800-22 STS 2.1.2,
+# built in scratch/tools/, the 90B build needing Ubuntu's libbz2-dev, libdivsufsort-dev, libjsoncpp-dev, libmpfr-dev, libgmp-dev.
+pyserial==3.5
+PyYAML==6.0.3
+numpy==2.5.4
+pandas==3.0.6
+pytest==9.1.1
+# Needed only by libs/pqm4's host scripts (benchmarks.py, test.py import it via mupq).
+tqdm==4.70.1
+# PPK2 control and sample format (orchestrator/energy.py); pure Python, depends on pyserial.
+ppk2-api==0.9.2
+# Energy figures (orchestrator/energy_plot.py): SVG and PNG; pulls contourpy, cycler, fonttools,
+# kiwisolver, pillow, pyparsing (resolved by pip).
+matplotlib==3.11.2

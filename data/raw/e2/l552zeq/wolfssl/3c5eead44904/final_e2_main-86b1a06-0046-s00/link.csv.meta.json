@@ -1,0 +1,93 @@
+{
+  "argv": [
+    "--profile",
+    "nb_iot",
+    "--seed",
+    "1",
+    "--serial",
+    "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-1-if00-port0",
+    "--baud",
+    "921600",
+    "--udp-bind",
+    "127.0.0.1:60196",
+    "--udp-peer",
+    "127.0.0.1:52657",
+    "--log",
+    "/home/ground/PQC_testbed/runs/e2_ground/final_e2_main-86b1a06-0046-s00/link.csv",
+    "--rto-ms",
+    "2000",
+    "--mtu",
+    "1280",
+    "--flight",
+    "client:2000:1497",
+    "--flight",
+    "server:2000:1291",
+    "--trial-phase",
+    "restart"
+  ],
+  "emulator_version": "0.2.0",
+  "flight_check": [
+    {
+      "collapse": false,
+      "flight_bytes": 1497,
+      "flight_ms": 598.8,
+      "rto_ms": 2000.0,
+      "side": "client"
+    },
+    {
+      "collapse": false,
+      "flight_bytes": 1291,
+      "flight_ms": 516.4,
+      "rto_ms": 2000.0,
+      "side": "server"
+    }
+  ],
+  "mode": "serial_udp",
+  "numpy": "2.5.4",
+  "profile_name": "nb_iot",
+  "profile_path": "/home/ground/PQC_testbed/emulator/profiles/nb_iot.yaml",
+  "profile_sha256": "c50ed614f74c3f4f5ed5b0953468221769ac6c12b5908e761d34d76b2f3a274f",
+  "python": "3.13.5",
+  "rto_check_mtu": 1280,
+  "rto_ms": 2000.0,
+  "seed": 1,
+  "started_utc": "2026-11-09T17:43:32.501+00:00",
+  "summary": {
+    "directions": {
+      "ground_to_mcu": {
+        "bytes_forwarded": 49077,
+        "crc_drop": 0,
+        "drop": 14,
+        "drop_closed": 0,
+        "drop_queue_full": 0,
+        "flushed": 0,
+        "forward": 187,
+        "oversize": 0,
+        "total": 201
+      },
+      "mcu_to_ground": {
+        "bytes_forwarded": 59489,
+        "crc_drop": 1,
+        "drop": 9,
+        "drop_closed": 0,
+        "drop_queue_full": 0,
+        "flushed": 0,
+        "forward": 200,
+        "oversize": 0,
+        "total": 210
+      }
+    },
+    "duration_s": 178.9656,
+    "profile": "nb_iot",
+    "reason": "stopped",
+    "seed": 1,
+    "trial_phase": "restart",
+    "trials": 30
+  },
+  "tags": [],
+  "trial_phase": "restart",
+  "trials_log": "link_trials.csv",
+  "wake_preamble_gap_s": null,
+  "wake_preamble_ms": null,
+  "wake_preambles": 0
+}

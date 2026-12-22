@@ -1,0 +1,32 @@
+{
+ "algs": {
+  "ML-DSA-44": {
+   "command": "build/harness/replay-ml-dsa-44/mldsa_attempts --seed 1 --iterations 400 --msg-bytes 59",
+   "matched": 400,
+   "mean_attempts": 4.5975,
+   "mismatched": 0,
+   "n": 400,
+   "no_board_digest": 0,
+   "replay_sha256": "cfbc647791237bf776c9606682efe7b2c57c1fd096323ad18e98c4af17251edd"
+  },
+  "ML-DSA-65": {
+   "command": "build/harness/replay-ml-dsa-65/mldsa_attempts --seed 1 --iterations 400 --msg-bytes 59",
+   "matched": 400,
+   "mean_attempts": 5.37,
+   "mismatched": 0,
+   "n": 400,
+   "no_board_digest": 0,
+   "replay_sha256": "ac2c441ab222820290338e6f5b7a45304210cc14a7d7f7019504ba60e422ca64"
+  },
+  "ML-DSA-87": {
+   "command": "build/harness/replay-ml-dsa-87/mldsa_attempts --seed 1 --iterations 400 --msg-bytes 59",
+   "matched": 400,
+   "mean_attempts": 3.9275,
+   "mismatched": 0,
+   "n": 400,
+   "no_board_digest": 0,
+   "replay_sha256": "bc1a68963d36d66a608bbd94469113c0a0df5b65dbffe389d2c014f3cec054cd"
+  }
+ },
+ "mldsa_native_commit": "6daba6073b1b51097e36c20c5ba61f644d0273cc"
+}

@@ -1,0 +1,5 @@
+emulator: profile ideal (continuous), seed 1, trial phase restart, serial<->udp
+profile ideal, seed 1: ran 82.461 s, ended by stopped (trial phase restart, 20 trial markers)
+  mcu_to_ground  total   1181  forward   1180  drop      0  oversize      0  queue full      0  crc drop      1  bytes forwarded 88800
+  ground_to_mcu  total   1160  forward   1160  drop      0  oversize      0  queue full      0  crc drop      0  bytes forwarded 1417720
+log: /home/ground/PQC_testbed/runs/e2_ground/final_e4_main_g1-b9e736e-0002-s00/link.csv (+ link.csv.meta.json, link_trials.csv)

@@ -1,0 +1,6 @@
+emulator: flight_collapse_client: profile leo_narrow: a 1654 B flight takes 5513 ms at 2400 bit/s, more than RTO = 5000 ms
+emulator: profile leo_narrow (pass), seed 1, trial phase 240.0, serial<->udp
+profile leo_narrow, seed 1: ran 624.158 s, ended by stopped (trial phase 240.0, 100 trial markers)
+  mcu_to_ground  total   1224  forward   1201  drop     22  oversize      0  queue full      0  crc drop      1  bytes forwarded 221551
+  ground_to_mcu  total   1174  forward   1143  drop     31  oversize      0  queue full      0  crc drop      0  bytes forwarded 179472
+log: /home/ground/PQC_testbed/runs/e2_ground/final_e2_main-86b1a06-0062-s00/link.csv (+ link.csv.meta.json, link_trials.csv)

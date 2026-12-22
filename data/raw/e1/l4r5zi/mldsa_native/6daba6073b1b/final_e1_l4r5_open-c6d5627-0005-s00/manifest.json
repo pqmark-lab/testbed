@@ -1,0 +1,114 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-08T02:33:17-05:00",
+  "board": {
+    "name": "NUCLEO-L4R5ZI-P",
+    "mcu": "STM32L4R5ZIT6P (Cortex-M4F)",
+    "id": "l4r5zi",
+    "stlink_firmware": "V2J35M26",
+    "stlink_vid_pid": "0483:374B",
+    "target_voltage_v": "3.245115",
+    "dbgmcu_idcode": "0x101f6470",
+    "dev_id": "0x470",
+    "rev_id": "0x101f"
+  },
+  "clock": {
+    "sysclk_hz": 20000000,
+    "note": "HSI16 -> PLL M=1 N=10 R=/8, range 1, 0 WS, I/D-cache + prefetch (pqm4 CLOCK_BENCHMARK)",
+    "measured_hz": 20013338,
+    "measured_deviation": 0.000666901716156465,
+    "clock_check": {
+      "path": "data/raw/e1/l4r5zi/clockcheck/20261108T055802Z_ref_fwc6d56271a2a7/clockcheck.json",
+      "sha256": "72867e5500be25cdcf3fee61a043f0c5206b076e407ebad02c7101c45a83db42",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 20013338.03432313,
+          "max_residual_s": 0.0011013936413173638,
+          "span_s": 8.993588676,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "mldsa_native_c": "mldsa-native src/fips202/keccakf1600.c: portable C KeccakF1600 (same Van Keer 'simple' permutation as PQClean), stack contexts, x4 API as 4 sequential permutations"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "c6d56271a2a7988bfb8cdf99d74960e42fa8c58f",
+    "dirty": false
+  },
+  "libs": {
+    "mldsa_native": {
+      "path": "libs/mldsa-native",
+      "commit": "6daba6073b1b51097e36c20c5ba61f644d0273cc",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m4 -mthumb -mfloat-abi=hard -mfpu=fpv4-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; libs -std=gnu99; link nosys.specs (full newlib)",
+  "seed": "1",
+  "iterations": "400",
+  "commands": [
+    "make -C firmware/harness BOARD=l4r5zi CLOCK=ref STACK_REGION=sram1 LIB=mldsa_native ITERATIONS=400 SEED=1 MSG_BYTES=59 UART=vcp ALGS=ML-DSA-44",
+    "python -m orchestrator.capture --cfg interface/stlink.cfg --cfg target/stm32l4x.cfg --image build/harness/l4r5zi-mldsa_native-ml-dsa-44-stksram1/harness_l4r5zi.elf --tty /dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L4R5-if02 --baud 115200 --after '#end,' --until '\\n'"
+  ],
+  "images": {
+    "build/harness/l4r5zi-mldsa_native-ml-dsa-44-stksram1/harness_l4r5zi.elf": "41b29f06b13d7601cd7962944114b9f1de62d7685ecd9a6cc52d1786711f22eb"
+  },
+  "files": {
+    "attempts.csv": "2b5ddcab2694c6dbe471c889bea32b9a2207de7395fa5f6552d61ef022f5d446",
+    "attempts.json": "c8c5ab6d58e61d4855f2ae1335e28ce249dd03645a87a063126ed7d2baa6e690",
+    "harness_l4r5zi.elf": "41b29f06b13d7601cd7962944114b9f1de62d7685ecd9a6cc52d1786711f22eb",
+    "harness_l4r5zi.map": "426b0e2f2fcf0d64dfbbc036d6e3a1fcb5146e0724a2af4af311b53fb008ffa7",
+    "openocd.log": "ad3971b46a64aae34c4a9897e2eba0e06f5504dcf43adde5eb0de98fed582352",
+    "segment.json": "86c2a0c7046b01e5eb890d7aa5e1ab94334ef5603c4f09a8a71e2d64b778c0f1",
+    "serial.csv": "90df153130ed8ee55fbf06f69ad229b46b872f3818c607fc1f39450d05e4bacc"
+  },
+  "notes": [
+    "harness LIB=mldsa_native impl=c CLOCK=ref ALGS=ML-DSA-44 UART=vcp; serial: LPUART1 via ST-LINK VCP (/dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L4R5-if02), 115200 8N1, text mode",
+    "capture exit status 0",
+    "e1_attempts exit 0: attempts.csv/attempts.json, ML-DSA signing attempts by host replay, signature digest checked per iteration"
+  ],
+  "campaign": {
+    "campaign": "final_e1_l4r5_open",
+    "commit": "c6d56271a2a7988bfb8cdf99d74960e42fa8c58f",
+    "file_sha256": "708030bc19960d7726a1e2cf9a55bf3407372622655e17bee8e71a9e3770de73",
+    "first_trial": 0,
+    "image_sha256": "41b29f06b13d7601cd7962944114b9f1de62d7685ecd9a6cc52d1786711f22eb",
+    "index": 5,
+    "qualified": false,
+    "run_id": "final_e1_l4r5_open-c6d5627-0005",
+    "segment": "final_e1_l4r5_open-c6d5627-0005-s00",
+    "summarise": true
+  },
+  "algs": [
+    "ML-DSA-44"
+  ],
+  "stack_region": {
+    "region": "sram1",
+    "regions": [
+      "sram1"
+    ],
+    "stack_reserve": [
+      "0x20000000",
+      "0x20024000"
+    ],
+    "data_bss": [
+      "0x20024000",
+      "0x200294a4"
+    ],
+    "data_bss_regions": [
+      "sram1"
+    ]
+  }
+}

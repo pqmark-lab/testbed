@@ -1,0 +1,16 @@
+#e2_server,impl=e2_server,fw=a5837dd6efda,wolfssl=5.9.4,lib_commit=v5.9.4-stable-3c5eead44904,cell=a,group=X25519MLKEM768,auth=p256,suite=TLS13-AES256-GCM-SHA384,cookie=on,rto_s=5,retrans_rn=3,mtu=256,bind=127.0.0.1,port=11111,seed=77
+#sflight_header,session,idx,phase,dir,datagrams,bytes,records,t_first_ns,t_last_ns
+#srow_header,session,start_utc,result,err,handshake_ns,app_records,app_bytes,timeouts,retx_rounds,retx_datagrams,retx_bytes,datagrams_up,datagrams_down,bytes_up,bytes_down,flight_overflow,peer
+#sflight,0,0,hs,up,1,115,1,136224,136224
+#sflight,0,1,hs,down,1,168,1,233315,233315
+#sflight,0,2,hs,up,1,115,1,39855250371,39855250371
+#sflight,0,3,hs,down,1,168,1,39855317068,39855317068
+#sflight,0,4,hs,up,17,3704,17,40840771988,58349335412
+#sflight,0,5,hs,down,12,2132,12,58349891758,58351146230
+#sflight,0,6,hs,up,1,82,1,61102372197,61102372197
+#sflight,0,7,hs,down,1,40,1,61102466094,61102466094
+#sflight,0,8,app,up,1,86,1,61288053210,61288053210
+#sflight,0,9,app,down,1,86,1,61288154493,61288154493
+#sflight,0,10,app,up,1,24,1,61452301159,61452301159
+#srow,0,2026-10-22T04:13:25.669+00:00,ok,0,61102479359,1,64,5,0,0,0,22,16,4126,2594,0,127.0.0.1:5000
+#end_server,1

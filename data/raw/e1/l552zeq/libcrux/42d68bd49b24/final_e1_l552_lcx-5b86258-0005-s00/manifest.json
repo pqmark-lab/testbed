@@ -1,0 +1,153 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-08T20:07:33-05:00",
+  "board": {
+    "name": "NUCLEO-L552ZE-Q",
+    "mcu": "STM32L552ZET6Q (Cortex-M33F, TrustZone disabled)",
+    "id": "l552zeq",
+    "stlink_firmware": "V2J34M25",
+    "stlink_vid_pid": "0483:374B",
+    "target_voltage_v": "3.259631",
+    "dbgmcu_idcode": "0x20016472",
+    "dev_id": "0x472",
+    "rev_id": "0x2001"
+  },
+  "clock": {
+    "sysclk_hz": 20000000,
+    "note": "HSI16 -> PLL M=1 N=10 R=/8, range 1, 0 WS, ICACHE on (same SYSCLK and WS as the L4R5ZI)",
+    "measured_hz": 20034560,
+    "measured_deviation": 0.0017279947481496638,
+    "clock_check": {
+      "path": "data/raw/e1/l552zeq/clockcheck/20261109T002903Z_ref_fw5b86258e600e/clockcheck.json",
+      "sha256": "f3c46b5097fe5e47055f6a947a6a4bd2657fed712f8f6c688cffb9c550524a51",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 20052441.18834477,
+          "max_residual_s": 0.013453824520380025,
+          "span_s": 8.966135036,
+          "accepted": false
+        },
+        {
+          "attempt": 2,
+          "measured_hz": 20034559.894962993,
+          "max_residual_s": 0.00041224547193285087,
+          "span_s": 8.984512602,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "libcrux_os": "libcrux libcrux_sha3 (generated C, generic_keccak keccakf1600, portable instance), the copy each extraction carries (ML-KEM: libcrux_sha3_portable.c; ML-DSA: libcrux_sha3_internal.h); -Os"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "ppk2-api": "0.9.2",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "5b86258e600e056fc728ba50cc05355a29e7c2b7",
+    "dirty": false
+  },
+  "libs": {
+    "libcrux": {
+      "path": "libs/libcrux",
+      "commit": "42d68bd49b244b09bd02626c6ffa95e54dc64f91",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m33 -mthumb -mfloat-abi=hard -mfpu=fpv5-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; libs -std=gnu99; link nosys.specs (full newlib)",
+  "seed": "1",
+  "iterations": "100",
+  "commands": [
+    "make -C firmware/harness BOARD=l552zeq CLOCK=ref STACK_REGION=sram1 LIB=libcrux ITERATIONS=100 SEED=1 MSG_BYTES=59 UART=vcp LCX_OPT=Os IDLE_MS=8000 ALGS=ML-KEM-1024",
+    "python -m orchestrator.energy --ppk2 /dev/serial/by-id/usb-Nordic_Semiconductor_PPK2_PPK2-1-if01 --vdd-mv 3300 --cfg interface/stlink.cfg --cfg target/stm32l5x.cfg --image build/harness/l552zeq-libcrux-ml-kem-1024-os-stksram1/harness_l552zeq.elf --tty /dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L552-1-if02 --baud 115200 --after '#end,' --until '\\n' --clock-hz 20034559.894962993"
+  ],
+  "images": {
+    "build/harness/l552zeq-libcrux-ml-kem-1024-os-stksram1/harness_l552zeq.elf": "d553359316244a11cdcccb00ca24570214a068ee9ef66415d6c914c40b552781"
+  },
+  "files": {
+    "energy.csv": "cb17bb426b93082260a19e5d48008f3837501e6cf9143bddf4cfc0bcfd2f4a7a",
+    "energy_segments.csv": "ef7e7296b33c2daa916d64f50dd0c405637ed3320e55aa085c141ceaf8fd3401",
+    "harness_l552zeq.elf": "d553359316244a11cdcccb00ca24570214a068ee9ef66415d6c914c40b552781",
+    "harness_l552zeq.map": "fffe753d4528027fa169aba34b48f1e4bcae69f60b21c1ad4cca74aa90cc54cc",
+    "openocd.log": "5cf77492c3649afeadde38392377dc3d0d7f5e6aa6b79fe40b54fd8beb3809aa",
+    "ppk2.json": "8f9ee1910189f75dcc5ace399bdd7af9d17618b4e6619bb075683dd67d55b559",
+    "ppk2_raw.bin": "716701f01e1b1653e6b55e659ef43e71362bf67b0a914a9484f3449bd7f8129a",
+    "segment.json": "485c046f32f844974abacd13d62de4d22212adbd79215accf38ef934815dde9c",
+    "serial.csv": "d9b69f374a4a1beff7ec7d0441374c98045e718589adc6a035acf0c2fb9feaa7"
+  },
+  "notes": [
+    "harness LIB=libcrux impl=libcrux_os CLOCK=ref ALGS=ML-KEM-1024 UART=vcp; serial: LPUART1 via ST-LINK VCP (/dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L552-1-if02), 115200 8N1, text mode",
+    "capture exit status 0"
+  ],
+  "campaign": {
+    "campaign": "final_e1_l552_lcx",
+    "commit": "5b86258e600e056fc728ba50cc05355a29e7c2b7",
+    "file_sha256": "778a721ddccb99127f87f4733703ff34986b34d514e8b4049472f3c48a96bd6f",
+    "first_trial": 0,
+    "image_sha256": "d553359316244a11cdcccb00ca24570214a068ee9ef66415d6c914c40b552781",
+    "index": 5,
+    "qualified": true,
+    "run_id": "final_e1_l552_lcx-5b86258-0005",
+    "segment": "final_e1_l552_lcx-5b86258-0005-s00",
+    "summarise": true
+  },
+  "archive_sha256": "eaf70fdd27695418e3e97113cb5b324721b5fcc7170f4a05d683e94ea19cf835",
+  "archive_location": [
+    "/raw-archive/e1_l552zeq_libcrux_42d68bd49b24_final_e1_l552_lcx-5b86258-0005-s00.tar"
+  ],
+  "energy": {
+    "idle_ma": 2.797060682726612,
+    "idle_sd_ma": 0.042808802576055294,
+    "idle_window_samples": [
+      663820,
+      863820
+    ],
+    "v_supply": 3.317,
+    "vdd_mv": 3300,
+    "sample_hz": 100000,
+    "off_ms": 500,
+    "trigger_edges": 800,
+    "trigger_pulses": 400,
+    "samples": 15028736,
+    "lost_samples": 0,
+    "lost_samples_in_pulses": 0,
+    "join": "400 pulses joined to 400 rows",
+    "ppk2_port": "/dev/serial/by-id/usb-Nordic_Semiconductor_PPK2_PPK2-1-if01",
+    "ppk2_raw_sha256": "716701f01e1b1653e6b55e659ef43e71362bf67b0a914a9484f3449bd7f8129a",
+    "decoder": "orchestrator.energy.decode (= ppk2-api 0.9.2 get_samples)",
+    "ppk2_hw": "40007",
+    "ppk2_json": {
+      "path": "data/raw/e1/l552zeq/libcrux/42d68bd49b24/final_e1_l552_lcx-5b86258-0005-s00/ppk2.json",
+      "sha256": "8f9ee1910189f75dcc5ace399bdd7af9d17618b4e6619bb075683dd67d55b559"
+    }
+  },
+  "algs": [
+    "ML-KEM-1024"
+  ],
+  "stack_region": {
+    "region": "sram1",
+    "regions": [
+      "sram1"
+    ],
+    "stack_reserve": [
+      "0x20000000",
+      "0x20024000"
+    ],
+    "data_bss": [
+      "0x20024000",
+      "0x200298c0"
+    ],
+    "data_bss_regions": [
+      "sram1"
+    ]
+  }
+}

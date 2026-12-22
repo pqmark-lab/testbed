@@ -1,0 +1,196 @@
+{
+  "samples": 476884448,
+  "power_on_sample": 1116736,
+  "trigger_edges": 40,
+  "trigger_pulses": 20,
+  "trials": 20,
+  "v_supply": 3.33,
+  "v_supply_source": "vrefint",
+  "lost_samples": 0,
+  "clock_log_flags": [
+    {
+      "sample": 9901472,
+      "short": 3122
+    },
+    {
+      "sample": 12203584,
+      "short": 9071
+    },
+    {
+      "sample": 25602880,
+      "short": 6683
+    },
+    {
+      "sample": 51400416,
+      "short": 3032
+    },
+    {
+      "sample": 57700768,
+      "short": 8778
+    },
+    {
+      "sample": 58704192,
+      "short": 2829
+    },
+    {
+      "sample": 94901824,
+      "short": 2219
+    },
+    {
+      "sample": 98002432,
+      "short": 2160
+    },
+    {
+      "sample": 105100608,
+      "short": 6993
+    },
+    {
+      "sample": 114502144,
+      "short": 3569
+    },
+    {
+      "sample": 116603872,
+      "short": 3318
+    },
+    {
+      "sample": 122803552,
+      "short": 6753
+    },
+    {
+      "sample": 135203328,
+      "short": 11788
+    },
+    {
+      "sample": 228202912,
+      "short": 4701
+    },
+    {
+      "sample": 236504576,
+      "short": 11264
+    },
+    {
+      "sample": 248905024,
+      "short": 10167
+    },
+    {
+      "sample": 263401984,
+      "short": 11286
+    },
+    {
+      "sample": 267505568,
+      "short": 2480
+    },
+    {
+      "sample": 268002304,
+      "short": 12893
+    },
+    {
+      "sample": 274304096,
+      "short": 18316
+    },
+    {
+      "sample": 274386112,
+      "short": 75483
+    },
+    {
+      "sample": 274611712,
+      "short": 85018
+    },
+    {
+      "sample": 274920384,
+      "short": 25434
+    },
+    {
+      "sample": 275199232,
+      "short": 43232
+    },
+    {
+      "sample": 275357024,
+      "short": 69405
+    },
+    {
+      "sample": 276607488,
+      "short": 9610
+    },
+    {
+      "sample": 276994464,
+      "short": 11171
+    },
+    {
+      "sample": 280708640,
+      "short": 8882
+    },
+    {
+      "sample": 284806752,
+      "short": 14227
+    },
+    {
+      "sample": 309708800,
+      "short": 9276
+    },
+    {
+      "sample": 310706848,
+      "short": 15983
+    },
+    {
+      "sample": 331108256,
+      "short": 2598
+    },
+    {
+      "sample": 338607840,
+      "short": 9662
+    },
+    {
+      "sample": 377910112,
+      "short": 13708
+    },
+    {
+      "sample": 382308992,
+      "short": 2263
+    },
+    {
+      "sample": 382502944,
+      "short": 18486
+    },
+    {
+      "sample": 382783296,
+      "short": 16114
+    },
+    {
+      "sample": 386211008,
+      "short": 6933
+    },
+    {
+      "sample": 390309312,
+      "short": 5086
+    },
+    {
+      "sample": 392406368,
+      "short": 3592
+    },
+    {
+      "sample": 401706432,
+      "short": 7856
+    },
+    {
+      "sample": 437808352,
+      "short": 13078
+    },
+    {
+      "sample": 442006816,
+      "short": 3115
+    },
+    {
+      "sample": 448808768,
+      "short": 2903
+    },
+    {
+      "sample": 464911872,
+      "short": 7415
+    }
+  ],
+  "join": "20 pulses joined to 20 trials",
+  "pulse_vs_counter_ms_max": 3086.5719999999856,
+  "mean_gap_ma": 3.384216401331608,
+  "lost_samples_in_pulses": 0
+}

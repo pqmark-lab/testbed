@@ -1,0 +1,7 @@
+emulator: flight_collapse_client: profile leo_narrow: a 1576 B flight takes 5253 ms at 2400 bit/s, more than RTO = 5000 ms
+emulator: flight_collapse_server: profile leo_narrow: a 2132 B flight takes 7107 ms at 2400 bit/s, more than RTO = 5000 ms
+emulator: profile leo_narrow (pass), seed 1, trial phase 0.0, serial<->udp
+profile leo_narrow, seed 1: ran 723.474 s, ended by stopped (trial phase 0.0, 30 trial markers)
+  mcu_to_ground  total    700  forward    646  drop     53  oversize      0  queue full      0  crc drop      1  bytes forwarded 86929
+  ground_to_mcu  total    853  forward    789  drop     64  oversize      0  queue full      0  crc drop      0  bytes forwarded 123958
+log: data/raw/e2/l552zeq/wolfssl/3c5eead44904/e2_throttle-225f951-0008-s00/link.csv (+ link.csv.meta.json, link_trials.csv)

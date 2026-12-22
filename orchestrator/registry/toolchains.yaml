@@ -1,0 +1,32 @@
+# Compilers and SDKs the builds use, pinned (2026-11-05; README.md "Toolchains"). A path entry names its release and
+# the archive's SHA-256 as published; a submodule entry is pinned at a tag. Recorded in LAB_NOTEBOOK.md when installed.
+arm_gcc:
+  name: Arm GNU Toolchain 13.3.Rel1 (arm-none-eabi)
+  version: "13.3.rel1"
+  path: /opt/arm-gnu-toolchain-13.3.rel1/bin
+  archive_sha256: 95c011cee430e64dd6087c75c800f04b9c49832cc1000127a92a97f9c8d83af4   # as CI verifies it (.github/workflows/tests.yml)
+  used_by: [firmware/harness (l4r5zi, l552zeq, pico2), firmware/e2_client]
+riscv_gcc:
+  name: xPack GNU RISC-V Embedded GCC (riscv-none-elf)
+  version: "15.2.0-1"
+  path: ~/toolchains/xpack-riscv-none-elf-gcc-15.2.0-1/bin
+  archive: https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/download/v15.2.0-1/xpack-riscv-none-elf-gcc-15.2.0-1-linux-x64.tar.gz
+  archive_sha256: aaaa8060c914851a3e5ee1ba82cc3d6f80972f90638a05c6e823a37557a33758   # the release's .sha, checked at install
+  used_by: [firmware/harness (pico2_rv, the RP2350's Hazard3 cores)]
+  note: docs/pico2_bringup.md D6 (approved). Installed by the experimenter 2026-11-05 with the maintainer's permission.
+openocd_rpi:
+  name: OpenOCD, Raspberry Pi build (pico-sdk-tools)
+  version: "0.12.0+dev-gacff23f (pico-sdk-tools v2.3.1-0)"
+  path: ~/toolchains/rpi-openocd-0.12.0+dev-2.3.1-0
+  archive: https://github.com/raspberrypi/pico-sdk-tools/releases/download/v2.3.1-0/openocd-0.12.0%2Bdev-x86_64-lin.tar.gz
+  archive_sha256: 7b2ad4bb310356c7e50c17d0a813f7f803765ea4a0610a2191909767835f3b0d   # the release asset's published digest, checked at install
+  used_by: [the Pico 2's SWD (target/rp2350.cfg, rp2350-riscv.cfg; run with -s <path>/scripts)]
+  note: the system OpenOCD 0.12.0 (/usr/bin/openocd) has no RP2350 target; it stays for the NUCLEOs. Installed
+    2026-11-05 with the maintainer's permission (the pico-sdk-tools release matching pico-sdk 2.3.1).
+pico_sdk:
+  name: Raspberry Pi Pico SDK
+  version: "2.3.1"
+  submodule: libs/pico-sdk
+  commit: 079c6f39023649b154152db30f1d781e884879bc
+  used_by: [firmware/pico2 (the RP2350 register headers and the boot block's picobin.h only; no SDK runtime or CMake)]
+  note: its own submodules (TinyUSB, etc.) are not checked out; nothing here needs them.

@@ -1,0 +1,38 @@
+# FINAL MATRIX, DRAFT (2026-11-05, the decision; reviewed before any run, the runner refuses a draft):
+# E4: leo_narrow 240. A frozen copy of campaigns/e4_main_g2.yaml; valid_from_commit 44159d4. Source header follows.
+# E4 main campaign, run group 2 of 2 (leo_narrow; after D: is compacted, the project on, 2026-11-02): firmware-signature delivery and verification on the board, cell g (PSK + pure
+# ML-KEM), IDLE=stop1, the Pi ground pi4b, energy recorded. Five verifiers x ideal, leo_broad (phase 240, which puts
+# its 50 ms burst of 30 % loss at each trial's start) and leo_narrow (phase 240), 20 trials each; the run's last
+# trial carries a signature with one bit flipped (expected rejected). Seeds paired across runs (seed_base 1).
+name: final_e4_main_g2
+description: >
+  E4: mldsa44, mldsa44_extmu, slhdsa128s, lms, ecdsa; cell g, asm, IDLE=stop1, pi4b; ideal, leo_broad 240, leo_narrow
+  240 (RTO 5 s); 20 trials, the last with a corrupted signature; energy recorded.
+valid_from_commit: 44159d4
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: false
+defaults:
+  e2:
+    crypto: asm
+    cookie: "on"
+    client_rto_ms: 1000
+    server_rto_ms: 1000
+    client_retrans_rn: 3
+    server_retrans_rn: 3
+    mtu: auto
+    baud: 921600
+    server: own
+    allow_rto_collapse: false
+    app_timeout_ms: 30000
+    throttle: "on"
+    energy: true
+    ground: pi4b
+    ground_ftdi_latency_ms: 1   # the ground's FTDI timer, required (the decision of 2026-11-07)
+    idle: stop1
+blocks:
+  - experiment: e2
+    board: l552zeq
+    fixed: {profile: leo_narrow, pass_phase: 240, trials: 20, cell: g, client_rto_ms: 5000, server_rto_ms: 5000}
+    sweep: {e4: [ecdsa, lms, mldsa44, mldsa44_extmu, slhdsa128s]}

@@ -1,0 +1,40 @@
+# Narrowband LEO pass (UHF/VHF TT&C class), 8 minutes horizon to horizon.
+# Breakpoints follow elevation e(t) = sin(pi * t / 480), e = 0 at the horizon
+# and 1 at the peak (t = 240 s):
+#   rate_bps  = 2400 + 7200 e            (2400 -> 9600 -> 2400)
+#   delay_ms  = 8 - 5 e                  (8 -> 3 -> 8; slant range)
+#   mean loss = 0.08 - 0.06 e            (8 % at low elevation -> 2 % at peak)
+# Loss is bursty: p_good_to_bad = 0.02, p_bad_to_good = 0.2, so the channel is
+# bad 0.02 / 0.22 = 9.09 % of frames, mean bad burst 5 frames, mean good run
+# 50 frames. p_loss_bad falls from 0.5 to 0.15 with elevation and
+# p_loss_good is solved so the stationary loss hits the target at each
+# breakpoint: (1 - 0.0909) * p_loss_good + 0.0909 * p_loss_bad = mean loss.
+name: leo_narrow
+description: 8 min narrowband LEO pass, 2400-9600 bps with elevation, 3-8 ms delay, bursty loss 8 % to 2 %.
+delay_ms: 8
+rate_bps: 2400
+# Assumption: 256 bytes (AX.25 default PACLEN class frame).
+mtu_bytes: 256
+# Assumption: 64 KiB transmit buffer per direction (radio modem class).
+queue_limit_bytes: 65536
+gilbert_elliott:
+  p_good_to_bad: 0.02
+  p_bad_to_good: 0.2
+  p_loss_good: 0.038
+  p_loss_bad: 0.5
+pass:
+  duration_s: 480
+  breakpoints:
+    - {t_s:   0, rate_bps: 2400, p_loss_good: 0.0380, p_loss_bad: 0.500, delay_ms: 8.0}
+    - {t_s:  40, rate_bps: 4263, p_loss_good: 0.0300, p_loss_bad: 0.409, delay_ms: 6.7}
+    - {t_s:  80, rate_bps: 6000, p_loss_good: 0.0225, p_loss_bad: 0.325, delay_ms: 5.5}
+    - {t_s: 120, rate_bps: 7491, p_loss_good: 0.0160, p_loss_bad: 0.253, delay_ms: 4.5}
+    - {t_s: 160, rate_bps: 8635, p_loss_good: 0.0111, p_loss_bad: 0.197, delay_ms: 3.7}
+    - {t_s: 200, rate_bps: 9355, p_loss_good: 0.0080, p_loss_bad: 0.162, delay_ms: 3.2}
+    - {t_s: 240, rate_bps: 9600, p_loss_good: 0.0070, p_loss_bad: 0.150, delay_ms: 3.0}
+    - {t_s: 280, rate_bps: 9355, p_loss_good: 0.0080, p_loss_bad: 0.162, delay_ms: 3.2}
+    - {t_s: 320, rate_bps: 8635, p_loss_good: 0.0111, p_loss_bad: 0.197, delay_ms: 3.7}
+    - {t_s: 360, rate_bps: 7491, p_loss_good: 0.0160, p_loss_bad: 0.253, delay_ms: 4.5}
+    - {t_s: 400, rate_bps: 6000, p_loss_good: 0.0225, p_loss_bad: 0.325, delay_ms: 5.5}
+    - {t_s: 440, rate_bps: 4263, p_loss_good: 0.0300, p_loss_bad: 0.409, delay_ms: 6.7}
+    - {t_s: 480, rate_bps: 2400, p_loss_good: 0.0380, p_loss_bad: 0.500, delay_ms: 8.0}

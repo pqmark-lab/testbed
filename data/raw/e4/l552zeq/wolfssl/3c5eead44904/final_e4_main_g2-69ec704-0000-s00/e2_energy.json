@@ -1,0 +1,312 @@
+{
+  "samples": 463703840,
+  "power_on_sample": 1104960,
+  "trigger_edges": 40,
+  "trigger_pulses": 20,
+  "trials": 20,
+  "v_supply": 3.331,
+  "v_supply_source": "vrefint",
+  "lost_samples": 0,
+  "clock_log_flags": [
+    {
+      "sample": 8501888,
+      "short": 4966
+    },
+    {
+      "sample": 21002464,
+      "short": 18282
+    },
+    {
+      "sample": 23100128,
+      "short": 2397
+    },
+    {
+      "sample": 37599840,
+      "short": 2111
+    },
+    {
+      "sample": 80801600,
+      "short": 2302
+    },
+    {
+      "sample": 92599936,
+      "short": 2626
+    },
+    {
+      "sample": 93202432,
+      "short": 6340
+    },
+    {
+      "sample": 94200800,
+      "short": 20047
+    },
+    {
+      "sample": 94281120,
+      "short": 16714
+    },
+    {
+      "sample": 95283200,
+      "short": 22560
+    },
+    {
+      "sample": 96179200,
+      "short": 2755
+    },
+    {
+      "sample": 97277888,
+      "short": 25784
+    },
+    {
+      "sample": 98270784,
+      "short": 17065
+    },
+    {
+      "sample": 98355200,
+      "short": 7267
+    },
+    {
+      "sample": 100260128,
+      "short": 4472
+    },
+    {
+      "sample": 100355968,
+      "short": 21330
+    },
+    {
+      "sample": 101352320,
+      "short": 20892
+    },
+    {
+      "sample": 102350752,
+      "short": 2788
+    },
+    {
+      "sample": 103452448,
+      "short": 27837
+    },
+    {
+      "sample": 104452672,
+      "short": 19900
+    },
+    {
+      "sample": 105450720,
+      "short": 12601
+    },
+    {
+      "sample": 106454464,
+      "short": 19247
+    },
+    {
+      "sample": 107452768,
+      "short": 15682
+    },
+    {
+      "sample": 108451008,
+      "short": 11298
+    },
+    {
+      "sample": 108539968,
+      "short": 12221
+    },
+    {
+      "sample": 109344640,
+      "short": 4380
+    },
+    {
+      "sample": 109540928,
+      "short": 32777
+    },
+    {
+      "sample": 110625472,
+      "short": 33377
+    },
+    {
+      "sample": 111621728,
+      "short": 26979
+    },
+    {
+      "sample": 112620736,
+      "short": 30130
+    },
+    {
+      "sample": 113609728,
+      "short": 8393
+    },
+    {
+      "sample": 113701600,
+      "short": 6453
+    },
+    {
+      "sample": 114707744,
+      "short": 17962
+    },
+    {
+      "sample": 115710912,
+      "short": 15475
+    },
+    {
+      "sample": 116709248,
+      "short": 7110
+    },
+    {
+      "sample": 117707776,
+      "short": 6576
+    },
+    {
+      "sample": 118811520,
+      "short": 10091
+    },
+    {
+      "sample": 119809536,
+      "short": 9760
+    },
+    {
+      "sample": 120807936,
+      "short": 2463
+    },
+    {
+      "sample": 120905728,
+      "short": 6152
+    },
+    {
+      "sample": 122909920,
+      "short": 22207
+    },
+    {
+      "sample": 123908096,
+      "short": 17670
+    },
+    {
+      "sample": 126008384,
+      "short": 13554
+    },
+    {
+      "sample": 127008288,
+      "short": 10203
+    },
+    {
+      "sample": 128110400,
+      "short": 12513
+    },
+    {
+      "sample": 129110240,
+      "short": 12495
+    },
+    {
+      "sample": 130108416,
+      "short": 7746
+    },
+    {
+      "sample": 134211584,
+      "short": 4605
+    },
+    {
+      "sample": 135310016,
+      "short": 2626
+    },
+    {
+      "sample": 136308256,
+      "short": 7489
+    },
+    {
+      "sample": 137311744,
+      "short": 7885
+    },
+    {
+      "sample": 138310080,
+      "short": 2520
+    },
+    {
+      "sample": 140410688,
+      "short": 2614
+    },
+    {
+      "sample": 140908896,
+      "short": 8558
+    },
+    {
+      "sample": 141410560,
+      "short": 16863
+    },
+    {
+      "sample": 143411712,
+      "short": 9320
+    },
+    {
+      "sample": 200912896,
+      "short": 8234
+    },
+    {
+      "sample": 205912576,
+      "short": 4742
+    },
+    {
+      "sample": 260910752,
+      "short": 7647
+    },
+    {
+      "sample": 263012352,
+      "short": 3789
+    },
+    {
+      "sample": 320913056,
+      "short": 10898
+    },
+    {
+      "sample": 380915168,
+      "short": 10083
+    },
+    {
+      "sample": 423412128,
+      "short": 5624
+    },
+    {
+      "sample": 440912192,
+      "short": 8840
+    },
+    {
+      "sample": 446211200,
+      "short": 7796
+    },
+    {
+      "sample": 446812416,
+      "short": 2636
+    },
+    {
+      "sample": 447512064,
+      "short": 32831
+    },
+    {
+      "sample": 447740256,
+      "short": 77287
+    },
+    {
+      "sample": 447958208,
+      "short": 85342
+    },
+    {
+      "sample": 448019520,
+      "short": 49058
+    },
+    {
+      "sample": 449901088,
+      "short": 2402
+    },
+    {
+      "sample": 450603008,
+      "short": 2626
+    },
+    {
+      "sample": 454903808,
+      "short": 6233
+    },
+    {
+      "sample": 456501248,
+      "short": 3236
+    }
+  ],
+  "join": "20 pulses joined to 20 trials",
+  "pulse_vs_counter_ms_max": 2204.2110000000102,
+  "mean_gap_ma": 3.4285534659434624,
+  "lost_samples_in_pulses": 0
+}

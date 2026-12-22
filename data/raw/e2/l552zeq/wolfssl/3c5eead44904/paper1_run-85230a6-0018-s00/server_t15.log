@@ -1,0 +1,7 @@
+#e2_server,impl=e2_server,fw=85230a61482f,wolfssl=5.9.4,lib_commit=v5.9.4-stable-3c5eead44904,cell=a,group=X25519MLKEM768,auth=p256,suite=TLS13-AES256-GCM-SHA384,cookie=off,rto_s=5,retrans_rn=3,mtu=256,bind=127.0.0.1,port=46194,seed=16
+#sflight_header,session,idx,phase,dir,datagrams,bytes,records,t_first_ns,t_last_ns
+#srow_header,session,start_utc,result,err,handshake_ns,app_records,app_bytes,timeouts,retx_rounds,retx_datagrams,retx_bytes,datagrams_up,datagrams_down,bytes_up,bytes_down,flight_overflow,peer
+#sflight,0,0,hs,up,1,115,1,137184,137184
+#sflight,0,1,hs,down,1,77,1,232331,232331
+#srow,0,2026-11-16T16:46:52.126+00:00,stopped_hs,-308,0,0,0,0,0,0,0,1,1,115,77,0,127.0.0.1:55059
+#end_server,1

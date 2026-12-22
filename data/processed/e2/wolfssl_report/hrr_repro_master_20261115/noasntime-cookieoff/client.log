@@ -1,0 +1,4 @@
+connecting to 127.0.0.1:11112
+wolfSSL_connect error -308, error state on socket
+wolfSSL error, /tmp/hrr_master_20261115T170938Z/wolfssl/examples/client/client.c L 4279: wolfSSL_connect failed
+Using Post-Quantum KEM: X25519MLKEM768

@@ -1,0 +1,5 @@
+cell,profile,crypto,idle,run,n_echo,events_mj,handshake_mj,echoes_mj,idle_mj,pass_mj,pass_mah,idle_share,handshake_share,day_passes_mah,day_with_idle_mah
+a,ideal,asm,stop1lp,final_e3b_lp-a858bbb-0000-s00,90,25.7,5.9952,18.98,458.5,484.2,0.0408,0.9469,0.01238,0.245,3.72
+a,ideal,asm,wfi (final_e3_main),final_e3_main-a842f5f-0000-s00,90,23.85,6.1449,16.99,15529.3,15553.2,1.3092,0.9985,0.0004,7.855,125.6
+a,ideal,asm,busy (final_e3_main),final_e3_main-a842f5f-0010-s00,90,30.53,6.6164,23.14,36411.0,36441.5,3.0675,0.9992,0.00018,18.405,294.47
+a,ideal,asm,stop1 (final_e3b_main),final_e3b_main-6bcabfa-0000-s00,90,21.52,5.8003,15.04,1165.4,1187.0,0.0999,0.9819,0.00489,0.599,9.44

@@ -1,0 +1,70 @@
+{
+  "argv": [
+    "--profile",
+    "/home/user/PQC_testbed_p3/docs/wolfssl_hrr_loss.yaml",
+    "--seed",
+    "1",
+    "--serial",
+    "/dev/pts/7",
+    "--udp-bind",
+    "127.0.0.1:45918",
+    "--udp-peer",
+    "127.0.0.1:46826",
+    "--log",
+    "/home/user/PQC_testbed/runs/p3/hrr/1/link.csv",
+    "--rto-ms",
+    "1000",
+    "--mtu",
+    "256"
+  ],
+  "emulator_version": "0.2.0",
+  "flight_check": [],
+  "mode": "serial_udp",
+  "numpy": "2.5.4",
+  "profile_name": "wolfssl_hrr_loss",
+  "profile_path": "/home/user/PQC_testbed_p3/docs/wolfssl_hrr_loss.yaml",
+  "profile_sha256": "d642a210c1d23cdec304ee811ebb2b7e6652296c10a19ff87124be912ea6773b",
+  "python": "3.14.4",
+  "rto_check_mtu": 256,
+  "rto_ms": 1000.0,
+  "seed": 1,
+  "started_utc": "2026-12-02T05:00:02.692+00:00",
+  "summary": {
+    "directions": {
+      "ground_to_mcu": {
+        "bytes_forwarded": 47,
+        "crc_drop": 0,
+        "drop": 1,
+        "drop_closed": 0,
+        "drop_queue_full": 0,
+        "flushed": 0,
+        "forward": 1,
+        "oversize": 0,
+        "total": 2
+      },
+      "mcu_to_ground": {
+        "bytes_forwarded": 230,
+        "crc_drop": 0,
+        "drop": 0,
+        "drop_closed": 0,
+        "drop_queue_full": 0,
+        "flushed": 0,
+        "forward": 2,
+        "oversize": 0,
+        "total": 2
+      }
+    },
+    "duration_s": 128.214753,
+    "profile": "wolfssl_hrr_loss",
+    "reason": "stopped",
+    "seed": 1,
+    "trial_phase": "restart",
+    "trials": 1
+  },
+  "tags": [],
+  "trial_phase": "restart",
+  "trials_log": "link_trials.csv",
+  "wake_preamble_gap_s": null,
+  "wake_preamble_ms": null,
+  "wake_preambles": 0
+}

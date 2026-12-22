@@ -1,0 +1,11 @@
+{
+ "campaign": "e2_rn255",
+ "commit": "cea97b1a4c0b2cd6553d1afb580118ad9f67d019",
+ "file_sha256": "a94a169581d9cbf1f5a1739b2e6bbde469c82152f1867456a3c2801111bb2cd6",
+ "first_trial": 0,
+ "image_sha256": "a500df594c62e705a58c6e3f6949ed776bc3e644af13e1d6187b04c97aff6df5",
+ "index": 0,
+ "run_id": "e2_rn255-cea97b1-0000",
+ "segment": "e2_rn255-cea97b1-0000-s00",
+ "summarise": true
+}

@@ -1,0 +1,118 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-08T19:49:31-05:00",
+  "board": {
+    "name": "NUCLEO-L552ZE-Q",
+    "mcu": "STM32L552ZET6Q (Cortex-M33F, TrustZone disabled)",
+    "id": "l552zeq",
+    "stlink_firmware": "V2J34M25",
+    "stlink_vid_pid": "0483:374B",
+    "target_voltage_v": "3.259631",
+    "dbgmcu_idcode": "0x20016472",
+    "dev_id": "0x472",
+    "rev_id": "0x2001"
+  },
+  "clock": {
+    "sysclk_hz": 20000000,
+    "note": "HSI16 -> PLL M=1 N=10 R=/8, range 1, 0 WS, ICACHE on (same SYSCLK and WS as the L4R5ZI)",
+    "measured_hz": 20034560,
+    "measured_deviation": 0.0017279947481496638,
+    "clock_check": {
+      "path": "data/raw/e1/l552zeq/clockcheck/20261109T002903Z_ref_fw5b86258e600e/clockcheck.json",
+      "sha256": "f3c46b5097fe5e47055f6a947a6a4bd2657fed712f8f6c688cffb9c550524a51",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 20052441.18834477,
+          "max_residual_s": 0.013453824520380025,
+          "span_s": 8.966135036,
+          "accepted": false
+        },
+        {
+          "attempt": 2,
+          "measured_hz": 20034559.894962993,
+          "max_residual_s": 0.00041224547193285087,
+          "span_s": 8.984512602,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "libcrux_os": "libcrux libcrux_sha3 (generated C, generic_keccak keccakf1600, portable instance), the copy each extraction carries (ML-KEM: libcrux_sha3_portable.c; ML-DSA: libcrux_sha3_internal.h); -Os"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "5b86258e600e056fc728ba50cc05355a29e7c2b7",
+    "dirty": false
+  },
+  "libs": {
+    "libcrux": {
+      "path": "libs/libcrux",
+      "commit": "42d68bd49b244b09bd02626c6ffa95e54dc64f91",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m33 -mthumb -mfloat-abi=hard -mfpu=fpv5-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; libs -std=gnu99; link nosys.specs (full newlib)",
+  "seed": "1",
+  "iterations": "400",
+  "commands": [
+    "make -C firmware/harness BOARD=l552zeq CLOCK=ref STACK_REGION=sram1 LIB=libcrux ITERATIONS=400 SEED=1 MSG_BYTES=59 UART=vcp LCX_OPT=Os ALGS=ML-KEM-1024",
+    "python -m orchestrator.capture --cfg interface/stlink.cfg --cfg target/stm32l5x.cfg --image build/harness/l552zeq-libcrux-ml-kem-1024-os-stksram1/harness_l552zeq.elf --tty /dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L552-1-if02 --baud 115200 --after '#end,' --until '\\n'"
+  ],
+  "images": {
+    "build/harness/l552zeq-libcrux-ml-kem-1024-os-stksram1/harness_l552zeq.elf": "294ee1d754982078c4993c851ee2fb8db70147df555a6cc786af8dd8f8b952c4"
+  },
+  "files": {
+    "harness_l552zeq.elf": "294ee1d754982078c4993c851ee2fb8db70147df555a6cc786af8dd8f8b952c4",
+    "harness_l552zeq.map": "413d1f94c60fd9f0987560242c63474c0e263de77739efc0e9db6b7a53131ffa",
+    "openocd.log": "d8be2a51103f74d7e5b5f488af2a15172631dbcb9aeddee76ce6122f3cbc95db",
+    "segment.json": "474b0abc67acd806bbba67dc9390224ea4c518864e7525ed213594706a998280",
+    "serial.csv": "a14f473d2ed61dbe66502c626d9772cf43c27117c8443310352c4745f9068a09"
+  },
+  "notes": [
+    "harness LIB=libcrux impl=libcrux_os CLOCK=ref ALGS=ML-KEM-1024 UART=vcp; serial: LPUART1 via ST-LINK VCP (/dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L552-1-if02), 115200 8N1, text mode",
+    "capture exit status 0"
+  ],
+  "campaign": {
+    "campaign": "final_e1_l552_lcx",
+    "commit": "5b86258e600e056fc728ba50cc05355a29e7c2b7",
+    "file_sha256": "778a721ddccb99127f87f4733703ff34986b34d514e8b4049472f3c48a96bd6f",
+    "first_trial": 0,
+    "image_sha256": "294ee1d754982078c4993c851ee2fb8db70147df555a6cc786af8dd8f8b952c4",
+    "index": 1,
+    "qualified": true,
+    "run_id": "final_e1_l552_lcx-5b86258-0001",
+    "segment": "final_e1_l552_lcx-5b86258-0001-s00",
+    "summarise": true
+  },
+  "algs": [
+    "ML-KEM-1024"
+  ],
+  "stack_region": {
+    "region": "sram1",
+    "regions": [
+      "sram1"
+    ],
+    "stack_reserve": [
+      "0x20000000",
+      "0x20024000"
+    ],
+    "data_bss": [
+      "0x20024000",
+      "0x200298c0"
+    ],
+    "data_bss_regions": [
+      "sram1"
+    ]
+  }
+}

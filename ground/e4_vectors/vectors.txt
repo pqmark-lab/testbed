@@ -1,0 +1,13 @@
+E4 vectors (ground/e4_sign), seed 1. NOT CRYPTOGRAPHIC KEYS: deterministic test vectors.
+image = SHAKE256("pqc-testbed e4 image <seed>", 65536)
+image            65536 bytes  sha256 9bf143d27b18b139831f9c44332575fea0c5846608d91905fdf86e82053b1a5b
+mldsa44_pk        1312 bytes  sha256 2e8030db975a80b4377bbb7a03b370fac78f3af5aaf3382b2e7157198f2e4453
+mldsa44_sig       2420 bytes  sha256 7f5dbb68f23185bb424785475fbc41cf4bebc64f82c9ec34db5122dd4bb5d90e
+mldsa44_mu          64 bytes  sha256 cbcb91e7a3b4cbd7024e385a3ff0acb731a9cf7b8747ac69d2c06101aa9a1cf9
+slhdsa128s_pk       32 bytes  sha256 5506c6c4b75edfadcd5e53f45e57dbfd55d60298b26a2af8e8212a646db17128
+slhdsa128s_sig    7856 bytes  sha256 f2b18515e4a367236b21414e2f47b28ca5bc1bc3098efc6ed5636562baaf93ca
+lms_pk              60 bytes  sha256 88413c2d234641079eccf740aa0880e5a13fb2e921ee64977c2f9a5fa9c051ca
+lms_sig           1456 bytes  sha256 e78b78dfb539837222a09511ab1869e224a2ed5f896419fc1d87b25f8063ee65
+ecdsa_pk            64 bytes  sha256 1a204d978b013590998d7afd8ac22f0bb8fb4f500a3ecb87b49c66cf910c2d66
+ecdsa_sig           64 bytes  sha256 ad8f156c72ffc62b473e741bac5079e30e23ab80bb502e64e8b32637011f5b02
+libs: mldsa-native (ML-DSA-44), slhdsa-c (SLH-DSA-SHAKE-128s), wolfssl/wolfcrypt (LMS L1 H10 W8, ECDSA P-256), at the submodule commits of the checkout that built e4_sign (LAB_NOTEBOOK.md)

@@ -1,0 +1,91 @@
+trial,event,utc,t_s,pid,rc,note
+0,start,2026-11-09T15:04:49.955+00:00,0.002,9886,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 1
+0,ready,2026-11-09T15:04:49.961+00:00,0.008,9886,,udp 43887 bound after 0.006 s
+0,stop,2026-11-09T15:05:04.428+00:00,14.475,9886,0,after trial 0 (ok)
+1,start,2026-11-09T15:05:04.429+00:00,14.476,9895,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 2
+1,ready,2026-11-09T15:05:04.436+00:00,14.483,9895,,udp 43887 bound after 0.006 s
+1,stop,2026-11-09T15:05:06.023+00:00,16.070,9895,0,after trial 1 (ok)
+2,start,2026-11-09T15:05:06.024+00:00,16.071,9896,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 3
+2,ready,2026-11-09T15:05:06.030+00:00,16.077,9896,,udp 43887 bound after 0.006 s
+2,stop,2026-11-09T15:05:07.644+00:00,17.691,9896,0,after trial 2 (ok)
+3,start,2026-11-09T15:05:07.646+00:00,17.692,9897,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 4
+3,ready,2026-11-09T15:05:07.652+00:00,17.699,9897,,udp 43887 bound after 0.006 s
+3,stop,2026-11-09T15:05:09.437+00:00,19.484,9897,0,after trial 3 (ok)
+4,start,2026-11-09T15:05:09.438+00:00,19.485,9898,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 5
+4,ready,2026-11-09T15:05:09.444+00:00,19.491,9898,,udp 43887 bound after 0.006 s
+4,stop,2026-11-09T15:05:11.051+00:00,21.098,9898,0,after trial 4 (ok)
+5,start,2026-11-09T15:05:11.052+00:00,21.099,9899,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 6
+5,ready,2026-11-09T15:05:11.059+00:00,21.106,9899,,udp 43887 bound after 0.006 s
+5,stop,2026-11-09T15:05:12.650+00:00,22.697,9899,0,after trial 5 (ok)
+6,start,2026-11-09T15:05:12.652+00:00,22.698,9900,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 7
+6,ready,2026-11-09T15:05:12.658+00:00,22.705,9900,,udp 43887 bound after 0.006 s
+6,stop,2026-11-09T15:05:14.256+00:00,24.303,9900,0,after trial 6 (ok)
+7,start,2026-11-09T15:05:14.257+00:00,24.304,9901,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 8
+7,ready,2026-11-09T15:05:14.263+00:00,24.310,9901,,udp 43887 bound after 0.006 s
+7,stop,2026-11-09T15:05:15.865+00:00,25.912,9901,0,after trial 7 (ok)
+8,start,2026-11-09T15:05:15.867+00:00,25.914,9904,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 9
+8,ready,2026-11-09T15:05:15.873+00:00,25.920,9904,,udp 43887 bound after 0.006 s
+8,stop,2026-11-09T15:05:17.669+00:00,27.716,9904,0,after trial 8 (ok)
+9,start,2026-11-09T15:05:17.670+00:00,27.717,9905,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 10
+9,ready,2026-11-09T15:05:17.676+00:00,27.723,9905,,udp 43887 bound after 0.006 s
+9,stop,2026-11-09T15:05:19.291+00:00,29.338,9905,0,after trial 9 (ok)
+10,start,2026-11-09T15:05:19.292+00:00,29.339,9906,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 11
+10,ready,2026-11-09T15:05:19.298+00:00,29.345,9906,,udp 43887 bound after 0.006 s
+10,stop,2026-11-09T15:05:20.877+00:00,30.924,9906,0,after trial 10 (ok)
+11,start,2026-11-09T15:05:20.878+00:00,30.925,9907,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 12
+11,ready,2026-11-09T15:05:20.884+00:00,30.931,9907,,udp 43887 bound after 0.006 s
+11,stop,2026-11-09T15:05:22.491+00:00,32.537,9907,0,after trial 11 (ok)
+12,start,2026-11-09T15:05:22.492+00:00,32.539,9908,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 13
+12,ready,2026-11-09T15:05:22.498+00:00,32.545,9908,,udp 43887 bound after 0.006 s
+12,stop,2026-11-09T15:05:24.305+00:00,34.352,9908,0,after trial 12 (ok)
+13,start,2026-11-09T15:05:24.306+00:00,34.353,9909,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 14
+13,ready,2026-11-09T15:05:24.313+00:00,34.360,9909,,udp 43887 bound after 0.006 s
+13,stop,2026-11-09T15:05:25.910+00:00,35.957,9909,0,after trial 13 (ok)
+14,start,2026-11-09T15:05:25.911+00:00,35.958,9910,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 15
+14,ready,2026-11-09T15:05:25.918+00:00,35.965,9910,,udp 43887 bound after 0.006 s
+14,stop,2026-11-09T15:05:28.527+00:00,38.574,9910,0,after trial 14 (ok)
+15,start,2026-11-09T15:05:28.528+00:00,38.575,9911,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 16
+15,ready,2026-11-09T15:05:28.534+00:00,38.581,9911,,udp 43887 bound after 0.006 s
+15,stop,2026-11-09T15:05:30.127+00:00,40.174,9911,0,after trial 15 (ok)
+16,start,2026-11-09T15:05:30.129+00:00,40.175,9912,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 17
+16,ready,2026-11-09T15:05:30.135+00:00,40.182,9912,,udp 43887 bound after 0.006 s
+16,stop,2026-11-09T15:05:31.733+00:00,41.780,9912,0,after trial 16 (ok)
+17,start,2026-11-09T15:05:31.734+00:00,41.781,9913,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 18
+17,ready,2026-11-09T15:05:31.740+00:00,41.787,9913,,udp 43887 bound after 0.006 s
+17,stop,2026-11-09T15:05:34.531+00:00,44.578,9913,0,after trial 17 (ok)
+18,start,2026-11-09T15:05:34.532+00:00,44.579,9914,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 19
+18,ready,2026-11-09T15:05:34.539+00:00,44.585,9914,,udp 43887 bound after 0.006 s
+18,stop,2026-11-09T15:05:36.146+00:00,46.193,9914,0,after trial 18 (ok)
+19,start,2026-11-09T15:05:36.147+00:00,46.194,9915,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 20
+19,ready,2026-11-09T15:05:36.154+00:00,46.201,9915,,udp 43887 bound after 0.006 s
+19,stop,2026-11-09T15:05:37.747+00:00,47.794,9915,0,after trial 19 (ok)
+20,start,2026-11-09T15:05:37.748+00:00,47.795,9916,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 21
+20,ready,2026-11-09T15:05:37.755+00:00,47.801,9916,,udp 43887 bound after 0.006 s
+20,stop,2026-11-09T15:05:39.355+00:00,49.402,9916,0,after trial 20 (ok)
+21,start,2026-11-09T15:05:39.356+00:00,49.403,9917,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 22
+21,ready,2026-11-09T15:05:39.362+00:00,49.409,9917,,udp 43887 bound after 0.006 s
+21,stop,2026-11-09T15:05:40.969+00:00,51.016,9917,0,after trial 21 (ok)
+22,start,2026-11-09T15:05:40.970+00:00,51.017,9918,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 23
+22,ready,2026-11-09T15:05:40.977+00:00,51.023,9918,,udp 43887 bound after 0.006 s
+22,stop,2026-11-09T15:05:42.767+00:00,52.814,9918,0,after trial 22 (ok)
+23,start,2026-11-09T15:05:42.768+00:00,52.815,9919,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 24
+23,ready,2026-11-09T15:05:42.775+00:00,52.821,9919,,udp 43887 bound after 0.006 s
+23,stop,2026-11-09T15:05:44.569+00:00,54.616,9919,0,after trial 23 (ok)
+24,start,2026-11-09T15:05:44.570+00:00,54.617,9920,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 25
+24,ready,2026-11-09T15:05:44.576+00:00,54.623,9920,,udp 43887 bound after 0.006 s
+24,stop,2026-11-09T15:05:46.379+00:00,56.426,9920,0,after trial 24 (ok)
+25,start,2026-11-09T15:05:46.381+00:00,56.428,9921,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 26
+25,ready,2026-11-09T15:05:46.387+00:00,56.434,9921,,udp 43887 bound after 0.006 s
+25,stop,2026-11-09T15:05:47.996+00:00,58.043,9921,0,after trial 25 (ok)
+26,start,2026-11-09T15:05:47.997+00:00,58.044,9922,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 27
+26,ready,2026-11-09T15:05:48.004+00:00,58.050,9922,,udp 43887 bound after 0.006 s
+26,stop,2026-11-09T15:05:50.603+00:00,60.650,9922,0,after trial 26 (ok)
+27,start,2026-11-09T15:05:50.604+00:00,60.651,9923,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 28
+27,ready,2026-11-09T15:05:50.611+00:00,60.658,9923,,udp 43887 bound after 0.006 s
+27,stop,2026-11-09T15:05:52.211+00:00,62.258,9923,0,after trial 27 (ok)
+28,start,2026-11-09T15:05:52.212+00:00,62.259,9924,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 29
+28,ready,2026-11-09T15:05:52.218+00:00,62.265,9924,,udp 43887 bound after 0.006 s
+28,stop,2026-11-09T15:05:54.005+00:00,64.052,9924,0,after trial 28 (ok)
+29,start,2026-11-09T15:05:54.006+00:00,64.053,9925,,e2_server --cell a --port 43887 --mtu 1400 --cookie on --rto-s 1 --seed 30
+29,ready,2026-11-09T15:05:54.013+00:00,64.060,9925,,udp 43887 bound after 0.006 s
+29,stop,2026-11-09T15:05:55.625+00:00,65.672,9925,0,after trial 29 (ok)

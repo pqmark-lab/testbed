@@ -1,0 +1,15 @@
+wolfSSL v5.9.4-stable 3c5eead44904df64e6a5a1f4ebdce377d35a849a
+default    cookie off client exit 1             130.5 s  up   2 (252 B)  down   2, dropped 1, delivered sizes [47]  wolfSSL_connect error -308, error state on socket
+noasntime  cookie off client exit 1             129.9 s  up   2 (252 B)  down   2, dropped 1, delivered sizes [47]  wolfSSL_connect error -308, error state on socket
+default    cookie on  client ok                   4.9 s  up  19 (3568 B)  down  18, dropped 1, delivered sizes [168, 256, 256, 256, 256, 256] ...  
+== default-cookieoff: records on the link (decode_dtls.py)
+    0.979 up    126 B forward    handshake  version=fefd epoch=0 seq=0 length=113 handshake=client_hello message_seq=0 fragment=offset 0 length 101 of 101
+    1.095 down   77 B drop       handshake  version=fefd epoch=0 seq=0 length=64 handshake=server_hello/hello_retry_request message_seq=0 fragment=offset 0 length 52 of 52
+    1.995 up    126 B forward    handshake  version=fefd epoch=0 seq=1 length=113 handshake=client_hello message_seq=0 fragment=offset 0 length 101 of 101
+    2.112 down   47 B forward    ack  version=fefd epoch=0 seq=1 length=34 acked=[(0, 0), (0, 1)] hex=1afefd0000000000000001002200200000000000000000000000000000000000000000000000000000000000000001
+== noasntime-cookieoff: records on the link (decode_dtls.py)
+    0.973 up    126 B forward    handshake  version=fefd epoch=0 seq=0 length=113 handshake=client_hello message_seq=0 fragment=offset 0 length 101 of 101
+    1.090 down   77 B drop       handshake  version=fefd epoch=0 seq=0 length=64 handshake=server_hello/hello_retry_request message_seq=0 fragment=offset 0 length 52 of 52
+    2.000 up    126 B forward    handshake  version=fefd epoch=0 seq=1 length=113 handshake=client_hello message_seq=0 fragment=offset 0 length 101 of 101
+    2.115 down   47 B forward    ack  version=fefd epoch=0 seq=1 length=34 acked=[(0, 0), (0, 1)] hex=1afefd0000000000000001002200200000000000000000000000000000000000000000000000000000000000000001
+logs: scratch/hrr/v5.9.4-stable/out-hrr/<build>-cookie<on|off>/{client,server}.log, link.csv, payloads.csv

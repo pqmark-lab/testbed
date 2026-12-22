@@ -1,0 +1,12 @@
+{
+ "campaign": "final_e3b_lp",
+ "commit": "a858bbbeb8831c8490f81878e4abfcadee37abcc",
+ "file_sha256": "60f77c2722833c85e303c4df59dc6b1b354e71f76bee4dd28431f18fd8898196",
+ "first_trial": 0,
+ "image_sha256": "72941a525e73e304c7c5c8dd35e5081ccb866ecd652033b58286f76016f7bbbf",
+ "index": 0,
+ "qualified": true,
+ "run_id": "final_e3b_lp-a858bbb-0000",
+ "segment": "final_e3b_lp-a858bbb-0000-s00",
+ "summarise": false
+}

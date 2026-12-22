@@ -1,0 +1,248 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-11T07:25:21-05:00",
+  "board": {
+    "name": "NUCLEO-L552ZE-Q",
+    "mcu": "STM32L552ZET6Q (Cortex-M33F, TrustZone disabled)",
+    "id": "l552zeq",
+    "stlink_firmware": "V2J34M25",
+    "stlink_vid_pid": "0483:374B",
+    "target_voltage_v": "3.259631",
+    "dbgmcu_idcode": "0x20016472",
+    "dev_id": "0x472",
+    "rev_id": "0x2001"
+  },
+  "clock": {
+    "sysclk_hz": 110000000,
+    "note": "CLOCK=nominal: HSI16 -> PLL 110 MHz, range 0, 5 WS (firmware/l552zeq/platform.c)",
+    "measured_hz": 110212766,
+    "measured_deviation": 0.001934240872070836,
+    "clock_check": {
+      "path": "data/raw/e1/l552zeq/clockcheck/20261111T113503Z_nominal_fwb304326b4121/clockcheck.json",
+      "sha256": "0886e599f610038cf81ffab0e4aaef49e29e3c560e861a9c1d5aba5a25b25a7a",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 110212766.49592778,
+          "max_residual_s": 0.001965584899921641,
+          "span_s": 8.980707776,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "wolfssl_thumb2": "wolfSSL wolfcrypt/src/port/arm/thumb2-sha3-asm.S: Thumb-2 assembly Keccak-f[1600] (BlockSha3; WOLFSSL_ARMASM + WOLFSSL_ARMASM_THUMB2; E2 client, CRYPTO=asm)"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "ppk2-api": "0.9.2",
+    "host": "Linux 6.18.58.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "b304326b412108efac1d3809e6a37810f1b473ae",
+    "dirty": false
+  },
+  "libs": {
+    "wolfssl": {
+      "path": "libs/wolfssl",
+      "commit": "3c5eead44904df64e6a5a1f4ebdce377d35a849a",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m33 -mthumb -mfloat-abi=hard -mfpu=fpv5-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; wolfSSL -DWOLFSSL_USER_SETTINGS (firmware/e2_client/user_settings.h), CRYPTO=asm (-DE2_CRYPTO_ASM, wolfcrypt/src/port/arm/thumb2-*.S); link nano.specs + nosys.specs",
+  "seed": "client 1 (+ trial), server 1 (+ trial, own server), link 1 (reseeded per trial: seed:trial)",
+  "iterations": "10",
+  "commands": [
+    "make -C firmware/e2_client BOARD=l552zeq CELL=g CRYPTO=asm TRIALS=10 SEED=1 MTU=256 BAUD=921600 RTO_MS=5000 RETRANS_RN=3 THROTTLE=on APP_TIMEOUT_MS=30000 FIRST_TRIAL=0 IDLE=stop1 E4=ecdsa E4_RESUME=1",
+    "ssh ground-host-eth 'cd PQC_testbed && rm -rf runs/e2_ground/final_e4_resume40-b304326-0000-s00 && exec .venv/bin/python -m orchestrator.e2_ground --serial /dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-1-if00-port0 --baud 921600  --cell g --profile leo_narrow --trials 10 --mtu 256 --out-dir runs/e2_ground/final_e4_resume40-b304326-0000-s00 --seed 1 --link-seed 1 --cookie on --timeout 11490 --rto-ms 5000 --server-rto-ms 5000 --retrans-rn 3 --server own --first-trial 0  --e4 ecdsa --e4-corrupt-trial 9 --e4-idle-s 25  --flight client:5000:1622 --flight server:5000:1391 --trial-phase 240 --pass-gap-s 40'",
+    "python -m orchestrator.capture --cfg interface/stlink.cfg --cfg target/stm32l5x.cfg --adapter-serial STLINK-L552-1 --image build/e2_client/l552zeq-cellg-asm-mtu256-b921600-rto5000-thr-stop1-e4ecdsa-resume/e2_client_l552zeq.elf --tty /dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L552-1-if02 --baud 115200 --after '#end,' --until '\\n' --timeout 11430"
+  ],
+  "images": {
+    "build/e2_client/l552zeq-cellg-asm-mtu256-b921600-rto5000-thr-stop1-e4ecdsa-resume/e2_client_l552zeq.elf": "77d2dae1a0bd8d7003c6c01af79d10880861b8dc9dc025619d5f4187238b74cf"
+  },
+  "files": {
+    "e2.csv": "0314aedafb2e910999e5b4c49ca0c159aae138b40485db032e2b9385714f30ee",
+    "e2.json": "e75ecf5e10aed92d1a1a1aef8eb25c151a9d04fb39f295fa429e0169e6ce5087",
+    "e2_client_l552zeq.elf": "77d2dae1a0bd8d7003c6c01af79d10880861b8dc9dc025619d5f4187238b74cf",
+    "e2_client_l552zeq.map": "06f5bfbcc941498609e78d3dd447ff09e04bb414b0d49ae518f7ae3cd4c734ca",
+    "e2_e4.csv": "cdb1285ba46cc05cc4b406ab6943c31a0d5889c13b0affdd63330f02e40dcb36",
+    "e2_e4_pass.csv": "34de7de020855852bf4ffac925415633d2c016f3b396639481f049096e12dab1",
+    "e2_energy.csv": "de97f9f81ab866077369c91c9cc011259855a8d8019a804f7f09ac5bc61fffc5",
+    "e2_energy.json": "76db6f8949405842bf975251f0fc765d7e6b21af05d4e289356bd90532d10a43",
+    "e2_flights.csv": "3c2c8513b617d3a68805ac007f3d9ee24ccbfd2a1aeb3961f294a563c793bbce",
+    "e2_marks.csv": "553373d3dc6d65dd693c9e942954adc2b1e8db3752458ab3c95d61613b75c0c6",
+    "e2_server_flights.csv": "bbda45696f08c41990c92e282489bed76cd80e26b7d9b5c93aa371f2f9ecddb4",
+    "e2_stop1.csv": "7ca0b3365672a153d3bc9e9f7450e3936afa527a1317409f82fc9feff40fe54c",
+    "e2_temp.csv": "dc740c9fcdcc071e22a179ea50242e625b254216a8b5eacc463b17e82dd8f751",
+    "emulator.log": "ec2e093e25210cc2eb8519882c048115bec6af0579533d59a8b1182c181f923e",
+    "energy_record.log": "271865b1ad480712399481c8350f0edb8919ac76d84f45753270785efb05c3af",
+    "ground.json": "dc588d952b30059bd82e47b5eb04ced8a276a6eb9ecb256c909b738880c81b66",
+    "ground.log": "26f47f99b6b448e2ff1814d42e29119837211d12b43d1f067fe6c32926bd7ebe",
+    "ground_check.json": "66fe7fed69c4c37342f3eb0b142a9d2e45ac3961fa6da733da8d3c535144f056",
+    "link.csv": "813b1999e8b9c8846e540e93326bfc4c66e7cbb6324bb5989a198e8fa13c3e77",
+    "link.csv.meta.json": "0a3e880103e833dd0df7a660fbff58cfa48197188cd17a12a3582d2a8a60c310",
+    "link_trials.csv": "b4fb442c25739ad390b4c67ee3d566cf0f6a22660324f11886c820b54af8f611",
+    "openocd.log": "18d68460e1440cec51a0172d49226ab127266b514fbe9abc0815653bd215ac83",
+    "power_off.json": "6f5e1b9e324b674355819799306cf0390f35758c5941178729e079214a4763b1",
+    "power_on.json": "b64af4dadc1362ad9cc0153d5c69284b1797c4aa887e9437a02eb7118a714a07",
+    "ppk2.json": "e66b446b44d6793cdd09f4df0049af5ed3846a5e51dff2246b272d6f01cfeb3c",
+    "ppk2_clock.csv": "dbd40d30e0b8c678e6b110b0146296d7f2dc78f9506be932ffa76083f052d2b4",
+    "ppk2_raw.bin": "26dd875676479a3ac896870760fc9b612247e4104270269375e939392bfc4fd9",
+    "segment.json": "a7b890e6cfdf02b1234c3e4dc68308a2292619938347ec55c9c0abe0a3a851fd",
+    "server.csv": "c8586725e4fe0c7460115d1f27fe6d5e33f02530522909d925efa14a746f7318",
+    "server_t00.log": "36f67a47f38cd4b9d818f07b42b1e4e577a4a24513bee73a67f9df1e2c362eb4",
+    "server_t01.log": "a11183738349ee5519df0fc03e448d61ed6ca3ab3d97837275f3af20762ebc2a",
+    "server_t02.log": "abf32757364bd0fcb592d0fa36e75612a8ef1513049505c9dff671b318d444ff",
+    "server_t03.log": "28bf95a45a5d8d11104147df7a11885bddbeccfae5e3526efcfadfe6e1f4f152",
+    "server_t04.log": "23b25f187a3774d3bb65b32152af64b71ea4c8d0fe04c170f98b50b50db128da",
+    "server_t05.log": "f05848740c2e7741671d02021f2e86453b6f8c007ebd9cdd9e9a3e244079a81e",
+    "server_t06.log": "08c3000e9405a35e0fbb055d319cff756b579de00b318ef17622c908922374b1",
+    "server_t07.log": "c4edf3390bc21807b12ed1619bf0022ba9f71aa44d2edacaccbdc2d97760348f",
+    "server_t08.log": "9c6b6c235fbae9761bb41ade638546c2f6be5522ae39b9ac2345cca3a79345cb",
+    "server_t09.log": "dc18a626d2d25bd950e8ca72b0ed2f397bc5bae0c5cdd75589a39632ad94f53a",
+    "servers.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vcp.log": "f25e415c43032c718d4c36fcbb8f011516af86b5759824a6c896457e84a719ff"
+  },
+  "notes": [
+    "ENERGY=1: PPK2 recorded for the whole run (orchestrator.energy record, power cycle after flashing), joined by orchestrator.e2_energy (exit 0): e2_energy.csv, e2_energy.json; ppk2_raw.bin git-ignored",
+    "ground pi4b: emulator and server on ground-host-eth (/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-1-if00-port0), their command lines as run there in ground.json; VCP lines fed over ssh (tail -F vcp.live); pre-run check and 50-ping summary in ground_check.json",
+    "E2 spike (stage 8/8b/8c/9) cell g, profile leo_narrow, CRYPTO=asm, cookie on, MTU 256, USART2 921600 8N1 SLIP via FTDI (/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-1-if00-port0 on pi4b); VCP /dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L552-1-if02; ground pi4b",
+    "client RTO_MS=5000 (wolfSSL_dtls_set_timeout_init), RETRANS_RN=3 (DTLS13_RETRANS_RN_SIZE), THROTTLE=on (DTLS13_MIN_RTX_INTERVAL, user_settings.h), APP_TIMEOUT_MS=30000, app retries 3 at RTO, trials 0..9 of 10; server: ground/e2_server on pi4b (build/ground/e2_server/e2_server, sha256 a14a0442132ef190, make -C ground/e2_server RETRANS_RN=3 on the ground): cookie on, RTO 5 s, RETRANS_RN 3, DRBG seed SEED + trial; one process per trial",
+    "emulator trial phase: 240.0 (emulator/trials.py; link_trials.csv); SLIP frames carry a CRC-16 both ways",
+    "certificates: data/certs/test (TEST ONLY), SHA256SUMS 629d120190d82701",
+    "capture exit status 0, e2_capture exit status 0"
+  ],
+  "crypto": "asm",
+  "campaign": {
+    "campaign": "final_e4_resume40",
+    "commit": "b304326b412108efac1d3809e6a37810f1b473ae",
+    "file_sha256": "a8a6d08e5f4ae56beaff1496a9e5ff90083fe197339b543ee77580494d4aeacf",
+    "first_trial": 0,
+    "image_sha256": "77d2dae1a0bd8d7003c6c01af79d10880861b8dc9dc025619d5f4187238b74cf",
+    "index": 0,
+    "qualified": true,
+    "run_id": "final_e4_resume40-b304326-0000",
+    "segment": "final_e4_resume40-b304326-0000-s00",
+    "summarise": false
+  },
+  "valid": true,
+  "valid_reason": "complete: #end and 10 rows (trials 0..9)",
+  "ground": {
+    "id": "pi4b",
+    "host": "ground-host-eth",
+    "mgmt_host": "ground-host",
+    "repo": "~/PQC_testbed",
+    "path": "direct cable 192.0.2.0/24 (Pi eth0 192.0.2.2, laptop eth3 192.0.2.1)",
+    "measurement_ok": true,
+    "qualified": true,
+    "utc": "2026-11-11T11:35:22+00:00",
+    "iface": "eth0",
+    "platform": {
+      "model": "Raspberry Pi 4 Model B Rev 1.4 (revision d03114, BCM2711, 4x Cortex-A72 at 1.8 GHz, 8 GB)",
+      "os": "Debian GNU/Linux 13.7 (trixie), Raspberry Pi OS image 2026-10-06 (pi-gen stage4, desktop)",
+      "kernel": "6.18.50+rpt-rpi-v8 (SMP PREEMPT, aarch64)",
+      "cpu_governor": "performance, pinned at boot by /etc/systemd/system/pqc-cpu-governor.service (enabled 2026-10-30; ARM 1.8 GHz held across a reboot; boost 0). Was the kernel default ondemand (600-1800 MHz); the image has no cpufrequtils and no raspi-config governor service. A measurement setting, like the board's clock",
+      "ftdi_latency_timer_ms": 1
+    },
+    "remote": {
+      "head": "b304326b412108efac1d3809e6a37810f1b473ae",
+      "dirty": "0",
+      "governor": "performance",
+      "governor_unit": "active",
+      "throttled": "0x0",
+      "temp_c": "55.0",
+      "arm_hz": "1800457088",
+      "kernel": "6.18.50+rpt-rpi-v8",
+      "chrony_leap": "Normal",
+      "chrony_offset": "0.000594834 seconds fast of NTP time",
+      "link_speed": "1000",
+      "link_duplex": "full",
+      "ftdi": "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-1-if00-port0",
+      "ftdi_latency_timer": "1",
+      "server_bin": "build/ground/e2_server/e2_server",
+      "server_sha256": "a14a0442132ef19033ed2057eeac1b6de935fe1309190eb7b2d0f45ec0ff544e"
+    },
+    "ping": {
+      "addr": "192.0.2.2",
+      "count": 50,
+      "interval_s": 0.2,
+      "lost": 0,
+      "min_ms": 1.361,
+      "avg_ms": 1.851,
+      "max_ms": 3.495,
+      "mdev_ms": 0.398,
+      "flags": [
+        "avg_ms 1.851 > 1.2"
+      ],
+      "bounds": {
+        "avg_ms": 1.2,
+        "max_ms": 5.0,
+        "mdev_ms": 0.4,
+        "loss_per_200": 1
+      }
+    },
+    "e4": {
+      "scheme": "ecdsa",
+      "expected": {
+        "image": "65536:9bf143d27b18b139831f9c44332575fea0c5846608d91905fdf86e82053b1a5b",
+        "ecdsa_sig": "64:ad8f156c72ffc62b473e741bac5079e30e23ab80bb502e64e8b32637011f5b02"
+      },
+      "ground": {
+        "image": "65536:9bf143d27b18b139831f9c44332575fea0c5846608d91905fdf86e82053b1a5b",
+        "ecdsa_sig": "64:ad8f156c72ffc62b473e741bac5079e30e23ab80bb502e64e8b32637011f5b02"
+      }
+    },
+    "ftdi_latency_ms_required": 1,
+    "ready": true,
+    "problems": [],
+    "after": {
+      "utc": "2026-11-11T12:23:00+00:00",
+      "throttled": "0x0",
+      "temp_c": "57.4",
+      "arm_hz": "1800457088"
+    }
+  },
+  "archive_sha256": "ad5bd81fc6de3bfd99e0b3e1e3f6fe60e7efe0716406ef08431e280c527e697f",
+  "archive_location": [
+    "/raw-archive/e4_l552zeq_wolfssl_3c5eead44904_final_e4_resume40-b304326-0000-s00.tar"
+  ],
+  "energy": {
+    "v_supply": 3.3,
+    "vdd_mv": 3300,
+    "sample_hz": 100000,
+    "off_ms": 500,
+    "samples": 284420096,
+    "ppk2_port": "/dev/serial/by-id/usb-Nordic_Semiconductor_PPK2_PPK2-1-if01",
+    "ppk2_raw_sha256": "26dd875676479a3ac896870760fc9b612247e4104270269375e939392bfc4fd9",
+    "decoder": "orchestrator.energy.decode (= ppk2-api 0.9.2 get_samples)",
+    "ppk2_hw": "40007",
+    "ppk2_json": {
+      "path": "data/raw/e4/l552zeq/wolfssl/3c5eead44904/final_e4_resume40-b304326-0000-s00/ppk2.json",
+      "sha256": "e66b446b44d6793cdd09f4df0049af5ed3846a5e51dff2246b272d6f01cfeb3c"
+    }
+  },
+  "stack_region": {
+    "region": "sram1",
+    "regions": [
+      "sram1"
+    ],
+    "stack_reserve": [
+      "0x20000000",
+      "0x20012000"
+    ],
+    "data_bss": [
+      "0x20012000",
+      "0x2001adc8"
+    ],
+    "data_bss_regions": [
+      "sram1"
+    ]
+  }
+}

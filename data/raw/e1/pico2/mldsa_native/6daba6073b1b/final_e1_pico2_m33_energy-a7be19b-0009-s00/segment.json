@@ -1,0 +1,12 @@
+{
+ "campaign": "final_e1_pico2_m33_energy",
+ "commit": "a7be19bb280761986fcbcf6678a4fc08c667d613",
+ "file_sha256": "4fe898862160265561b7f8281a1a4c7a37b4b93b484580d843b8a9a2741363ac",
+ "first_trial": 0,
+ "image_sha256": "7aee4c5c976e7a2ec2b44c3ea844f68ce7ff00b6b722a9537c0a1f15e1b78bf0",
+ "index": 9,
+ "qualified": true,
+ "run_id": "final_e1_pico2_m33_energy-a7be19b-0009",
+ "segment": "final_e1_pico2_m33_energy-a7be19b-0009-s00",
+ "summarise": true
+}

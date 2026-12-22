@@ -1,0 +1,976 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pqmark.org/schema/pqmark_schema.json",
+  "x-version": "0.1.8",
+  "$comment": "This repository drafts the schema; once agreed the testbed owns it (release/pqmark_schema.json) and this file is a pinned copy of the version in x-version. Objects stay open to unknown properties so that minor versions are tolerated. Dimension values, measure names and registry entries are open sets: no board, library, stack or experiment is named here.",
+  "title": "PQMark data bundle",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "source",
+    "registry",
+    "experiments",
+    "figures",
+    "findings",
+    "run_index"
+  ],
+  "properties": {
+    "schema_version": {
+      "description": "Semver of the schema this bundle conforms to. The loader refuses an unknown major version.",
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    },
+    "registry": {
+      "$ref": "#/$defs/registry"
+    },
+    "experiments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/experiment"
+      }
+    },
+    "figures": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/figure"
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/finding"
+      }
+    },
+    "run_index": {
+      "description": "Every run id used anywhere in the bundle, mapped to where it can be verified.",
+      "type": "object",
+      "propertyNames": {
+        "$ref": "#/$defs/id"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/run"
+      }
+    },
+    "corrections": {
+      "description": "Optional. Accepted corrections to the dataset, listed publicly on the site. Absent means none yet.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/correction"
+      }
+    },
+    "publications": {
+      "description": "Optional. Papers, preprints, standards contributions and issues.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/publication"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "run_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/id"
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "synthetic",
+        "data_status",
+        "testbed_tag",
+        "testbed_commit",
+        "bundle_date",
+        "dataset_doi",
+        "manifest_base_url"
+      ],
+      "properties": {
+        "synthetic": {
+          "description": "True only for a hand-made sample. Must agree with data_status.",
+          "type": "boolean"
+        },
+        "data_status": {
+          "description": "Drives the footer label.",
+          "enum": ["synthetic", "development", "final"]
+        },
+        "release": {
+          "description": "Optional (0.1.6). The public release the bundle is built for (\"1.0\"), from its scope file (release/scopes/<version>.yaml).",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "public_tag": {
+          "description": "Optional (0.1.7). The tag of the public source tree (\"v1.0\"). testbed_commit and every manifest's commit refer to the development history, which is not published; the published source for all of them is this tag. Link this tag; print testbed_commit as text.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "testbed_tag": {
+          "description": "The tag the bundle was built from. Null only for a synthetic sample.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "testbed_commit": {
+          "description": "The commit of that tag. Null only for a synthetic sample.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "bundle_date": {
+          "$ref": "#/$defs/date"
+        },
+        "dataset_doi": {
+          "description": "Null until the dataset has a DOI. When set, it wins over the site's placeholder.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "manifest_base_url": {
+          "description": "Absolute URL ending in a slash; a run's manifest link is this base followed by its run_index manifest path.",
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://.*/$"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": ["synthetic"],
+            "properties": {
+              "synthetic": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data_status": {
+                "const": "synthetic"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "data_status": {
+                "enum": ["development", "final"]
+              },
+              "testbed_tag": {
+                "type": "string"
+              },
+              "testbed_commit": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "registry_entry": {
+      "description": "Anything the registry publishes. id is what dimension values refer to; further properties are open.",
+      "type": "object",
+      "required": ["id", "name"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "default": {
+          "description": "Schema 0.1.5. True on an entry the site shows by default: a dimension whose entries carry it opens filtered to them, and the reader removes that filter like any other.",
+          "type": "boolean"
+        },
+        "shown_with": {
+          "description": "Schema 0.1.5. The ids, in the same registry section, of the entries this one stands beside: wherever a row with one of them is shown, the rows with this entry for the same library, board and unregistered conditions are shown with it, and a filter does not remove them.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "board": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/registry_entry"
+        }
+      ],
+      "required": ["core"],
+      "properties": {
+        "core": {
+          "description": "Id of an entry in registry.cores.",
+          "$ref": "#/$defs/id"
+        },
+        "flash_kib": {
+          "description": "Schema 0.1.8. Flash the board's linker scripts declare (KiB): what the firmware may use (memory_source).",
+          "type": "integer"
+        },
+        "sram_kib": {
+          "description": "Schema 0.1.8. RAM the board's linker scripts declare (KiB): what the firmware may use (memory_source).",
+          "type": "integer"
+        },
+        "memory_source": {
+          "description": "Schema 0.1.8. The linker scripts flash_kib and sram_kib are read from, paths in the testbed's repository.",
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "clocks": {
+          "description": "Schema 0.1.8. The core clocks the board's released runs ran at, from their manifests: the registry's name for the setting (ref, nominal), its frequency and the experiments that used it.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "hz", "experiments"],
+            "properties": {
+              "name": {"$ref": "#/$defs/text"},
+              "hz": {"type": "integer"},
+              "experiments": {"type": "array", "items": {"$ref": "#/$defs/id"}}
+            }
+          }
+        }
+      }
+    },
+    "ground": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/registry_entry"
+        }
+      ],
+      "properties": {
+        "hardware": {
+          "description": "Schema 0.1.8. The ground computer, as its registry entry records it.",
+          "$ref": "#/$defs/text"
+        },
+        "roles": {
+          "description": "Schema 0.1.8. What runs on it in a run that uses it (the link emulator, the DTLS server).",
+          "type": "array",
+          "items": {"$ref": "#/$defs/text"}
+        },
+        "experiments": {
+          "description": "Schema 0.1.8. The experiments whose released runs name this ground in their manifests; empty if none does.",
+          "type": "array",
+          "items": {"$ref": "#/$defs/id"}
+        }
+      }
+    },
+    "link_profile": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/registry_entry"
+        }
+      ],
+      "properties": {
+        "parameters": {
+          "description": "Schema 0.1.8. The profile's parameters, read from its file (source). Ranges are [min, max]: over a pass profile's breakpoints, or one value twice. Loss is a Gilbert-Elliott channel: the state transition probabilities and the loss probability in each state.",
+          "type": "object",
+          "required": ["rate_bps", "delay_ms", "mtu_bytes", "loss", "pass", "source"],
+          "properties": {
+            "rate_bps": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+            "delay_ms": {"description": "One-way delay.", "type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+            "mtu_bytes": {"type": "integer"},
+            "loss": {"type": "object", "required": ["model"]},
+            "pass": {"description": "True when the parameters follow a satellite pass over time.", "type": "boolean"},
+            "pass_duration_s": {"type": ["number", "null"]},
+            "source": {"type": "string"}
+          }
+        }
+      }
+    },
+    "library": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/registry_entry"
+        },
+        {
+          "if": {
+            "required": ["kind"],
+            "properties": {
+              "kind": {
+                "const": "vendor"
+              }
+            }
+          },
+          "then": {
+            "description": "Rule 3: a vendor row carries package, version, SHA-256 and licence note.",
+            "required": ["package", "licence_note"],
+            "properties": {
+              "hash": {
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          }
+        }
+      ],
+      "required": ["kind", "version", "hash"],
+      "properties": {
+        "kind": {
+          "enum": ["open", "vendor"]
+        },
+        "version": {
+          "$ref": "#/$defs/text"
+        },
+        "hash": {
+          "description": "SHA-256 for a vendor library; a source hash for an open one.",
+          "$ref": "#/$defs/text"
+        },
+        "package": {
+          "$ref": "#/$defs/text"
+        },
+        "licence_note": {
+          "description": "For a vendor library, rule 3's note. Schema 0.1.8: for an open library, its licence as the project states it, from the release's NOTICE.",
+          "$ref": "#/$defs/text"
+        },
+        "vendor_statement": {
+          "description": "Shown verbatim beside the row with its date. Null or absent when the vendor has given none.",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "required": ["text", "date"],
+              "properties": {
+                "text": {
+                  "$ref": "#/$defs/text"
+                },
+                "date": {
+                  "$ref": "#/$defs/date"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "registry": {
+      "type": "object",
+      "required": [
+        "boards",
+        "cores",
+        "libraries",
+        "stacks",
+        "grounds",
+        "link_profiles",
+        "protocols"
+      ],
+      "properties": {
+        "boards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/board"
+          }
+        },
+        "cores": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registry_entry"
+          }
+        },
+        "libraries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/library"
+          }
+        },
+        "stacks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registry_entry"
+          }
+        },
+        "grounds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ground"
+          }
+        },
+        "link_profiles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link_profile"
+          }
+        },
+        "protocols": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registry_entry"
+          }
+        },
+        "value_lists": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/value_list"
+          }
+        },
+        "withheld_reasons": {
+          "description": "Why a file a manifest names is not in the public export.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/registry_entry"
+          }
+        }
+      }
+    },
+    "dimension": {
+      "type": "object",
+      "required": ["name", "label"],
+      "properties": {
+        "name": {
+          "description": "The key used in each row's dimensions.",
+          "$ref": "#/$defs/id"
+        },
+        "label": {
+          "$ref": "#/$defs/text"
+        },
+        "registry": {
+          "description": "If present, values are ids in this section of the registry, so the site can show names and details.",
+          "$ref": "#/$defs/id"
+        },
+        "filter": {
+          "description": "Optional (0.1.6). false on a dimension that identifies a row (a trial index) rather than grouping rows: the site shows it in the table and the row details, not in the filters. Default true.",
+          "type": "boolean"
+        },
+        "always_shown": {
+          "description": "Schema 0.1.5. True on a dimension whose column never starts hidden, even when every row in view shares its value.",
+          "type": "boolean"
+        }
+      }
+    },
+    "measure": {
+      "type": "object",
+      "required": ["name", "label", "aggregate"],
+      "properties": {
+        "name": {
+          "description": "The key used in each row's measures.",
+          "$ref": "#/$defs/id"
+        },
+        "label": {
+          "$ref": "#/$defs/text"
+        },
+        "unit": {
+          "description": "A number's unit. Null or absent for a unitless number; a category has none.",
+          "oneOf": [
+            {
+              "$ref": "#/$defs/text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "kind": {
+          "description": "Declared by the testbed so that nothing is inferred from a name. Never a basis for ranking or highlighting (rule 2).",
+          "enum": ["lower_is_better", "higher_is_better", "neutral"]
+        },
+        "aggregate": {
+          "description": "How each row's value was summarised, shown so the row is labelled honestly. paired_trial (0.1.6): one row per pair of trials run on the same seed in two arms; each row carries both arms' outcomes (handshake and session), both durations where the session completed in both, both run ids and each trial's late flag; ratios and intervals are computed by the export, never by the site.",
+          "enum": ["median", "mean", "mode", "count", "per_run", "per_test", "majority_of_trials", "paired_trial"]
+        },
+        "value_type": {
+          "description": "What a row's value is: a number (the default, as in 0.1.3) or a word from the measure's value_list.",
+          "enum": ["number", "category"],
+          "default": "number"
+        },
+        "value_list": {
+          "description": "A category's list of values: an id in registry.value_lists.",
+          "$ref": "#/$defs/id"
+        },
+        "count_measure": {
+          "description": "A category's count: a number measure of the same experiment holding how many trials or samples the word came from. Required for majority_of_trials.",
+          "$ref": "#/$defs/id"
+        },
+        "compares": {
+          "description": "On a category measure that states whether two others agree (match): the names of the expected and observed measures it compares. The site never compares them itself.",
+          "type": "object",
+          "required": ["expected", "observed"],
+          "properties": {
+            "expected": {
+              "$ref": "#/$defs/id"
+            },
+            "observed": {
+              "$ref": "#/$defs/id"
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "value_type": {
+                "const": "category"
+              }
+            },
+            "required": ["value_type"]
+          },
+          "then": {
+            "required": ["value_list"],
+            "not": {
+              "anyOf": [
+                {
+                  "required": ["kind"]
+                },
+                {
+                  "required": ["unit"]
+                }
+              ]
+            }
+          },
+          "else": {
+            "required": ["unit", "kind"],
+            "not": {
+              "anyOf": [
+                {
+                  "required": ["value_list"]
+                },
+                {
+                  "required": ["count_measure"]
+                },
+                {
+                  "required": ["compares"]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "aggregate": {
+                "const": "majority_of_trials"
+              }
+            },
+            "required": ["aggregate"]
+          },
+          "then": {
+            "required": ["count_measure"]
+          }
+        }
+      ]
+    },
+    "row": {
+      "type": "object",
+      "required": ["run_id", "dimensions", "measures"],
+      "properties": {
+        "run_id": {
+          "$ref": "#/$defs/id"
+        },
+        "run_ids": {
+          "description": "Optional (0.1.6). Every run the row draws on, when it draws on more than one (a paired_trial row: both arms' runs); run_id stays the first, for readers that know only run_id. Each is an id in the run index.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1
+        },
+        "dimensions": {
+          "description": "One value per dimension the experiment declares.",
+          "type": "object",
+          "additionalProperties": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "number"
+              }
+            ]
+          }
+        },
+        "measures": {
+          "description": "One value per measure the experiment declares: a number, a category value's id, or null for not measured.",
+          "type": "object",
+          "additionalProperties": {
+            "type": ["number", "string", "null"]
+          }
+        },
+        "note": {
+          "description": "A note on this row, such as its memory placement.",
+          "type": ["string", "null"],
+          "minLength": 1
+        }
+      }
+    },
+    "experiment": {
+      "type": "object",
+      "required": ["id", "title", "dimensions", "measures"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "description": {
+          "$ref": "#/$defs/text"
+        },
+        "family": {
+          "description": "Optional. Experiments with the same family share a colour on the site; sub-experiments carry their parent's. Shown beside the colour, so it should read as a name.",
+          "$ref": "#/$defs/text"
+        },
+        "dimensions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/dimension"
+          }
+        },
+        "measures": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/measure"
+          }
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/row"
+          }
+        },
+        "rows_url": {
+          "description": "A path relative to the bundle directory, for a sidecar file holding this experiment's rows (see $defs/rows_file). An experiment has rows or rows_url, never both.",
+          "type": "string",
+          "pattern": "^(?![a-zA-Z][a-zA-Z0-9+.-]*:)[^/].*"
+        }
+      },
+      "oneOf": [
+        {
+          "required": ["rows"]
+        },
+        {
+          "required": ["rows_url"]
+        }
+      ]
+    },
+    "axis": {
+      "type": "object",
+      "required": ["label"],
+      "properties": {
+        "label": {
+          "$ref": "#/$defs/text"
+        },
+        "unit": {
+          "type": ["string", "null"],
+          "minLength": 1
+        }
+      }
+    },
+    "point": {
+      "type": "object",
+      "required": ["x", "y", "run_ids"],
+      "properties": {
+        "x": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "y": {
+          "type": ["number", "null"]
+        },
+        "run_ids": {
+          "description": "Rule 5: every plotted number traces to its runs.",
+          "$ref": "#/$defs/run_ids"
+        },
+        "low": {
+          "description": "Optional lower end of an interval.",
+          "type": "number"
+        },
+        "high": {
+          "description": "Optional upper end of an interval.",
+          "type": "number"
+        }
+      }
+    },
+    "figure": {
+      "type": "object",
+      "required": ["id", "experiment", "caption", "x_axis", "y_axis", "series"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "experiment": {
+          "description": "Id of an entry in experiments.",
+          "$ref": "#/$defs/id"
+        },
+        "caption": {
+          "$ref": "#/$defs/text"
+        },
+        "x_axis": {
+          "$ref": "#/$defs/axis"
+        },
+        "y_axis": {
+          "$ref": "#/$defs/axis"
+        },
+        "series": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["label", "points"],
+            "properties": {
+              "label": {
+                "$ref": "#/$defs/text"
+              },
+              "basis": {
+                "description": "Whether this series was measured or simulated. A figure with basis model must have at least one measured series (rule 9).",
+                "enum": ["measured", "model"]
+              },
+              "library": {
+                "description": "Id of an entry in registry.libraries, when this series is that library. Decides the dashed vendor series; a label never does.",
+                "$ref": "#/$defs/id"
+              },
+              "points": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/point"
+                }
+              }
+            }
+          }
+        },
+        "chart": {
+          "description": "The shape to draw. Default: bar if any x value is text, line if all are numbers.",
+          "enum": ["bar", "line"]
+        },
+        "basis": {
+          "description": "Shown only where set. A model figure shows the measured values beside the simulated ones (rule 9).",
+          "enum": ["measured", "model"]
+        },
+        "comparison": {
+          "description": "Optional (0.1.6). How the values compare two arms, in the export's words: which trials are paired, which pairs enter the durations, the statistic and its interval.",
+          "type": ["string", "null"],
+          "minLength": 1
+        }
+      }
+    },
+    "finding": {
+      "type": "object",
+      "required": ["id", "title", "text", "evidence"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "text": {
+          "description": "Paragraphs are separated by a blank line; the first is shown on Home.",
+          "$ref": "#/$defs/text"
+        },
+        "statistic": {
+          "description": "The paired statistic, in the report's words.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "comparison": {
+          "description": "Optional (0.1.6). How the values compare two arms, in the export's words: which trials are paired, which pairs enter the durations, the statistic and its interval.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "design_rule": {
+          "description": "The design rule this finding supports, in the report's words.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "object",
+          "required": ["run_ids", "figure_ids"],
+          "properties": {
+            "run_ids": {
+              "$ref": "#/$defs/run_ids"
+            },
+            "figure_ids": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/id"
+              }
+            }
+          }
+        }
+      }
+    },
+    "run": {
+      "type": "object",
+      "required": ["manifest"],
+      "properties": {
+        "manifest": {
+          "description": "Manifest path relative to source.manifest_base_url.",
+          "type": "string",
+          "pattern": "^[^/].*"
+        },
+        "experiment": {
+          "description": "Schema 0.1.8. The experiment the run was recorded under, as its directory in the raw data names it (E1 to E4). A row set drawn from that experiment's runs, such as E2-paired, names the same runs.",
+          "$ref": "#/$defs/id"
+        },
+        "raw_data_url": {
+          "description": "The raw capture on the archive. Null until it has been deposited.",
+          "type": ["string", "null"],
+          "format": "uri"
+        },
+        "withheld": {
+          "description": "Files the run's manifest names that the public export withholds.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["file", "sha256", "why_id"],
+            "properties": {
+              "file": {
+                "description": "Its path in the testbed's repository; the last part is the manifest's name for it.",
+                "type": "string",
+                "pattern": "^data/raw/[^\\s]+$"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "why_id": {
+                "description": "An id in registry.withheld_reasons.",
+                "$ref": "#/$defs/id"
+              }
+            }
+          }
+        }
+      }
+    },
+    "rows_file": {
+      "description": "The contents of a file named by an experiment's rows_url.",
+      "type": "object",
+      "required": ["schema_version", "experiment", "rows"],
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+        },
+        "experiment": {
+          "description": "The id of the experiment these rows belong to.",
+          "$ref": "#/$defs/id"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/row"
+          }
+        }
+      }
+    },
+    "correction": {
+      "type": "object",
+      "required": ["id", "date", "summary", "reason", "run_ids", "fixed_in_tag"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "summary": {
+          "description": "What was wrong and what changed.",
+          "$ref": "#/$defs/text"
+        },
+        "reason": {
+          "description": "Why.",
+          "$ref": "#/$defs/text"
+        },
+        "run_ids": {
+          "description": "The runs affected; each must be in run_index.",
+          "$ref": "#/$defs/run_ids"
+        },
+        "fixed_in_tag": {
+          "description": "The tag that carries the fix.",
+          "$ref": "#/$defs/text"
+        },
+        "issue_url": {
+          "description": "The public correction request, if any.",
+          "type": ["string", "null"],
+          "format": "uri"
+        }
+      }
+    },
+    "publication": {
+      "type": "object",
+      "required": ["id", "kind", "title", "status"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "kind": {
+          "enum": ["paper", "preprint", "standards-contribution", "issue"]
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "venue": {
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "status": {
+          "description": "Free text, such as submitted or as sent.",
+          "$ref": "#/$defs/text"
+        },
+        "date": {
+          "type": ["string", "null"],
+          "format": "date"
+        },
+        "url": {
+          "type": ["string", "null"],
+          "format": "uri"
+        },
+        "finding_ids": {
+          "description": "Related findings; each must be in findings.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        }
+      }
+    },
+    "value_list": {
+      "description": "An ordered list of the words a category measure can take. The order is the testbed's and never a ranking.",
+      "type": "object",
+      "required": ["id", "values"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "values": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/registry_entry"
+          }
+        }
+      }
+    }
+  }
+}

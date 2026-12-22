@@ -1,0 +1,6 @@
+wolfSSL v5.9.4-stable 3c5eead44904df64e6a5a1f4ebdce377d35a849a
+noasntime  frame9  client killed at timeout    120.1 s  up  1721  down  1715  client datagrams of 82 B (its last size): 1700
+noasntime  noloss  client killed at timeout    120.1 s  up   410  down   389  client datagrams of 82 B (its last size): 377
+default    frame9  client ok                     4.6 s  up    25  down    24  client datagrams of 24 B (its last size): 1
+default    noloss  client ok                    21.8 s  up    41  down    28  client datagrams of 24 B (its last size): 1
+logs: <WORKDIR>/out/<build>-<case>/{client,server}.log, link.csv

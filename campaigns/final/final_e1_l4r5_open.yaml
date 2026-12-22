@@ -1,0 +1,33 @@
+# FINAL MATRIX, DRAFT (2026-11-05, the decision; reviewed before any run, the runner refuses a draft):
+# E1 L4R5: pqclean_c, mlkem_native, mldsa_native. A frozen copy of campaigns/e1_pol4_open.yaml; valid_from_commit 44159d4. Source header follows.
+# Stage 15, L4R5 re-measurement (the item 2, the maintainer "ok" 04:33Z): every L4R5 E1 harness
+# row with the whole stack in SRAM1 (STACK_REGION=sram1, the L4R5's policy region since 2026-10-30), in the
+# L552's group structure. The L4R5 has CLOCK=ref cycle rows only (no nominal or energy runs). pqm4's own
+# benchmark rows (pqm4's firmware and linker script, stack in SRAM3) are not harness images and stay as the
+# agreement check. Group 1 of 5: open ML-KEM / ML-DSA, as e1_9e and e1_m4keccak: pqclean_c and pqclean_m4keccak (six sets, one image each), mlkem_native and mldsa_native (one set per image); 400 iterations.
+name: final_e1_l4r5_open
+description: >
+  L4R5ZI, stack in SRAM1: pqclean_c, pqclean_m4keccak, mlkem_native, mldsa_native, CLOCK=ref, 400 iterations.
+valid_from_commit: 44159d4
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: true
+# pqclean_m4keccak is unqualified (docs/qualification/pqclean.md item 8 open), as when e1_m4keccak measured it:
+# its runs are tagged unqualified like those; the other impls' runs are not tagged.
+allow_unqualified: true
+defaults:
+  e1: {lib: pqclean, impl: pqclean_c, clock: ref, iterations: 400, msg_bytes: 59, energy: false, idle_ms: 0,
+       algs: [ML-KEM-512, ML-KEM-768, ML-KEM-1024, ML-DSA-44, ML-DSA-65, ML-DSA-87], stack_region: sram1}
+blocks:
+  - experiment: e1
+    board: l4r5zi
+    sweep: {impl: [pqclean_c, pqclean_m4keccak]}
+  - experiment: e1
+    board: l4r5zi
+    fixed: {lib: mlkem_native, impl: c}
+    sweep: {algs: [[ML-KEM-512], [ML-KEM-768], [ML-KEM-1024]]}
+  - experiment: e1
+    board: l4r5zi
+    fixed: {lib: mldsa_native, impl: c}
+    sweep: {algs: [[ML-DSA-44], [ML-DSA-65], [ML-DSA-87]]}

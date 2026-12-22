@@ -1,0 +1,22 @@
+# FINAL MATRIX, DRAFT (2026-11-05, the decision; reviewed before any run, the runner refuses a draft):
+# E1 L4R5: wolfCrypt. A frozen copy of campaigns/e1_pol4_wc.yaml; valid_from_commit 44159d4. Source header follows.
+# Stage 15, L4R5 re-measurement (the item 2, the maintainer "ok" 04:33Z): every L4R5 E1 harness
+# row with the whole stack in SRAM1 (STACK_REGION=sram1, the L4R5's policy region since 2026-10-30), in the
+# L552's group structure. The L4R5 has CLOCK=ref cycle rows only (no nominal or energy runs). pqm4's own
+# benchmark rows (pqm4's firmware and linker script, stack in SRAM3) are not harness images and stay as the
+# agreement check. Group 2 of 5: wolfcrypt_asm and wolfcrypt_generic (six sets, one image each, as e1_wc's L4R5 block); 400 iterations.
+name: final_e1_l4r5_wc
+description: >
+  L4R5ZI, stack in SRAM1: wolfcrypt_asm and wolfcrypt_generic, CLOCK=ref, 400 iterations.
+valid_from_commit: 44159d4
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: true
+defaults:
+  e1: {lib: wolfcrypt, impl: wolfcrypt_asm, clock: ref, iterations: 400, msg_bytes: 59, energy: false, idle_ms: 0,
+       algs: [ML-KEM-512, ML-KEM-768, ML-KEM-1024, ML-DSA-44, ML-DSA-65, ML-DSA-87], stack_region: sram1}
+blocks:
+  - experiment: e1
+    board: l4r5zi
+    sweep: {impl: [wolfcrypt_asm, wolfcrypt_generic]}

@@ -1,0 +1,1161 @@
+Archive member included to satisfy reference by file (symbol)
+
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+                              /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o (memcpy)
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+                              /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o (strlen)
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+                              /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o (memcmp)
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+                              /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o (memset)
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+                              /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o (strcmp)
+
+Discarded input sections
+
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .text.kem_keypair_derand
+                0x00000000       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .text.kem_encaps_derand
+                0x00000000       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .text.bench_cycext_update
+                0x00000000       0x14 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .text.bench_counter_name
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000      0xade /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x22 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x75 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x2a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x57 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000      0x38c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x16 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x4a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x58 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000      0x1e5 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .text.bench_rng_current_seed
+                0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_macro   0x00000000      0xade /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_macro   0x00000000       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000      0xade /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x22 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x75 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x2a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x5c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x57 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000      0x38c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x16 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x4a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x58 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000      0x1e5 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00000000       0x2e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .text.slip_crc16
+                0x00000000       0x8c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .text.slip_decoder_init
+                0x00000000       0x14 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .text.slip_decode_byte
+                0x00000000       0xfc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_macro   0x00000000      0xade /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_macro   0x00000000       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_macro   0x00000000       0x2e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000      0xade /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x22 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x75 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x2a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x5c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x57 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000      0x38c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x16 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x4a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x58 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000      0x1e5 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x2e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_macro   0x00000000      0xade /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_macro   0x00000000       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_macro   0x00000000       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_macro   0x00000000       0x2e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_macro   0x00000000       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .text.bench_platform_temp_c10
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x00000000      0xac6 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x00000000       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_pack_sk_rho_key_tr
+                0x00000000       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_pack_sig_c
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_reduce
+                0x00000000       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_caddq
+                0x00000000       0x38 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_add
+                0x00000000       0x1c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_sub
+                0x00000000       0x1c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_shiftl
+                0x00000000       0x14 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_ntt
+                0x00000000       0xc0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_invntt_tomont
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_pointwise_montgomery
+                0x00000000       0x40 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_power2round
+                0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_uniform
+                0x00000000      0x25c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_unpack_pk_t1
+                0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_chknorm
+                0x00000000       0x54 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_pack_sig_h
+                0x00000000       0x98 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_decompose
+                0x00000000       0x94 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_poly_use_hint
+                0x00000000       0xb8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_pack_sig_z
+                0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyz_unpack
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyvecl_ntt
+                0x00000000       0xdc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyvecl_pointwise_acc_montgomery
+                0x00000000       0x70 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyvecl_chknorm
+                0x00000000       0x74 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyveck_caddq
+                0x00000000       0x48 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyveck_ntt
+                0x00000000       0xdc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyveck_invntt_tomont
+                0x00000000       0x24 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyveck_unpack_eta_chknorm
+                0x00000000       0x84 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyvecl_unpack_eta
+                0x00000000       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyvecl_unpack_z
+                0x00000000       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyveck_unpack_eta
+                0x00000000       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyvec_matrix_pointwise_montgomery_row_eager
+                0x00000000       0x74 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_prepare_domain_separation_prefix
+                0x00000000      0x144 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake128_init
+                0x00000000       0x14 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake128_absorb
+                0x00000000      0x170 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake128_finalize
+                0x00000000       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake128_squeeze
+                0x00000000       0xc4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake128_release
+                0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake256_init
+                0x00000000       0x14 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake256_absorb
+                0x00000000      0x170 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake256_finalize
+                0x00000000       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake256_squeeze
+                0x00000000       0xc4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake256_release
+                0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_pk_from_sk
+                0x00000000      0x488 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_verify_extmu
+                0x00000000       0x1c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_verify_pre_hash_internal
+                0x00000000      0x178 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_verify_pre_hash_shake256
+                0x00000000       0xa0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake128x4_squeezeblocks
+                0x00000000      0x164 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake128x4_init
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake128x4_release
+                0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_polyvecl_uniform_gamma1
+                0x00000000       0x30 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_signature_pre_hash_internal
+                0x00000000      0x190 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_signature_pre_hash_shake256
+                0x00000000       0xb8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake256x4_squeezeblocks
+                0x00000000      0x164 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake256x4_init
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_shake256x4_release
+                0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_keccakf1600_extract_bytes
+                0x00000000       0x78 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_keccakf1600_xor_bytes
+                0x00000000       0x98 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_keccakf1600x4_extract_bytes
+                0x00000000      0x200 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_keccakf1600x4_xor_bytes
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_keccakf1600x4_permute
+                0x00000000       0x24 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_keccakf1600_permute
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .rodata.oid_map.0
+                0x00000000       0xc0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x11 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x22 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x75 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x2a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x57 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000      0x38c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x16 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x4a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x58 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000      0x1e5 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+ .ARM.extab     0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+ .eh_frame      0x00000000       0x2c /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+ .text          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+ .text          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+ .text          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+ .ARM.extab     0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x10000000         0x00400000         xr
+RAM              0x20000000         0x00080000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00000001                        _stack_sram4_7 = 0x1
+LOAD /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+LOAD /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+LOAD /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+LOAD /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+LOAD /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+LOAD /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+LOAD /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+LOAD /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+LOAD /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+LOAD /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+START GROUP
+LOAD /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a
+LOAD /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a
+END GROUP
+START GROUP
+LOAD /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a
+LOAD /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a
+LOAD /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libnosys.a
+END GROUP
+                0x00024000                        _min_stack = DEFINED (_min_stack_bytes)?_min_stack_bytes:0x24000
+                0x20040000                        _stack_origin = DEFINED (_stack_sram4_7)?0x20040000:ORIGIN (RAM)
+                0x20064000                        _estack = (_stack_origin + _min_stack)
+                0x20000000                        _code_origin = DEFINED (_code_sram4_7)?DEFINED (_stack_sram4_7)?_estack:0x20040000:DEFINED (_stack_sram4_7)?ORIGIN (RAM):_estack
+
+.boot           0x10000000      0x190
+ *(.vectors)
+ .vectors       0x10000000       0x40 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+                0x10000000                vectors
+ *(.embedded_block)
+ .embedded_block
+                0x10000040       0x1c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+                0x10000040                embedded_block
+ *(.boot*)
+ .boot          0x1000005c      0x12c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+                0x10000160                default_handler
+                0x10000164                reset_handler
+ .boot.__stub   0x10000188        0x8 linker stubs
+                0x10000190                        . = ALIGN (0x4)
+
+.stack          0x20040000    0x24000
+                0x20064000                        . = (. + _min_stack)
+ *fill*         0x20040000    0x24000 
+
+.text           0x20000000     0x7a08 load address 0x10000190
+                0x20000000                        _stext = .
+ *(.text*)
+ .text.crypto_adapter_trailer
+                0x20000000        0x4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+                0x20000000                crypto_adapter_trailer
+ .text.crypto_find
+                0x20000004       0x40 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+                0x20000004                crypto_find
+ .text.kem_keypair
+                0x20000044       0x1c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+                0x20000044                kem_keypair
+ .text.kem_encaps
+                0x20000060       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+                0x20000060                kem_encaps
+ .text.kem_decaps
+                0x20000080       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+                0x20000080                kem_decaps
+ .text.sig_keypair
+                0x200000a0       0x1c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+                0x200000a0                sig_keypair
+ .text.sig_sign
+                0x200000bc       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+                0x200000bc                sig_sign
+ .text.sig_verify
+                0x200000f8       0x2c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+                0x200000f8                sig_verify
+ .text.sig_mu   0x20000124       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+                0x20000124                sig_mu
+ .text.sig_sign_mu
+                0x2000014c       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+                0x2000014c                sig_sign_mu
+ .text.stack_paint
+                0x20000180       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .text.field_str
+                0x200001a0       0x90 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .text.bench_counter_poll
+                0x20000230       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+                0x20000230                bench_counter_poll
+ .text.bench_init
+                0x20000258       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+                0x20000258                bench_init
+ .text.bench_counter_now
+                0x20000294       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+                0x20000294                bench_counter_now
+ .text.bench_measure
+                0x200002bc       0xe8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+                0x200002bc                bench_measure
+ .text.bench_csv_header
+                0x200003a4        0x8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+                0x200003a4                bench_csv_header
+ .text.bench_format_csv
+                0x200003ac      0x890 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+                0x200003ac                bench_format_csv
+ .text.bench_set_output
+                0x20000c3c        0xc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+                0x20000c3c                bench_set_output
+ .text.bench_emit_line
+                0x20000c48       0x50 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+                0x20000c48                bench_emit_line
+ .text.bench_emit
+                0x20000c98       0x6c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+                0x20000c98                bench_emit
+ .text.bench_rng_seed
+                0x20000d04      0x1c8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+                0x20000d04                bench_rng_seed
+ .text.bench_rng_save
+                0x20000ecc       0x38 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+                0x20000ecc                bench_rng_save
+ .text.bench_rng_restore
+                0x20000f04       0x38 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+                0x20000f04                bench_rng_restore
+ .text.randombytes
+                0x20000f3c      0x168 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+                0x20000f3c                randombytes
+ .text.op_kem_decaps_bad
+                0x200010a4       0x18 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .text.op_kem_decaps
+                0x200010bc       0x18 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .text.op_kem_encaps
+                0x200010d4       0x18 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .text.op_kem_keypair
+                0x200010ec       0x14 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .text.op_sig_verify
+                0x20001100       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .text.op_sig_sign_mu
+                0x20001128       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .text.op_sig_sign
+                0x20001150       0x2c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .text.op_sig_keypair
+                0x2000117c       0x14 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .text.bench_suite_run
+                0x20001190      0x55c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+                0x20001190                bench_suite_run
+ .text.slip_encode
+                0x200016ec      0x16c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+                0x200016ec                slip_encode
+ .text.sign_mu_detached
+                0x20001858       0x1c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .text.compute_mu
+                0x20001874       0x50 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .text.verify_detached
+                0x200018c4       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .text.sign_detached
+                0x200018ec       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .text.emit_tagged
+                0x20001914      0x2c8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .text.startup.main
+                0x20001bdc      0x3f8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+                0x20001bdc                main
+ .text.SysTick_Handler
+                0x20001fd4        0x4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+                0x20001fd4                SysTick_Handler
+ .text.bench_platform_init
+                0x20001fd8      0x11c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+                0x20001fd8                bench_platform_init
+ .text.bench_platform_trigger
+                0x200020f4       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+                0x200020f4                bench_platform_trigger
+ .text.bench_platform_write
+                0x20002104       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+                0x20002104                bench_platform_write
+ .text.bench_platform_board
+                0x2000212c        0x8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+                0x2000212c                bench_platform_board
+ .text.bench_platform_vdd_mv
+                0x20002134       0x18 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+                0x20002134                bench_platform_vdd_mv
+ .text.mld_poly_invntt_tomont_c
+                0x2000214c       0xec /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mld_polyz_unpack_c
+                0x20002238       0xbc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mld_keccakf1600x4_xor_bytes_c
+                0x200022f4      0x290 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mld_keccakf1600_permute_c
+                0x20002584     0x1150 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mld_keccakf1600x4_xor_bytes_c.constprop.0
+                0x200036d4       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mld_H    0x20003710      0x328 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_sig_unpack_hints
+                0x20003a38       0xa4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20003a38                mldsa44_sig_unpack_hints
+ .text.mldsa44_polyt1_pack
+                0x20003adc       0x54 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20003adc                mldsa44_polyt1_pack
+ .text.mldsa44_polyt1_unpack
+                0x20003b30       0x58 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20003b30                mldsa44_polyt1_unpack
+ .text.mldsa44_polyt0_pack
+                0x20003b88       0xd8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20003b88                mldsa44_polyt0_pack
+ .text.mldsa44_polyt0_unpack
+                0x20003c60      0x11c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20003c60                mldsa44_polyt0_unpack
+ .text.mldsa44_polyw1_pack_88
+                0x20003d7c       0x50 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20003d7c                mldsa44_polyw1_pack_88
+ .text.mldsa44_polyw1_unpack_88
+                0x20003dcc       0x48 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20003dcc                mldsa44_polyw1_unpack_88
+ .text.mldsa44_poly_challenge
+                0x20003e14      0x238 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20003e14                mldsa44_poly_challenge
+ .text.mldsa44_polyeta_pack
+                0x2000404c       0x88 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x2000404c                mldsa44_polyeta_pack
+ .text.mldsa44_polyeta_unpack
+                0x200040d4       0xa4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x200040d4                mldsa44_polyeta_unpack
+ .text.mldsa44_unpack_sk
+                0x20004178      0x334 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20004178                mldsa44_unpack_sk
+ .text.mldsa44_polyz_pack
+                0x200044ac       0x84 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x200044ac                mldsa44_polyz_pack
+ .text.mldsa44_polyveck_decompose_pack_w1
+                0x20004530       0xc0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20004530                mldsa44_polyveck_decompose_pack_w1
+ .text.mldsa44_polyvec_matrix_pointwise_montgomery_yvec_eager
+                0x200045f0      0x1d8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x200045f0                mldsa44_polyvec_matrix_pointwise_montgomery_yvec_eager
+ .text.mldsa44_shake256
+                0x200047c8      0x184 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x200047c8                mldsa44_shake256
+ .text.mldsa44_shake128x4_absorb_once
+                0x2000494c      0x224 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x2000494c                mldsa44_shake128x4_absorb_once
+ .text.mldsa44_poly_uniform_4x
+                0x20004b70      0x37c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20004b70                mldsa44_poly_uniform_4x
+ .text.mldsa44_polyvec_matrix_expand_eager
+                0x20004eec       0xa4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20004eec                mldsa44_polyvec_matrix_expand_eager
+ .text.mld_compute_pack_t0_t1
+                0x20004f90      0x1c4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa44_verify_internal
+                0x20005154      0x81c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20005154                mldsa44_verify_internal
+ .text.mldsa44_verify
+                0x20005970       0x64 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20005970                mldsa44_verify
+ .text.mldsa44_shake256x4_absorb_once
+                0x200059d4      0x224 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x200059d4                mldsa44_shake256x4_absorb_once
+ .text.mldsa44_poly_uniform_eta_4x
+                0x20005bf8      0x6cc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20005bf8                mldsa44_poly_uniform_eta_4x
+ .text.mldsa44_keypair_internal
+                0x200062c4      0x274 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x200062c4                mldsa44_keypair_internal
+ .text.mldsa44_keypair
+                0x20006538       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20006538                mldsa44_keypair
+ .text.mldsa44_poly_uniform_gamma1_4x
+                0x20006574      0x178 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20006574                mldsa44_poly_uniform_gamma1_4x
+ .text.mldsa44_signature_internal
+                0x200066ec      0x728 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x200066ec                mldsa44_signature_internal
+ .text.mldsa44_signature
+                0x20006e14       0xbc /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20006e14                mldsa44_signature
+ .text.mldsa44_signature_extmu
+                0x20006ed0       0x4c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x20006ed0                mldsa44_signature_extmu
+ .text          0x20006f1c       0xec /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+                0x20006f1c                memcpy
+ .text.strlen   0x20007008       0x5c /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+                0x20007008                strlen
+ .text.memcmp   0x20007064       0x5c /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+                0x20007064                memcmp
+ .text.memset   0x200070c0       0xa4 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+                0x200070c0                memset
+ .text          0x20007164      0x1bc /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+                0x20007164                strcmp
+ *(.rodata*)
+ .rodata.field_str.str1.4
+                0x20007320       0xea /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+                                  0x6 (size before relaxing)
+ .rodata.bench_measure.str1.4
+                0x2000740a       0x1c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .rodata.bench_format_csv.str1.4
+                0x2000740a        0xd /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .rodata.bench_emit_line.str1.4
+                0x2000740a        0x2 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ *fill*         0x2000740a        0x2 
+ .rodata.digits.1
+                0x2000740c       0x11 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ *fill*         0x2000741d        0x3 
+ .rodata.header
+                0x20007420       0xbb /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ *fill*         0x200074db        0x1 
+ .rodata.counter_name
+                0x200074dc        0xb /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .rodata.bench_suite_run.str1.4
+                0x200074e7       0x7d /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .rodata.str1.4
+                0x200074e7       0x2e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ *fill*         0x200074e7        0x1 
+ .rodata.crypto_adapter
+                0x200074e8       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+                0x200074e8                crypto_adapter
+ .rodata.algs   0x200074f8        0x4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .rodata.ml_dsa
+                0x200074fc       0x48 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .rodata.main.str1.4
+                0x20007544        0xe /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .rodata.str1.4
+                0x20007544        0xa /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .rodata.algs.0
+                0x20007544        0x4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .rodata.bench_platform_board.str1.4
+                0x20007548        0x6 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .rodata.mld_KeccakF_RoundConstants
+                0x20007548       0xc0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .rodata.mld_zetas
+                0x20007608      0x400 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ *(.srodata*)
+                0x20007a08                        . = ALIGN (0x4)
+                0x20007a08                        _etext = .
+                0x10000190                        _stext_lma = LOADADDR (.text)
+
+.glue_7         0x20007a08        0x0 load address 0x10007b98
+ .glue_7        0x20007a08        0x0 linker stubs
+
+.glue_7t        0x20007a08        0x0 load address 0x10007b98
+ .glue_7t       0x20007a08        0x0 linker stubs
+
+.vfp11_veneer   0x20007a08        0x0 load address 0x10007b98
+ .vfp11_veneer  0x20007a08        0x0 linker stubs
+
+.v4_bx          0x20007a08        0x0 load address 0x10007b98
+ .v4_bx         0x20007a08        0x0 linker stubs
+
+.iplt           0x20007a08        0x0 load address 0x10007b98
+ .iplt          0x20007a08        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+
+.ARM.exidx      0x20007a08        0x8 load address 0x10007b98
+ *(.ARM.exidx*)
+ .ARM.exidx     0x20007a08        0x8 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+ .ARM.exidx     0x20007a10        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+                                  0x8 (size before relaxing)
+                0x10007ba0                        _sidata = LOADADDR (.data)
+
+.rel.dyn        0x20007a10        0x0 load address 0x10007ba0
+ .rel.iplt      0x20007a10        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+
+.data           0x20007a10        0x0 load address 0x10007ba0
+                0x20007a10                        . = ALIGN (0x4)
+                0x20007a10                        _sdata = .
+ *(.data*)
+ *(.sdata*)
+                0x20007a10                        . = ALIGN (0x4)
+                0x20007a10                        _edata = .
+                0x20008210                        __global_pointer$ = (_sdata + 0x800)
+
+.igot.plt       0x20007a10        0x0 load address 0x10007ba0
+ .igot.plt      0x20007a10        0x0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+
+.bss            0x20007a10     0x54a4 load address 0x10007ba0
+                0x20007a10                        . = ALIGN (0x4)
+                0x20007a10                        _sbss = .
+ *(.sbss*)
+ *(.bss*)
+ .bss.frame.0   0x20007a10      0x406 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .bss.output_mode
+                0x20007e16        0x1 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ *fill*         0x20007e17        0x1 
+ .bss.cycext    0x20007e18        0x8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .bss.current_seed
+                0x20007e20        0x8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .bss.s         0x20007e28       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .bss.mu        0x20007e48       0x40 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .bss.sig_mu_out
+                0x20007e88     0x1213 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ *fill*         0x2000909b        0x1 
+ .bss.msg       0x2000909c      0x400 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .bss.sig       0x2000949c     0x1213 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ *fill*         0x2000a6af        0x1 
+ .bss.ss_bad    0x2000a6b0       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .bss.ss_dec    0x2000a6d0       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .bss.ss_enc    0x2000a6f0       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .bss.ct        0x2000a710      0x620 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .bss.sk        0x2000ad30     0x1320 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .bss.pk        0x2000c050      0xa20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .bss.mu_input  0x2000ca70      0x442 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ *(COMMON)
+                0x2000ceb4                        . = ALIGN (0x4)
+ *fill*         0x2000ceb2        0x2 
+                0x2000ceb4                        _ebss = .
+                0x2000ceb4                        end = _ebss
+                0x20040000                        _heap_limit = (DEFINED (_stack_sram4_7) && ! (DEFINED (_code_sram4_7)))?0x20040000:(ORIGIN (RAM) + LENGTH (RAM))
+                0x00000001                        ASSERT ((ADDR (.boot) == ORIGIN (FLASH)), pico2.ld: the vectors and IMAGE_DEF block must start the flash image)
+                0x00000001                        ASSERT (((embedded_block - ORIGIN (FLASH)) < 0x1000), pico2.ld: the IMAGE_DEF block must be in the first 4 kB of flash)
+                0x00000001                        ASSERT ((DEFINED (_stack_sram4_7) || (_estack <= 0x20040000)), pico2.ld: the stack reserve exceeds SRAM0-3 (256 kB))
+                0x00000001                        ASSERT ((! (DEFINED (_stack_sram4_7)) || (_estack <= 0x20080000)), pico2.ld: the stack reserve exceeds SRAM4-7 (256 kB))
+                0x00000001                        ASSERT (((! (DEFINED (_stack_sram4_7)) || DEFINED (_code_sram4_7)) || (_ebss <= 0x20040000)), pico2.ld (stack sram4_7): code, data and .bss overflow SRAM0-3)
+                0x00000001                        ASSERT ((! (DEFINED (_code_sram4_7)) || ((_stext >= 0x20040000) && (_ebss <= 0x20080000))), pico2.ld (code sram4_7): code, data and .bss outside SRAM4-7)
+                0x00000001                        ASSERT ((_ebss <= (ORIGIN (RAM) + LENGTH (RAM))), pico2.ld: code, data and .bss overflow SRAM0-7)
+OUTPUT(/home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness_pico2.elf elf32-littlearm)
+LOAD linker stubs
+
+.debug_info     0x00000000    0x18141
+ .debug_info    0x00000000      0x9fd /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_info    0x000009fd     0x15be /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_info    0x00001fbb      0x352 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_info    0x0000230d     0x16e6 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_info    0x000039f3      0x4ff /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_info    0x00003ef2      0x790 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_info    0x00004682      0x4cd /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_info    0x00004b4f      0x1dd /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_info    0x00004d2c      0x33e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_info    0x0000506a    0x130d7 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_abbrev   0x00000000     0x1bbd
+ .debug_abbrev  0x00000000      0x165 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_abbrev  0x00000165      0x499 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_abbrev  0x000005fe      0x1f5 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_abbrev  0x000007f3      0x306 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_abbrev  0x00000af9      0x1f9 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_abbrev  0x00000cf2      0x1ea /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_abbrev  0x00000edc      0x256 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_abbrev  0x00001132      0x13a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_abbrev  0x0000126c      0x1f1 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_abbrev  0x0000145d      0x760 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_loclists
+                0x00000000    0x17820
+ .debug_loclists
+                0x00000000      0x7d4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_loclists
+                0x000007d4      0xcd4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_loclists
+                0x000014a8      0x318 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_loclists
+                0x000017c0      0x73a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_loclists
+                0x00001efa      0x8b8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_loclists
+                0x000027b2      0x25d /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_loclists
+                0x00002a0f     0x16b7 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_loclists
+                0x000040c6       0x6c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_loclists
+                0x00004132       0xc9 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_loclists
+                0x000041fb    0x13625 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_aranges  0x00000000      0x5c0
+ .debug_aranges
+                0x00000000       0x78 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_aranges
+                0x00000078       0x80 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_aranges
+                0x000000f8       0x40 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_aranges
+                0x00000138       0x60 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_aranges
+                0x00000198       0x38 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_aranges
+                0x000001d0       0x38 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_aranges
+                0x00000208       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_aranges
+                0x00000230       0x30 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_aranges
+                0x00000260       0x50 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_aranges
+                0x000002b0      0x310 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_rnglists
+                0x00000000     0x285d
+ .debug_rnglists
+                0x00000000       0x55 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_rnglists
+                0x00000055      0x176 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_rnglists
+                0x000001cb       0xae /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_rnglists
+                0x00000279      0x16b /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_rnglists
+                0x000003e4       0xaf /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_rnglists
+                0x00000493       0x25 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_rnglists
+                0x000004b8       0x4e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_rnglists
+                0x00000506       0x20 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_rnglists
+                0x00000526       0x9c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_rnglists
+                0x000005c2     0x229b /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_macro    0x00000000    0x2b312
+ .debug_macro   0x00000000      0x116 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00000116      0xade /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00000bf4       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00000c3a      0x189 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00000dc3      0x34e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00001111       0x2e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x0000113f       0x22 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00001161       0x75 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x000011d6       0x2a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00001200       0x5c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x0000125c       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00001298       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x000012cc       0x57 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00001323      0x38c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x000016af       0x16 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x000016c5       0x4a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x0000170f       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00001743       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00001753       0x58 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x000017ab      0x1e5 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x00001990       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x000019a0       0x3c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_macro   0x000019dc      0x187 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00001b63       0x10 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00001b73       0x5c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00001bcf       0x2e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_macro   0x00001bfd       0x4a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_macro   0x00001c47      0x14a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00001d91       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_macro   0x00001db9       0x4f /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_macro   0x00001e08      0x168 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00001f70       0xfd /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x0000206d       0x11 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x0000207e       0x97 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x00002115       0xac /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_macro   0x000021c1       0x89 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_macro   0x0000224a       0x68 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_macro   0x000022b2      0xac6 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_macro   0x00002d78      0x21a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_macro   0x00002f92       0x22 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_macro   0x00002fb4      0x100 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x000030b4      0x191 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x00003245      0x226 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x0000346b     0x2f30 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x0000639b    0x1aae5 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x00020e80     0x4042 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x00024ec2      0x27b /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x0002513d      0xbdf /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x00025d1c     0x2084 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x00027da0      0xf33 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x00028cd3      0x1d3 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_macro   0x00028ea6      0xf23 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00029dc9      0xad8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002a8a1      0x194 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002aa35       0x6a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002aa9f       0x1c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002aabb       0x6c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002ab27       0x94 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002abbb       0x12 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002abcd       0x5e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002ac2b       0x51 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002ac7c       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002aca4       0x16 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002acba       0x28 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002ace2       0x90 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002ad72       0x5b /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002adcd       0x61 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002ae2e      0x153 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002af81       0x31 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002afb2       0x75 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002b027       0x3a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002b061       0x34 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002b095       0x88 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002b11d       0x12 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002b12f       0x61 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002b190       0x11 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002b1a1       0x11 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002b1b2       0xad /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002b25f       0x95 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0002b2f4       0x1e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_line     0x00000000    0x11a68
+ .debug_line    0x00000000      0x5e8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_line    0x000005e8      0xf1c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_line    0x00001504      0x64e /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_line    0x00001b52      0xaf4 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_line    0x00002646      0x956 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_line    0x00002f9c      0x403 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_line    0x0000339f      0x8f1 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_line    0x00003c90      0x277 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_line    0x00003f07      0x671 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_line    0x00004578     0xd4f0 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_str      0x00000000   0x10af7c
+ .debug_str     0x00000000   0x10af7c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+                               0x6f45 (size before relaxing)
+ .debug_str     0x0010af7c     0x7348 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_str     0x0010af7c     0x3ecb /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_str     0x0010af7c     0x7212 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_str     0x0010af7c     0x3f71 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_str     0x0010af7c     0x7dd1 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_str     0x0010af7c     0x4106 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_str     0x0010af7c     0x4f29 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_str     0x0010af7c    0xfda56 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_str     0x0010af7c     0xeb6a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.comment        0x00000000       0x45
+ .comment       0x00000000       0x45 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.ARM.attributes
+                0x00000000       0x38
+ .ARM.attributes
+                0x00000000       0x3a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .ARM.attributes
+                0x0000003a       0x3a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .ARM.attributes
+                0x00000074       0x3a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .ARM.attributes
+                0x000000ae       0x3a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .ARM.attributes
+                0x000000e8       0x3a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .ARM.attributes
+                0x00000122       0x3a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .ARM.attributes
+                0x0000015c       0x3a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .ARM.attributes
+                0x00000196       0x3a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .ARM.attributes
+                0x000001d0       0x3a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .ARM.attributes
+                0x0000020a       0x3a /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .ARM.attributes
+                0x00000244       0x24 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+ .ARM.attributes
+                0x00000268       0x38 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+ .ARM.attributes
+                0x000002a0       0x38 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+ .ARM.attributes
+                0x000002d8       0x38 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000310       0x24 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+
+.debug_frame    0x00000000     0x1464
+ .debug_frame   0x00000000      0x140 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/crypto_iface.o
+ .debug_frame   0x00000140      0x150 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench.o
+ .debug_frame   0x00000290       0x9c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_rng.o
+ .debug_frame   0x0000032c       0xe8 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/bench_suite.o
+ .debug_frame   0x00000414       0x78 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/slip.o
+ .debug_frame   0x0000048c       0x90 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/adapter_mldsa_native.o
+ .debug_frame   0x0000051c       0x6c /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/harness/main_board.o
+ .debug_frame   0x00000588       0x54 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/startup.o
+ .debug_frame   0x000005dc       0x94 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/board/platform.o
+ .debug_frame   0x00000670      0xd38 /home/user/PQC_testbed/build/harness/pico2-mldsa_native-ml-dsa-44-nominal-ftdi/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_frame   0x000013a8       0x20 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+ .debug_frame   0x000013c8       0x34 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+ .debug_frame   0x000013fc       0x2c /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+ .debug_frame   0x00001428       0x3c /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+
+.debug_line_str
+                0x00000000       0xf0
+ .debug_line_str
+                0x00000000       0xf0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+                                 0xe0 (size before relaxing)
+ .debug_line_str
+                0x000000f0       0xe0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)

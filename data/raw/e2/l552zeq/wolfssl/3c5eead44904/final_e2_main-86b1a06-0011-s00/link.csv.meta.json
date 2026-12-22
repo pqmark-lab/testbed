@@ -1,0 +1,96 @@
+{
+  "argv": [
+    "--profile",
+    "ot_serial",
+    "--seed",
+    "1",
+    "--serial",
+    "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-1-if00-port0",
+    "--baud",
+    "921600",
+    "--udp-bind",
+    "127.0.0.1:56969",
+    "--udp-peer",
+    "127.0.0.1:59306",
+    "--log",
+    "/home/ground/PQC_testbed/runs/e2_ground/final_e2_main-86b1a06-0011-s00/link.csv",
+    "--rto-ms",
+    "1000",
+    "--mtu",
+    "256",
+    "--flight",
+    "client:1000:1576",
+    "--flight",
+    "server:1000:2132",
+    "--trial-phase",
+    "restart"
+  ],
+  "emulator_version": "0.2.0",
+  "flight_check": [
+    {
+      "collapse": true,
+      "flight_bytes": 1576,
+      "flight_ms": 1313.3,
+      "rto_ms": 1000.0,
+      "side": "client"
+    },
+    {
+      "collapse": true,
+      "flight_bytes": 2132,
+      "flight_ms": 1776.7,
+      "rto_ms": 1000.0,
+      "side": "server"
+    }
+  ],
+  "mode": "serial_udp",
+  "numpy": "2.5.4",
+  "profile_name": "ot_serial",
+  "profile_path": "/home/ground/PQC_testbed/emulator/profiles/ot_serial.yaml",
+  "profile_sha256": "0b617ff78187b052f7e82e9c6f9bdc8113241c244f5661ea5b8567dd4019e213",
+  "python": "3.13.5",
+  "rto_check_mtu": 256,
+  "rto_ms": 1000.0,
+  "seed": 1,
+  "started_utc": "2026-11-09T15:11:29.146+00:00",
+  "summary": {
+    "directions": {
+      "ground_to_mcu": {
+        "bytes_forwarded": 86471,
+        "crc_drop": 0,
+        "drop": 11,
+        "drop_closed": 0,
+        "drop_queue_full": 0,
+        "flushed": 0,
+        "forward": 536,
+        "oversize": 0,
+        "total": 547
+      },
+      "mcu_to_ground": {
+        "bytes_forwarded": 105776,
+        "crc_drop": 1,
+        "drop": 12,
+        "drop_closed": 0,
+        "drop_queue_full": 0,
+        "flushed": 0,
+        "forward": 596,
+        "oversize": 0,
+        "total": 609
+      }
+    },
+    "duration_s": 186.68174,
+    "profile": "ot_serial",
+    "reason": "stopped",
+    "seed": 1,
+    "trial_phase": "restart",
+    "trials": 30
+  },
+  "tags": [
+    "flight_collapse_client",
+    "flight_collapse_server"
+  ],
+  "trial_phase": "restart",
+  "trials_log": "link_trials.csv",
+  "wake_preamble_gap_s": null,
+  "wake_preamble_ms": null,
+  "wake_preambles": 0
+}

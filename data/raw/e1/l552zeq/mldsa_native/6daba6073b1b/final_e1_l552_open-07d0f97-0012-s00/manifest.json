@@ -1,0 +1,121 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-08T13:51:24-05:00",
+  "board": {
+    "name": "NUCLEO-L552ZE-Q",
+    "mcu": "STM32L552ZET6Q (Cortex-M33F, TrustZone disabled)",
+    "id": "l552zeq",
+    "stlink_firmware": "V2J34M25",
+    "stlink_vid_pid": "0483:374B",
+    "target_voltage_v": "3.261214",
+    "dbgmcu_idcode": "0x20016472",
+    "dev_id": "0x472",
+    "rev_id": "0x2001"
+  },
+  "clock": {
+    "sysclk_hz": 110000000,
+    "note": "HSI16 -> PLL M=4 N=55 R=/2, range 0, 5 WS, ICACHE on",
+    "measured_hz": 110169618,
+    "measured_deviation": 0.0015419818856918788,
+    "clock_check": {
+      "path": "data/raw/e1/l552zeq/clockcheck/20261108T170002Z_nominal_fw07d0f97adb65/clockcheck.json",
+      "sha256": "28a1aee3add5f0f44940ca33490ea03a2b2a96f019e5920c9cbf035167fe23a3",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 109951322.46321145,
+          "max_residual_s": 0.09680514141710744,
+          "span_s": 8.985385115,
+          "accepted": false
+        },
+        {
+          "attempt": 2,
+          "measured_hz": 110169618.00742611,
+          "max_residual_s": 0.0006133554203454864,
+          "span_s": 8.985399157,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "mldsa_native_c": "mldsa-native src/fips202/keccakf1600.c: portable C KeccakF1600 (same Van Keer 'simple' permutation as PQClean), stack contexts, x4 API as 4 sequential permutations"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "07d0f97adb65f6347adb263fea6e1828dcf62104",
+    "dirty": false
+  },
+  "libs": {
+    "mldsa_native": {
+      "path": "libs/mldsa-native",
+      "commit": "6daba6073b1b51097e36c20c5ba61f644d0273cc",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m33 -mthumb -mfloat-abi=hard -mfpu=fpv5-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; libs -std=gnu99; link nosys.specs (full newlib)",
+  "seed": "1",
+  "iterations": "400",
+  "commands": [
+    "make -C firmware/harness BOARD=l552zeq CLOCK=nominal STACK_REGION=sram1 LIB=mldsa_native ITERATIONS=400 SEED=1 MSG_BYTES=59 UART=vcp ALGS=ML-DSA-65",
+    "python -m orchestrator.capture --cfg interface/stlink.cfg --cfg target/stm32l5x.cfg --image build/harness/l552zeq-mldsa_native-ml-dsa-65-nominal-stksram1/harness_l552zeq.elf --tty /dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L552-1-if02 --baud 115200 --after '#end,' --until '\\n'"
+  ],
+  "images": {
+    "build/harness/l552zeq-mldsa_native-ml-dsa-65-nominal-stksram1/harness_l552zeq.elf": "e6878c56dc0a2a42285d3dcfccf2677599c5568f4f3f47efb12a979174ce1d40"
+  },
+  "files": {
+    "attempts.csv": "c22cc1d55b8de921d7dda8ebde26586e034dfa82f9dd82cbbc3074fc2b366275",
+    "attempts.json": "9fc0067c05d1ef48e51debb5ca98818f76399ace97e7b806baf186e603492b38",
+    "harness_l552zeq.elf": "e6878c56dc0a2a42285d3dcfccf2677599c5568f4f3f47efb12a979174ce1d40",
+    "harness_l552zeq.map": "46a7cc63678b9af5524bfaacc643d641f4fe7d318019943848f97b2fc47b3e64",
+    "openocd.log": "4afcc56e15080c75ce6b7cd571ba849c7098905ed5f41ad01c5cb48ebaa01fdd",
+    "segment.json": "ab9f29763c8d408b28ea8d506febf9416b77c97577f0298f7f71751b40dced4e",
+    "serial.csv": "f0b7a30949170c2aff49b3721d5567d389be228bb23c163dfec23f16ce8fd31f"
+  },
+  "notes": [
+    "harness LIB=mldsa_native impl=c CLOCK=nominal ALGS=ML-DSA-65 UART=vcp; serial: LPUART1 via ST-LINK VCP (/dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L552-1-if02), 115200 8N1, text mode",
+    "capture exit status 0",
+    "e1_attempts exit 0: attempts.csv/attempts.json, ML-DSA signing attempts by host replay, signature digest checked per iteration"
+  ],
+  "campaign": {
+    "campaign": "final_e1_l552_open",
+    "commit": "07d0f97adb65f6347adb263fea6e1828dcf62104",
+    "file_sha256": "8cf4e0304537d231c31e17cea67fad1a44062ca0ac7a4fe1b7b6ee073dfe588f",
+    "first_trial": 0,
+    "image_sha256": "e6878c56dc0a2a42285d3dcfccf2677599c5568f4f3f47efb12a979174ce1d40",
+    "index": 12,
+    "qualified": true,
+    "run_id": "final_e1_l552_open-07d0f97-0012",
+    "segment": "final_e1_l552_open-07d0f97-0012-s00",
+    "summarise": true
+  },
+  "algs": [
+    "ML-DSA-65"
+  ],
+  "stack_region": {
+    "region": "sram1",
+    "regions": [
+      "sram1"
+    ],
+    "stack_reserve": [
+      "0x20000000",
+      "0x20024000"
+    ],
+    "data_bss": [
+      "0x20024000",
+      "0x200294a4"
+    ],
+    "data_bss_regions": [
+      "sram1"
+    ]
+  }
+}

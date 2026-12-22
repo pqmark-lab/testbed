@@ -1,0 +1,14 @@
+{
+ "algs": {
+  "ML-DSA-87": {
+   "command": "build/harness/replay-ml-dsa-87/mldsa_attempts --seed 1 --iterations 100 --msg-bytes 59",
+   "matched": 100,
+   "mean_attempts": 4.06,
+   "mismatched": 0,
+   "n": 100,
+   "no_board_digest": 0,
+   "replay_sha256": "bc1a68963d36d66a608bbd94469113c0a0df5b65dbffe389d2c014f3cec054cd"
+  }
+ },
+ "mldsa_native_commit": "6daba6073b1b51097e36c20c5ba61f644d0273cc"
+}

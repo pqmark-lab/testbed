@@ -1,0 +1,18 @@
+cell,profile,crypto,idle,run,n_echo,events_mj,handshake_mj,echoes_mj,idle_mj,pass_mj,pass_mah,idle_share,handshake_share,day_passes_mah,day_with_idle_mah
+a,ideal,asm,wfi,final_e3_main-a842f5f-0000-s00,90,23.85,6.1449,16.99,15529.3,15553.2,1.3092,0.9985,0.0004,7.855,125.6
+a,ideal,asm,busy (idle power of the busy run; events as measured with wfi),final_e3_main-a842f5f-0000-s00,90,23.85,6.1449,16.99,36411.0,36434.9,3.0669,0.9993,0.00017,18.401,294.47
+g,ideal,asm,wfi,final_e3_main-a842f5f-0001-s00,90,20.47,4.3756,15.44,15535.3,15555.8,1.3094,0.9987,0.00028,7.856,125.64
+g,ideal,asm,busy (idle power of the busy run; events as measured with wfi),final_e3_main-a842f5f-0001-s00,90,20.47,4.3756,15.44,36412.4,36432.9,3.0667,0.9994,0.00012,18.4,294.47
+f,ideal,asm,wfi,final_e3_main-a842f5f-0002-s00,90,20.08,3.874,15.49,15562.8,15582.8,1.3117,0.9987,0.00025,7.87,125.86
+f,ideal,asm,busy (idle power of the busy run; events as measured with wfi),final_e3_main-a842f5f-0002-s00,90,20.08,3.874,15.49,36413.5,36433.6,3.0668,0.9994,0.00011,18.401,294.47
+h,ideal,asm,wfi,final_e3_main-a842f5f-0003-s00,90,27.46,10.1184,16.61,15584.3,15611.7,1.3141,0.9982,0.00065,7.885,126.06
+h,ideal,asm,busy (idle power of the busy run; events as measured with wfi),final_e3_main-a842f5f-0003-s00,90,27.46,10.1184,16.61,36407.1,36434.5,3.0669,0.9992,0.00028,18.401,294.47
+a,leo_narrow,asm,wfi,final_e3_main-a842f5f-0004-s00,90,321.06,64.4995,254.21,15296.4,15617.4,1.3146,0.9794,0.00413,7.888,126.12
+a,leo_narrow,asm,busy (idle power of the busy run; events as measured with wfi),final_e3_main-a842f5f-0004-s00,90,321.06,64.4995,254.21,35715.9,36037.0,3.0334,0.9911,0.00179,18.2,294.27
+g,leo_narrow,asm,wfi,final_e3_main-a842f5f-0005-s00,90,310.68,54.2375,254.13,15304.8,15615.4,1.3144,0.9801,0.00347,7.887,126.11
+g,leo_narrow,asm,busy (idle power of the busy run; events as measured with wfi),final_e3_main-a842f5f-0005-s00,90,310.68,54.2375,254.13,35737.6,36048.3,3.0344,0.9914,0.0015,18.206,294.27
+f,leo_narrow,asm,wfi,final_e3_main-a842f5f-0006-s00,90,283.12,26.3042,254.47,15356.7,15639.8,1.3165,0.9819,0.00168,7.899,126.31
+f,leo_narrow,asm,busy (idle power of the busy run; events as measured with wfi),final_e3_main-a842f5f-0006-s00,90,283.12,26.3042,254.47,35803.1,36086.2,3.0376,0.9922,0.00073,18.225,294.29
+h,leo_narrow,asm,wfi,final_e3_main-a842f5f-0007-s00,90,562.66,301.1911,259.03,15070.9,15633.6,1.316,0.964,0.01927,7.896,126.19
+h,leo_narrow,asm,busy (idle power of the busy run; events as measured with wfi),final_e3_main-a842f5f-0007-s00,90,562.66,301.1911,259.03,35171.3,35734.0,3.0079,0.9843,0.00843,18.047,294.12
+a,ideal,asm,busy,final_e3_main-a842f5f-0010-s00,90,30.53,6.6164,23.14,36411.0,36441.5,3.0675,0.9992,0.00018,18.405,294.47

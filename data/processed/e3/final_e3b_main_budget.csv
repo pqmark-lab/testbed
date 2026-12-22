@@ -1,0 +1,10 @@
+cell,profile,crypto,idle,run,n_echo,events_mj,handshake_mj,echoes_mj,idle_mj,pass_mj,pass_mah,idle_share,handshake_share,day_passes_mah,day_with_idle_mah
+a,ideal,asm,stop1,final_e3b_main-6bcabfa-0000-s00,90,21.52,5.8003,15.04,1165.4,1187.0,0.0999,0.9819,0.00489,0.599,9.44
+g,ideal,asm,stop1,final_e3b_main-6bcabfa-0001-s00,90,19.73,4.0575,15.03,1174.5,1194.2,0.1005,0.9835,0.0034,0.603,9.51
+f,ideal,asm,stop1,final_e3b_main-6bcabfa-0002-s00,90,19.47,3.7055,15.08,1178.1,1197.6,0.1008,0.9837,0.00309,0.605,9.54
+h,ideal,asm,stop1,final_e3b_main-6bcabfa-0003-s00,90,25.5,9.7492,15.06,1177.0,1202.5,0.1012,0.9788,0.00811,0.607,9.53
+a,ideal,asm,wfi (final_e3_main),final_e3_main-a842f5f-0000-s00,90,23.85,6.1449,16.99,15529.3,15553.2,1.3092,0.9985,0.0004,7.855,125.6
+g,ideal,asm,wfi (final_e3_main),final_e3_main-a842f5f-0001-s00,90,20.47,4.3756,15.44,15535.3,15555.8,1.3094,0.9987,0.00028,7.856,125.64
+f,ideal,asm,wfi (final_e3_main),final_e3_main-a842f5f-0002-s00,90,20.08,3.874,15.49,15562.8,15582.8,1.3117,0.9987,0.00025,7.87,125.86
+h,ideal,asm,wfi (final_e3_main),final_e3_main-a842f5f-0003-s00,90,27.46,10.1184,16.61,15584.3,15611.7,1.3141,0.9982,0.00065,7.885,126.06
+a,ideal,asm,busy (final_e3_main),final_e3_main-a842f5f-0010-s00,90,30.53,6.6164,23.14,36411.0,36441.5,3.0675,0.9992,0.00018,18.405,294.47

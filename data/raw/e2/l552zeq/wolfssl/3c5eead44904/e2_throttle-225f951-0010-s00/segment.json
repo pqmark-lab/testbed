@@ -1,0 +1,11 @@
+{
+ "campaign": "e2_throttle",
+ "commit": "225f951a70b28edae15c672292a08749cc49ad9d",
+ "file_sha256": "f6218d33d7dc322f850062b9f214ebb3f22fdc4b723748aac6997775a04614ce",
+ "first_trial": 0,
+ "image_sha256": "135300d6994f0d526da320e2c2124d81825805da9162a069dc59984ca08467fa",
+ "index": 10,
+ "run_id": "e2_throttle-225f951-0010",
+ "segment": "e2_throttle-225f951-0010-s00",
+ "summarise": true
+}

@@ -1,0 +1,13 @@
+# Ideal link for E2 feasibility checks: no delay, no loss, no queue limit,
+# and a rate far above the serial port's (115200 baud = 11.5 kB/s), so the
+# only costs left are the UART itself and the endpoints. Continuous.
+name: ideal
+description: No delay, no loss, 1 Gbit/s, MTU 1500; the UART is the only bottleneck.
+delay_ms: 0
+rate_bps: 1000000000
+mtu_bytes: 1500
+gilbert_elliott:
+  p_good_to_bad: 0.0
+  p_bad_to_good: 1.0
+  p_loss_good: 0.0
+  p_loss_bad: 0.0

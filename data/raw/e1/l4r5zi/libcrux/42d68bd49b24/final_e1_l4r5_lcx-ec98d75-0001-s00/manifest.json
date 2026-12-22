@@ -1,0 +1,112 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-08T06:38:46-05:00",
+  "board": {
+    "name": "NUCLEO-L4R5ZI-P",
+    "mcu": "STM32L4R5ZIT6P (Cortex-M4F)",
+    "id": "l4r5zi",
+    "stlink_firmware": "V2J35M26",
+    "stlink_vid_pid": "0483:374B",
+    "target_voltage_v": "3.246689",
+    "dbgmcu_idcode": "0x101f6470",
+    "dev_id": "0x470",
+    "rev_id": "0x101f"
+  },
+  "clock": {
+    "sysclk_hz": 20000000,
+    "note": "HSI16 -> PLL M=1 N=10 R=/8, range 1, 0 WS, I/D-cache + prefetch (pqm4 CLOCK_BENCHMARK)",
+    "measured_hz": 20013422,
+    "measured_deviation": 0.0006710948691255325,
+    "clock_check": {
+      "path": "data/raw/e1/l4r5zi/clockcheck/20261108T110457Z_ref_fwec98d75725de/clockcheck.json",
+      "sha256": "12707b694b5af48a138a5d03c8899ac3d7c9e2c4f0235a0ae13c0d033d151534",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 20013421.89738251,
+          "max_residual_s": 0.0011670657015822,
+          "span_s": 8.992566208,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "libcrux_os": "libcrux libcrux_sha3 (generated C, generic_keccak keccakf1600, portable instance), the copy each extraction carries (ML-KEM: libcrux_sha3_portable.c; ML-DSA: libcrux_sha3_internal.h); -Os"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "ec98d75725decdf315ae1774381dcdb71e5379ce",
+    "dirty": false
+  },
+  "libs": {
+    "libcrux": {
+      "path": "libs/libcrux",
+      "commit": "42d68bd49b244b09bd02626c6ffa95e54dc64f91",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m4 -mthumb -mfloat-abi=hard -mfpu=fpv4-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; libs -std=gnu99; link nosys.specs (full newlib)",
+  "seed": "1",
+  "iterations": "400",
+  "commands": [
+    "make -C firmware/harness BOARD=l4r5zi CLOCK=ref STACK_REGION=sram1 LIB=libcrux ITERATIONS=400 SEED=1 MSG_BYTES=59 UART=vcp LCX_OPT=Os ALGS=ML-KEM-768 ML-KEM-1024",
+    "python -m orchestrator.capture --cfg interface/stlink.cfg --cfg target/stm32l4x.cfg --image build/harness/l4r5zi-libcrux-ml-kem-768+ml-kem-1024-os-stksram1/harness_l4r5zi.elf --tty /dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L4R5-if02 --baud 115200 --after '#end,' --until '\\n'"
+  ],
+  "images": {
+    "build/harness/l4r5zi-libcrux-ml-kem-768+ml-kem-1024-os-stksram1/harness_l4r5zi.elf": "fec343dd99367cf77b42c4fc59affb7ca0a4fc531ad2ba6ce2bc56e2a9299933"
+  },
+  "files": {
+    "harness_l4r5zi.elf": "fec343dd99367cf77b42c4fc59affb7ca0a4fc531ad2ba6ce2bc56e2a9299933",
+    "harness_l4r5zi.map": "64346b2ee8309ae4398ed657615f0aabf75ec73f6dcd4d02a62fdd7e83e1bb3e",
+    "openocd.log": "985190deda07ba9f0ff5a62904cc7a9c3b9849ec1e913d608fd9d85aa0225e0f",
+    "segment.json": "c307aaec1fc4f770c88b980ca35c0340fb8461884ae602f1589fd5306b0af87d",
+    "serial.csv": "54df6b7e3689c67a8777971e0125c72ee0944cb5cc0c52f486db4d7e202fcc19"
+  },
+  "notes": [
+    "harness LIB=libcrux impl=libcrux_os CLOCK=ref ALGS=ML-KEM-768 ML-KEM-1024 UART=vcp; serial: LPUART1 via ST-LINK VCP (/dev/serial/by-id/usb-STMicroelectronics_STM32_STLink_STLINK-L4R5-if02), 115200 8N1, text mode",
+    "capture exit status 0"
+  ],
+  "campaign": {
+    "campaign": "final_e1_l4r5_lcx",
+    "commit": "ec98d75725decdf315ae1774381dcdb71e5379ce",
+    "file_sha256": "f7ec723a02b54b2a90c83d3cbc912deb0b77f3196f3bf721d93a1f9162cccdc7",
+    "first_trial": 0,
+    "image_sha256": "fec343dd99367cf77b42c4fc59affb7ca0a4fc531ad2ba6ce2bc56e2a9299933",
+    "index": 1,
+    "qualified": true,
+    "run_id": "final_e1_l4r5_lcx-ec98d75-0001",
+    "segment": "final_e1_l4r5_lcx-ec98d75-0001-s00",
+    "summarise": true
+  },
+  "algs": [
+    "ML-KEM-768",
+    "ML-KEM-1024"
+  ],
+  "stack_region": {
+    "region": "sram1",
+    "regions": [
+      "sram1"
+    ],
+    "stack_reserve": [
+      "0x20000000",
+      "0x20024000"
+    ],
+    "data_bss": [
+      "0x20024000",
+      "0x200298c0"
+    ],
+    "data_bss_regions": [
+      "sram1"
+    ]
+  }
+}

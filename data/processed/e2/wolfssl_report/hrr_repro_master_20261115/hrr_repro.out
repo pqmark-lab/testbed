@@ -1,0 +1,17 @@
+hrr_repro: building with repro.sh's steps first (TIMEOUT_S=1: its cases are skipped quickly)
+wolfSSL 550fffc 550fffce0b38a46fae49aa304cf57c2353ad4c7f
+default    cookie off client exit 1             130.2 s  up   2 (262 B)  down   2, dropped 1, delivered sizes [47]  wolfSSL_connect error -308, error state on socket
+noasntime  cookie off client exit 1             129.9 s  up   2 (262 B)  down   2, dropped 1, delivered sizes [47]  wolfSSL_connect error -308, error state on socket
+default    cookie on  client ok                   4.8 s  up  19 (3588 B)  down  18, dropped 1, delivered sizes [168, 256, 256, 256, 256, 256] ...  
+== default-cookieoff: records on the link (decode_dtls.py)
+    0.961 up    131 B forward    handshake  version=fefd epoch=0 seq=0 length=118 handshake=client_hello message_seq=0 fragment=offset 0 length 106 of 106
+    1.081 down   77 B drop       handshake  version=fefd epoch=0 seq=0 length=64 handshake=server_hello/hello_retry_request message_seq=0 fragment=offset 0 length 52 of 52
+    1.966 up    131 B forward    handshake  version=fefd epoch=0 seq=1 length=118 handshake=client_hello message_seq=0 fragment=offset 0 length 106 of 106
+    2.086 down   47 B forward    ack  version=fefd epoch=0 seq=1 length=34 acked=[(0, 0), (0, 1)] hex=1afefd0000000000000001002200200000000000000000000000000000000000000000000000000000000000000001
+== noasntime-cookieoff: records on the link (decode_dtls.py)
+    0.955 up    131 B forward    handshake  version=fefd epoch=0 seq=0 length=118 handshake=client_hello message_seq=0 fragment=offset 0 length 106 of 106
+    1.075 down   77 B drop       handshake  version=fefd epoch=0 seq=0 length=64 handshake=server_hello/hello_retry_request message_seq=0 fragment=offset 0 length 52 of 52
+    1.981 up    131 B forward    handshake  version=fefd epoch=0 seq=1 length=118 handshake=client_hello message_seq=0 fragment=offset 0 length 106 of 106
+    2.101 down   47 B forward    ack  version=fefd epoch=0 seq=1 length=34 acked=[(0, 0), (0, 1)] hex=1afefd0000000000000001002200200000000000000000000000000000000000000000000000000000000000000001
+logs: /tmp/hrr_master_20261115T170938Z/out-hrr/<build>-cookie<on|off>/{client,server}.log, link.csv, payloads.csv
+exit=0

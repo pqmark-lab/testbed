@@ -1,0 +1,8 @@
+# Fixed, non-run inputs of the summaries that orchestrator/index.py regenerates.
+# Which runs go in is decided by rules over data/raw and data/run_validity.csv,
+# never by a hand-kept list (orchestrator/index.py).
+e1:
+  published: libs/pqm4/benchmarks.md                 # pqm4's published table (reference figures)
+  clock_checks:                                      # boards whose runs predate per-run clock checks
+    l4r5zi: data/raw/e1/l4r5zi/clockcheck/20261018T232714Z_ref_fwd7d3e3e94854/clockcheck.json
+  pqm4_runs_glob: "data/raw/e1/l4r5zi/pqm4/*/*benchmarks*"   # parse_pqm4 inputs (the manual i1 run is not one)

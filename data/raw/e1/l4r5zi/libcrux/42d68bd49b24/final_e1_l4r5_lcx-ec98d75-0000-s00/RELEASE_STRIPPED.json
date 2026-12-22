@@ -1,0 +1,12 @@
+{
+  "vendor": null,
+  "rule": "strip (build_path)",
+  "why": "the image carries its build directory's path in its flashed bytes; changing them would change what was measured, so the image is withheld (the export README)",
+  "kept": null,
+  "removed": [
+    {
+      "file": "harness_l4r5zi.elf",
+      "sha256": "9dba7f383b99d544f6b58f01dcb4622090ad35b321c4004faa05f3eeeee39bc7"
+    }
+  ]
+}

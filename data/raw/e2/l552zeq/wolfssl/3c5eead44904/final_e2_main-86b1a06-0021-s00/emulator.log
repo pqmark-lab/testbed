@@ -1,0 +1,5 @@
+emulator: profile leo_broad (pass), seed 1, trial phase 120.0, serial<->udp
+profile leo_broad, seed 1: ran 56.686 s, ended by stopped (trial phase 120.0, 30 trial markers)
+  mcu_to_ground  total    156  forward    154  drop      1  oversize      0  queue full      0  crc drop      1  bytes forwarded 91886
+  ground_to_mcu  total    243  forward    240  drop      3  oversize      0  queue full      0  crc drop      0  bytes forwarded 65792
+log: /home/ground/PQC_testbed/runs/e2_ground/final_e2_main-86b1a06-0021-s00/link.csv (+ link.csv.meta.json, link_trials.csv)

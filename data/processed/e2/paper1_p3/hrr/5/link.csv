@@ -1,0 +1,7 @@
+timestamp,direction,length,action,queue_delay_ms
+1.002282,mcu_to_ground,14,trial_start,
+1.004099,mcu_to_ground,115,forward,0.000
+1.109395,ground_to_mcu,77,drop,0.000
+2.004179,mcu_to_ground,115,forward,0.000
+2.108914,ground_to_mcu,47,forward,0.000
+128.156497,mcu_to_ground,14,trial_end,

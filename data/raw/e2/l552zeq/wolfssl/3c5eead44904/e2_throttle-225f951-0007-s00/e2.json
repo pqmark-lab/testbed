@@ -1,0 +1,43 @@
+{
+  "run_id": "e2_throttle-225f951-0007-s00",
+  "banner": {
+    "board": "l552zeq",
+    "fw": "225f951a70b2",
+    "wolfssl": "5.9.4",
+    "crypto": "asm",
+    "cell": "b",
+    "clock_hz": "110000000",
+    "baud": "921600",
+    "mtu": "256",
+    "heap_capacity": "162968",
+    "stack_paint": "65536",
+    "rto_ms": "5000",
+    "retrans_rn": "16",
+    "throttle": "on",
+    "vdd_mv": "3330"
+  },
+  "footprint": {
+    "flash": 306640,
+    "static_ram": 25444,
+    "flash_by_origin": {
+      "wolfssl": 280370,
+      "e2_client": 20888,
+      "link_harness": 3547,
+      "libc_startup": 2745
+    }
+  },
+  "rows": 30,
+  "flights": 2218,
+  "not_ok": 0,
+  "complete": true,
+  "errors": [],
+  "profile": "leo_narrow",
+  "link_seed": "1",
+  "cookie": "on",
+  "tags": "",
+  "server_mode": "per_trial",
+  "link_trials": 30,
+  "link_fault": false,
+  "dropped_trials": [],
+  "clock_hz": 110207305.79829952
+}

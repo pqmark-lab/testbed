@@ -1,0 +1,1164 @@
+Archive member included to satisfy reference by file (symbol)
+
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_ldivmod.o)
+                              /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o (__aeabi_ldivmod)
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+                              /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o (__aeabi_uldivmod)
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_udivmoddi4.o)
+                              /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_ldivmod.o) (__udivmoddi4)
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_dvmd_tls.o)
+                              /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_ldivmod.o) (__aeabi_ldiv0)
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+                              /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o (memcpy)
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+                              /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o (strlen)
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+                              /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o (memcmp)
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+                              /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o (memset)
+/opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+                              /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o (strcmp)
+
+Discarded input sections
+
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .text.kem_keypair_derand
+                0x00000000       0x20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .text.kem_encaps_derand
+                0x00000000       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .text.bench_cycext_update
+                0x00000000       0x14 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .text.bench_counter_name
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000      0xade /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x22 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x75 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x2a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x57 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000      0x38c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x16 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x4a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x58 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000      0x1e5 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .text.bench_rng_current_seed
+                0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_macro   0x00000000      0xade /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_macro   0x00000000       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000      0xade /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x22 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x75 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x2a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x5c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x57 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000      0x38c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x16 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x4a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x58 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000      0x1e5 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00000000       0x2e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .text.slip_crc16
+                0x00000000       0x8c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .text.slip_decoder_init
+                0x00000000       0x14 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .text.slip_decode_byte
+                0x00000000       0xfc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_macro   0x00000000      0xade /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_macro   0x00000000       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_macro   0x00000000       0x2e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000      0xade /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x22 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x75 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x2a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x5c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x57 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000      0x38c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x16 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x4a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x58 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000      0x1e5 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00000000       0x2e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_macro   0x00000000      0xade /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_macro   0x00000000       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_macro   0x00000000       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_macro   0x00000000       0x2e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .debug_macro   0x00000000       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .text.bench_platform_temp_c10
+                0x00000000      0x1e0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_macro   0x00000000      0xac6 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_macro   0x00000000       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .group         0x00000000        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .data          0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .bss           0x00000000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_pack_sk_rho_key_tr
+                0x00000000       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_pack_sig_c
+                0x00000000        0x8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_pack_sig_z
+                0x00000000       0x5c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_reduce
+                0x00000000       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_caddq
+                0x00000000       0x38 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_add
+                0x00000000       0x1c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_sub
+                0x00000000       0x1c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_shiftl
+                0x00000000       0x14 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_ntt
+                0x00000000       0xc0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_invntt_tomont
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_pointwise_montgomery
+                0x00000000       0x40 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_power2round
+                0x00000000       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_uniform
+                0x00000000      0x25c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_unpack_pk_t1
+                0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_chknorm
+                0x00000000       0x54 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyw1_pack_32
+                0x00000000       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyw1_unpack_32
+                0x00000000       0x24 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_decompose
+                0x00000000       0x68 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_poly_use_hint
+                0x00000000       0x80 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyz_pack
+                0x00000000       0x50 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyz_unpack
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyvecl_ntt
+                0x00000000       0xdc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyvecl_pointwise_acc_montgomery
+                0x00000000       0x98 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyvecl_chknorm
+                0x00000000       0x74 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyveck_caddq
+                0x00000000       0x48 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyveck_ntt
+                0x00000000       0xdc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyveck_invntt_tomont
+                0x00000000       0x18 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyveck_unpack_eta_chknorm
+                0x00000000       0x84 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyvecl_unpack_eta
+                0x00000000       0x20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyvecl_unpack_z
+                0x00000000       0x1c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyveck_unpack_eta
+                0x00000000       0x20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyvec_matrix_pointwise_montgomery_row_eager
+                0x00000000       0xa4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_prepare_domain_separation_prefix
+                0x00000000      0x144 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake128_init
+                0x00000000       0x14 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake128_absorb
+                0x00000000      0x170 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake128_finalize
+                0x00000000       0x20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake128_squeeze
+                0x00000000       0xc4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake128_release
+                0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake256_init
+                0x00000000       0x14 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake256_absorb
+                0x00000000      0x170 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake256_finalize
+                0x00000000       0x20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake256_squeeze
+                0x00000000       0xc4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake256_release
+                0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_pk_from_sk
+                0x00000000      0x488 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_verify_extmu
+                0x00000000       0x1c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_verify_pre_hash_internal
+                0x00000000      0x178 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_verify_pre_hash_shake256
+                0x00000000       0xa0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake128x4_squeezeblocks
+                0x00000000      0x164 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake128x4_init
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake128x4_release
+                0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_polyvecl_uniform_gamma1
+                0x00000000       0x60 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_signature_pre_hash_internal
+                0x00000000      0x190 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_signature_pre_hash_shake256
+                0x00000000       0xb8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake256x4_squeezeblocks
+                0x00000000      0x164 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake256x4_init
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_shake256x4_release
+                0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_keccakf1600_extract_bytes
+                0x00000000       0x78 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_keccakf1600_xor_bytes
+                0x00000000       0x98 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_keccakf1600x4_extract_bytes
+                0x00000000      0x200 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_keccakf1600x4_xor_bytes
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_keccakf1600x4_permute
+                0x00000000       0x24 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_keccakf1600_permute
+                0x00000000        0x4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .rodata.oid_map.0
+                0x00000000       0xc0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000      0x189 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000      0x34e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x11 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x22 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x75 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x2a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x57 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000      0x38c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x16 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x4a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x58 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000      0x1e5 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00000000       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text          0x00000000       0xa0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_ldivmod.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_ldivmod.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_ldivmod.o)
+ .debug_line_str
+                0x00000000       0xc6 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_ldivmod.o)
+ .debug_frame   0x00000000       0x44 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_ldivmod.o)
+ .ARM.attributes
+                0x00000000       0x26 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_ldivmod.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .text          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_udivmoddi4.o)
+ .ARM.extab.text.__udivmoddi4
+                0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+ .ARM.extab     0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+ .eh_frame      0x00000000       0x2c /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+ .text          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+ .text          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+ .text          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+ .data          0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+ .bss           0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+ .ARM.extab     0x00000000        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00080000         xr
+RAM              0x20000000         0x00040000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00000001                        _stack_low = 0x1
+LOAD /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+LOAD /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+LOAD /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+LOAD /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+LOAD /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+LOAD /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+LOAD /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+LOAD /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+LOAD /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+LOAD /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+START GROUP
+LOAD /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a
+LOAD /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a
+END GROUP
+START GROUP
+LOAD /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a
+LOAD /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a
+LOAD /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libnosys.a
+END GROUP
+                0x00024000                        _min_stack = DEFINED (_min_stack_bytes)?_min_stack_bytes:0x24000
+                0x00000001                        _stack_at_bottom = DEFINED (_stack_low)?0x1:0x0
+                0x20024000                        _estack = _stack_at_bottom?(ORIGIN (RAM) + _min_stack):(ORIGIN (RAM) + LENGTH (RAM))
+
+.text           0x08000000     0x81f0
+ *(.vectors)
+ .vectors       0x08000000       0x40 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ *(.text*)
+ .text.crypto_adapter_trailer
+                0x08000040        0x4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+                0x08000040                crypto_adapter_trailer
+ .text.crypto_find
+                0x08000044       0x40 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+                0x08000044                crypto_find
+ .text.kem_keypair
+                0x08000084       0x1c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+                0x08000084                kem_keypair
+ .text.kem_encaps
+                0x080000a0       0x20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+                0x080000a0                kem_encaps
+ .text.kem_decaps
+                0x080000c0       0x20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+                0x080000c0                kem_decaps
+ .text.sig_keypair
+                0x080000e0       0x1c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+                0x080000e0                sig_keypair
+ .text.sig_sign
+                0x080000fc       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+                0x080000fc                sig_sign
+ .text.sig_verify
+                0x08000138       0x2c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+                0x08000138                sig_verify
+ .text.sig_mu   0x08000164       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+                0x08000164                sig_mu
+ .text.sig_sign_mu
+                0x0800018c       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+                0x0800018c                sig_sign_mu
+ .text.stack_paint
+                0x080001c0       0x20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .text.field_str
+                0x080001e0       0x90 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .text.bench_counter_poll
+                0x08000270       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+                0x08000270                bench_counter_poll
+ .text.bench_init
+                0x08000298       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+                0x08000298                bench_init
+ .text.bench_counter_now
+                0x080002d4       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+                0x080002d4                bench_counter_now
+ .text.bench_measure
+                0x080002fc       0xe8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+                0x080002fc                bench_measure
+ .text.bench_csv_header
+                0x080003e4        0x8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+                0x080003e4                bench_csv_header
+ .text.bench_format_csv
+                0x080003ec      0x890 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+                0x080003ec                bench_format_csv
+ .text.bench_set_output
+                0x08000c7c        0xc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+                0x08000c7c                bench_set_output
+ .text.bench_emit_line
+                0x08000c88       0x50 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+                0x08000c88                bench_emit_line
+ .text.bench_emit
+                0x08000cd8       0x6c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+                0x08000cd8                bench_emit
+ .text.bench_rng_seed
+                0x08000d44      0x1c8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+                0x08000d44                bench_rng_seed
+ .text.bench_rng_save
+                0x08000f0c       0x38 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+                0x08000f0c                bench_rng_save
+ .text.bench_rng_restore
+                0x08000f44       0x38 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+                0x08000f44                bench_rng_restore
+ .text.randombytes
+                0x08000f7c      0x168 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+                0x08000f7c                randombytes
+ .text.op_kem_decaps_bad
+                0x080010e4       0x18 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .text.op_kem_decaps
+                0x080010fc       0x18 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .text.op_kem_encaps
+                0x08001114       0x18 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .text.op_kem_keypair
+                0x0800112c       0x14 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .text.op_sig_verify
+                0x08001140       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .text.op_sig_sign_mu
+                0x08001168       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .text.op_sig_sign
+                0x08001190       0x2c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .text.op_sig_keypair
+                0x080011bc       0x14 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .text.bench_suite_run
+                0x080011d0      0x55c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+                0x080011d0                bench_suite_run
+ .text.slip_encode
+                0x0800172c      0x16c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+                0x0800172c                slip_encode
+ .text.sign_mu_detached
+                0x08001898       0x1c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .text.compute_mu
+                0x080018b4       0x50 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .text.verify_detached
+                0x08001904       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .text.sign_detached
+                0x0800192c       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .text.emit_tagged
+                0x08001954      0x2c8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .text.startup.main
+                0x08001c1c      0x3f8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+                0x08001c1c                main
+ .text.default_handler
+                0x08002014        0x4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+                0x08002014                default_handler
+ .text.reset_handler
+                0x08002018       0xc0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+                0x08002018                reset_handler
+ .text.SysTick_Handler
+                0x080020d8        0x4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+                0x080020d8                SysTick_Handler
+ .text.bench_platform_init
+                0x080020dc      0x17c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+                0x080020dc                bench_platform_init
+ .text.bench_platform_trigger
+                0x08002258       0x18 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+                0x08002258                bench_platform_trigger
+ .text.bench_platform_write
+                0x08002270       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+                0x08002270                bench_platform_write
+ .text.bench_platform_vdd_mv
+                0x08002298      0x17c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+                0x08002298                bench_platform_vdd_mv
+ .text.bench_platform_board
+                0x08002414        0x8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+                0x08002414                bench_platform_board
+ .text.mld_poly_invntt_tomont_c
+                0x0800241c       0xec /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mld_polyz_unpack_c
+                0x08002508       0x68 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mld_keccakf1600x4_xor_bytes_c
+                0x08002570      0x290 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mld_keccakf1600_permute_c
+                0x08002800     0x1150 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mld_keccakf1600x4_xor_bytes_c.constprop.0
+                0x08003950       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mld_H.constprop.0
+                0x0800398c      0x33c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_pack_sig_h
+                0x08003cc8       0xe4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08003cc8                mldsa87_pack_sig_h
+ .text.mldsa87_sig_unpack_hints
+                0x08003dac       0xac /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08003dac                mldsa87_sig_unpack_hints
+ .text.mldsa87_polyt1_pack
+                0x08003e58       0x54 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08003e58                mldsa87_polyt1_pack
+ .text.mldsa87_polyt1_unpack
+                0x08003eac       0x58 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08003eac                mldsa87_polyt1_unpack
+ .text.mldsa87_polyt0_pack
+                0x08003f04       0xd8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08003f04                mldsa87_polyt0_pack
+ .text.mldsa87_polyt0_unpack
+                0x08003fdc      0x11c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08003fdc                mldsa87_polyt0_unpack
+ .text.mldsa87_poly_challenge
+                0x080040f8      0x2b0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x080040f8                mldsa87_poly_challenge
+ .text.mldsa87_polyeta_pack
+                0x080043a8       0x88 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x080043a8                mldsa87_polyeta_pack
+ .text.mldsa87_polyeta_unpack
+                0x08004430       0xa4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08004430                mldsa87_polyeta_unpack
+ .text.mldsa87_unpack_sk
+                0x080044d4      0x334 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x080044d4                mldsa87_unpack_sk
+ .text.mldsa87_polyveck_decompose_pack_w1
+                0x08004808       0xbc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08004808                mldsa87_polyveck_decompose_pack_w1
+ .text.mldsa87_polyvec_matrix_pointwise_montgomery_yvec_eager
+                0x080048c4      0x23c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x080048c4                mldsa87_polyvec_matrix_pointwise_montgomery_yvec_eager
+ .text.mldsa87_shake256
+                0x08004b00      0x184 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08004b00                mldsa87_shake256
+ .text.mldsa87_shake128x4_absorb_once
+                0x08004c84      0x224 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08004c84                mldsa87_shake128x4_absorb_once
+ .text.mldsa87_poly_uniform_4x
+                0x08004ea8      0x37c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08004ea8                mldsa87_poly_uniform_4x
+ .text.mldsa87_polyvec_matrix_expand_eager
+                0x08005224       0xe4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08005224                mldsa87_polyvec_matrix_expand_eager
+ .text.mld_compute_pack_t0_t1
+                0x08005308      0x204 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .text.mldsa87_verify_internal
+                0x0800550c      0x840 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x0800550c                mldsa87_verify_internal
+ .text.mldsa87_verify
+                0x08005d4c       0x64 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08005d4c                mldsa87_verify
+ .text.mldsa87_shake256x4_absorb_once
+                0x08005db0      0x224 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08005db0                mldsa87_shake256x4_absorb_once
+ .text.mldsa87_poly_uniform_eta_4x
+                0x08005fd4      0x6cc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08005fd4                mldsa87_poly_uniform_eta_4x
+ .text.mldsa87_keypair_internal
+                0x080066a0      0x314 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x080066a0                mldsa87_keypair_internal
+ .text.mldsa87_keypair
+                0x080069b4       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x080069b4                mldsa87_keypair
+ .text.mldsa87_poly_uniform_gamma1_4x
+                0x080069f0      0x178 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x080069f0                mldsa87_poly_uniform_gamma1_4x
+ .text.mldsa87_signature_internal
+                0x08006b68      0x760 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08006b68                mldsa87_signature_internal
+ .text.mldsa87_signature
+                0x080072c8       0xbc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x080072c8                mldsa87_signature
+ .text.mldsa87_signature_extmu
+                0x08007384       0x4c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x08007384                mldsa87_signature_extmu
+ .text          0x080073d0       0x30 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+                0x080073d0                __aeabi_uldivmod
+ .text.__udivmoddi4
+                0x08007400      0x300 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_udivmoddi4.o)
+                0x08007400                __udivmoddi4
+ .text          0x08007700        0x4 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_dvmd_tls.o)
+                0x08007700                __aeabi_ldiv0
+                0x08007700                __aeabi_idiv0
+ .text          0x08007704       0xec /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+                0x08007704                memcpy
+ .text.strlen   0x080077f0       0x5c /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+                0x080077f0                strlen
+ .text.memcmp   0x0800784c       0x5c /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+                0x0800784c                memcmp
+ .text.memset   0x080078a8       0xa4 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+                0x080078a8                memset
+ .text          0x0800794c      0x1bc /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+                0x0800794c                strcmp
+ *(.rodata*)
+ .rodata.field_str.str1.4
+                0x08007b08       0xec /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+                                  0x6 (size before relaxing)
+ .rodata.bench_measure.str1.4
+                0x08007bf4       0x1c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .rodata.bench_format_csv.str1.4
+                0x08007bf4        0xd /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .rodata.bench_emit_line.str1.4
+                0x08007bf4        0x2 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .rodata.digits.1
+                0x08007bf4       0x11 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ *fill*         0x08007c05        0x3 
+ .rodata.header
+                0x08007c08       0xbb /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ *fill*         0x08007cc3        0x1 
+ .rodata.counter_name
+                0x08007cc4        0xb /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .rodata.bench_suite_run.str1.4
+                0x08007ccf       0x7d /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .rodata.str1.4
+                0x08007ccf       0x2e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ *fill*         0x08007ccf        0x1 
+ .rodata.crypto_adapter
+                0x08007cd0       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+                0x08007cd0                crypto_adapter
+ .rodata.algs   0x08007ce0        0x4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .rodata.ml_dsa
+                0x08007ce4       0x48 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .rodata.main.str1.4
+                0x08007d2c        0xe /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .rodata.str1.4
+                0x08007d2c        0xa /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .rodata.algs.0
+                0x08007d2c        0x4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .rodata.bench_platform_board.str1.4
+                0x08007d30        0x8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .rodata.mld_KeccakF_RoundConstants
+                0x08007d30       0xc0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .rodata.mld_zetas
+                0x08007df0      0x400 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+                0x080081f0                        . = ALIGN (0x4)
+
+.glue_7         0x080081f0        0x0
+ .glue_7        0x080081f0        0x0 linker stubs
+
+.glue_7t        0x080081f0        0x0
+ .glue_7t       0x080081f0        0x0 linker stubs
+
+.vfp11_veneer   0x080081f0        0x0
+ .vfp11_veneer  0x080081f0        0x0 linker stubs
+
+.v4_bx          0x080081f0        0x0
+ .v4_bx         0x080081f0        0x0 linker stubs
+
+.iplt           0x080081f0        0x0
+ .iplt          0x080081f0        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+
+.ARM.exidx      0x080081f0        0x8
+ *(.ARM.exidx*)
+ .ARM.exidx.text.__udivmoddi4
+                0x080081f0        0x8 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_udivmoddi4.o)
+ .ARM.exidx     0x080081f8        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx     0x080081f8        0x0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+                                  0x8 (size before relaxing)
+
+.rel.dyn        0x080081f8        0x0
+ .rel.iplt      0x080081f8        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+
+.stack          0x20000000    0x24000
+                0x20024000                        . = (. + _stack_at_bottom?_min_stack:0x0)
+ *fill*         0x20000000    0x24000 
+                0x080081f8                        _sidata = LOADADDR (.data)
+
+.data           0x20024000        0x0 load address 0x080081f8
+                0x20024000                        . = ALIGN (0x4)
+                0x20024000                        _sdata = .
+ *(.data*)
+                0x20024000                        . = ALIGN (0x4)
+                0x20024000                        _edata = .
+
+.igot.plt       0x20024000        0x0 load address 0x080081f8
+ .igot.plt      0x20024000        0x0 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+
+.bss            0x20024000     0x54a4 load address 0x080081f8
+                0x20024000                        . = ALIGN (0x4)
+                0x20024000                        _sbss = .
+ *(.bss*)
+ .bss.frame.0   0x20024000      0x406 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .bss.output_mode
+                0x20024406        0x1 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ *fill*         0x20024407        0x1 
+ .bss.cycext    0x20024408        0x8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .bss.current_seed
+                0x20024410        0x8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .bss.s         0x20024418       0x20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .bss.mu        0x20024438       0x40 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .bss.sig_mu_out
+                0x20024478     0x1213 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ *fill*         0x2002568b        0x1 
+ .bss.msg       0x2002568c      0x400 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .bss.sig       0x20025a8c     0x1213 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ *fill*         0x20026c9f        0x1 
+ .bss.ss_bad    0x20026ca0       0x20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .bss.ss_dec    0x20026cc0       0x20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .bss.ss_enc    0x20026ce0       0x20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .bss.ct        0x20026d00      0x620 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .bss.sk        0x20027320     0x1320 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .bss.pk        0x20028640      0xa20 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .bss.mu_input  0x20029060      0x442 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ *(COMMON)
+                0x200294a4                        . = ALIGN (0x4)
+ *fill*         0x200294a2        0x2 
+                0x200294a4                        _ebss = .
+                0x200294a4                        end = _ebss
+                0x20040000                        _heap_limit = _stack_at_bottom?(ORIGIN (RAM) + LENGTH (RAM)):(_estack - _min_stack)
+                0x00000001                        ASSERT ((_stack_at_bottom || ((_estack - _ebss) >= _min_stack)), l552zeq.ld: not enough RAM left for the stack)
+                0x00000001                        ASSERT ((! (_stack_at_bottom) || (_estack <= 0x20030000)), l552zeq.ld: STACK_REGION=sram1: the stack reserve exceeds SRAM1 (192 KiB))
+                0x00000001                        ASSERT ((! (_stack_at_bottom) || (_ebss <= (ORIGIN (RAM) + LENGTH (RAM)))), l552zeq.ld: .data/.bss overflow RAM above the stack)
+OUTPUT(/home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness_l552zeq.elf elf32-littlearm)
+LOAD linker stubs
+
+.debug_info     0x00000000    0x18222
+ .debug_info    0x00000000      0x9fd /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_info    0x000009fd     0x15be /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_info    0x00001fbb      0x352 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_info    0x0000230d     0x16e6 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_info    0x000039f3      0x4ff /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_info    0x00003ef2      0x790 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_info    0x00004682      0x4cd /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_info    0x00004b4f      0x172 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .debug_info    0x00004cc1      0x572 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_info    0x00005233    0x12fef /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_abbrev   0x00000000     0x1bce
+ .debug_abbrev  0x00000000      0x165 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_abbrev  0x00000165      0x499 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_abbrev  0x000005fe      0x1f5 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_abbrev  0x000007f3      0x306 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_abbrev  0x00000af9      0x1f9 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_abbrev  0x00000cf2      0x1ea /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_abbrev  0x00000edc      0x256 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_abbrev  0x00001132      0x106 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .debug_abbrev  0x00001238      0x23e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_abbrev  0x00001476      0x758 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_loclists
+                0x00000000    0x17390
+ .debug_loclists
+                0x00000000      0x7d4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_loclists
+                0x000007d4      0xcd4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_loclists
+                0x000014a8      0x318 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_loclists
+                0x000017c0      0x73a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_loclists
+                0x00001efa      0x8b8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_loclists
+                0x000027b2      0x25d /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_loclists
+                0x00002a0f     0x16b7 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_loclists
+                0x000040c6       0x48 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .debug_loclists
+                0x0000410e      0x303 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_loclists
+                0x00004411    0x12f7f /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_aranges  0x00000000      0x5b8
+ .debug_aranges
+                0x00000000       0x78 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_aranges
+                0x00000078       0x80 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_aranges
+                0x000000f8       0x40 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_aranges
+                0x00000138       0x60 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_aranges
+                0x00000198       0x38 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_aranges
+                0x000001d0       0x38 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_aranges
+                0x00000208       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_aranges
+                0x00000230       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .debug_aranges
+                0x00000258       0x50 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_aranges
+                0x000002a8      0x310 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_rnglists
+                0x00000000     0x2801
+ .debug_rnglists
+                0x00000000       0x55 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_rnglists
+                0x00000055      0x176 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_rnglists
+                0x000001cb       0xae /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_rnglists
+                0x00000279      0x16b /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_rnglists
+                0x000003e4       0xaf /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_rnglists
+                0x00000493       0x25 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_rnglists
+                0x000004b8       0x4e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_rnglists
+                0x00000506       0x1a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .debug_rnglists
+                0x00000520       0x85 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_rnglists
+                0x000005a5     0x225c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_macro    0x00000000     0x53cd
+ .debug_macro   0x00000000      0x116 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00000116      0xade /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00000bf4       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00000c2e      0x189 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00000db7      0x34e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00001105       0x2e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00001133       0x22 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00001155       0x75 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x000011ca       0x2a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x000011f4       0x5c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00001250       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x0000128c       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x000012c0       0x57 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00001317      0x38c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x000016a3       0x16 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x000016b9       0x4a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00001703       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00001737       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00001747       0x58 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x0000179f      0x1e5 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00001984       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x00001994       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_macro   0x000019d0      0x187 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00001b57       0x10 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00001b67       0x5c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00001bc3       0x2e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_macro   0x00001bf1       0x4a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_macro   0x00001c3b      0x14a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00001d85       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_macro   0x00001dad       0x4f /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_macro   0x00001dfc      0x168 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00001f64       0xfd /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00002061       0x11 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00002072       0x97 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x00002109       0xac /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_macro   0x000021b5       0x89 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_macro   0x0000223e       0x3d /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .debug_macro   0x0000227b      0xac6 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .debug_macro   0x00002d41      0x220 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_macro   0x00002f61      0xf23 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00003e84      0xad8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0000495c      0x194 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004af0       0x6a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004b5a       0x1c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004b76       0x6c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004be2       0x94 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004c76       0x12 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004c88       0x5e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004ce6       0x51 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004d37       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004d5f       0x16 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004d75       0x28 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004d9d       0x90 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004e2d       0x5b /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004e88       0x61 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00004ee9      0x153 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0000503c       0x31 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0000506d       0x75 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x000050e2       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0000511c       0x34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x00005150       0x88 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x000051d8       0x12 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x000051ea       0x61 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0000524b       0x11 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0000525c       0x11 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0000526d       0xad /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x0000531a       0x95 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_macro   0x000053af       0x1e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_line     0x00000000    0x11fc0
+ .debug_line    0x00000000      0x5e6 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_line    0x000005e6      0xf1a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_line    0x00001500      0x64c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_line    0x00001b4c      0xaf2 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_line    0x0000263e      0x954 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_line    0x00002f92      0x401 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_line    0x00003393      0x8ef /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_line    0x00003c82      0x1d5 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .debug_line    0x00003e57      0x95a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_line    0x000047b1     0xd80f /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.debug_str      0x00000000    0x107f4
+ .debug_str     0x00000000    0x107f4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+                               0x6f1b (size before relaxing)
+ .debug_str     0x000107f4     0x731e /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_str     0x000107f4     0x3ea1 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_str     0x000107f4     0x71e8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_str     0x000107f4     0x3f47 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_str     0x000107f4     0x7da7 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_str     0x000107f4     0x40dc /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_str     0x000107f4     0x3ad8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .debug_str     0x000107f4     0x46d5 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_str     0x000107f4     0xeb6b /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.comment        0x00000000       0x45
+ .comment       0x00000000       0x45 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .comment       0x00000045       0x46 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+
+.ARM.attributes
+                0x00000000       0x38
+ .ARM.attributes
+                0x00000000       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .ARM.attributes
+                0x0000003a       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .ARM.attributes
+                0x00000074       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .ARM.attributes
+                0x000000ae       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .ARM.attributes
+                0x000000e8       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .ARM.attributes
+                0x00000122       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .ARM.attributes
+                0x0000015c       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .ARM.attributes
+                0x00000196       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .ARM.attributes
+                0x000001d0       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .ARM.attributes
+                0x0000020a       0x3a /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .ARM.attributes
+                0x00000244       0x26 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x0000026a       0x38 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x000002a2       0x26 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x000002c8       0x24 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+ .ARM.attributes
+                0x000002ec       0x38 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+ .ARM.attributes
+                0x00000324       0x38 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+ .ARM.attributes
+                0x0000035c       0x38 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000394       0x24 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+
+.debug_frame    0x00000000     0x14cc
+ .debug_frame   0x00000000      0x140 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/crypto_iface.o
+ .debug_frame   0x00000140      0x150 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench.o
+ .debug_frame   0x00000290       0x9c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_rng.o
+ .debug_frame   0x0000032c       0xe8 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/bench_suite.o
+ .debug_frame   0x00000414       0x78 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/slip.o
+ .debug_frame   0x0000048c       0x90 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/adapter_mldsa_native.o
+ .debug_frame   0x0000051c       0x6c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/harness/main_board.o
+ .debug_frame   0x00000588       0x3c /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/startup.o
+ .debug_frame   0x000005c4       0xb4 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/board/platform.o
+ .debug_frame   0x00000678      0xd34 /home/user/PQC_testbed/build/harness/l552zeq-mldsa_native-ml-dsa-87-stksram1/libs/mldsa-native/mldsa/mldsa_native.c.o
+ .debug_frame   0x000013ac       0x2c /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x000013d8       0x38 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x00001410       0x20 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strlen-stub.o)
+ .debug_frame   0x00001430       0x34 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcmp.o)
+ .debug_frame   0x00001464       0x2c /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memset.o)
+ .debug_frame   0x00001490       0x3c /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)
+
+.debug_line_str
+                0x00000000      0x1c2
+ .debug_line_str
+                0x00000000      0x1c2 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+                                 0xc6 (size before relaxing)
+ .debug_line_str
+                0x000001c2       0xca /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v8-m.main+fp/hard/libgcc.a(_dvmd_tls.o)
+ .debug_line_str
+                0x000001c2       0xe0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-memcpy.o)
+ .debug_line_str
+                0x000001c2       0xe0 /opt/arm-gnu-toolchain-13.3.rel1/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.main+fp/hard/libc.a(libc_a-strcmp.o)

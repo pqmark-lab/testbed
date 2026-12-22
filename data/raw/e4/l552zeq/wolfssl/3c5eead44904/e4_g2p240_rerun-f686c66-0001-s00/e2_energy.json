@@ -1,0 +1,120 @@
+{
+  "samples": 458494464,
+  "power_on_sample": 1101824,
+  "trigger_edges": 40,
+  "trigger_pulses": 20,
+  "trials": 20,
+  "v_supply": 3.33,
+  "v_supply_source": "vrefint",
+  "lost_samples": 0,
+  "clock_log_flags": [
+    {
+      "sample": 20799136,
+      "short": 9712
+    },
+    {
+      "sample": 28703136,
+      "short": 4838
+    },
+    {
+      "sample": 37003776,
+      "short": 3618
+    },
+    {
+      "sample": 44302816,
+      "short": 2074
+    },
+    {
+      "sample": 48400896,
+      "short": 2837
+    },
+    {
+      "sample": 55599296,
+      "short": 5239
+    },
+    {
+      "sample": 69103616,
+      "short": 10458
+    },
+    {
+      "sample": 76301824,
+      "short": 2205
+    },
+    {
+      "sample": 78402848,
+      "short": 2790
+    },
+    {
+      "sample": 80503840,
+      "short": 9322
+    },
+    {
+      "sample": 129003552,
+      "short": 10414
+    },
+    {
+      "sample": 151802048,
+      "short": 2394
+    },
+    {
+      "sample": 191702528,
+      "short": 2355
+    },
+    {
+      "sample": 200804288,
+      "short": 5635
+    },
+    {
+      "sample": 232303712,
+      "short": 2072
+    },
+    {
+      "sample": 265602560,
+      "short": 5985
+    },
+    {
+      "sample": 298603776,
+      "short": 2045
+    },
+    {
+      "sample": 299098048,
+      "short": 18415
+    },
+    {
+      "sample": 299185792,
+      "short": 9342
+    },
+    {
+      "sample": 317305856,
+      "short": 4076
+    },
+    {
+      "sample": 358603424,
+      "short": 3230
+    },
+    {
+      "sample": 379306400,
+      "short": 5447
+    },
+    {
+      "sample": 380906400,
+      "short": 10323
+    },
+    {
+      "sample": 425705536,
+      "short": 4900
+    },
+    {
+      "sample": 426703872,
+      "short": 4390
+    },
+    {
+      "sample": 431905792,
+      "short": 5079
+    }
+  ],
+  "join": "20 pulses joined to 20 trials",
+  "pulse_vs_counter_ms_max": 30.29899999999907,
+  "mean_gap_ma": 3.402540004354715,
+  "lost_samples_in_pulses": 0
+}

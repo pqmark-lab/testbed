@@ -1,0 +1,5 @@
+trial,cell,profile,mtu,kex,cookie,result
+0,b,leo_narrow,256,X25519MLKEM768,on,ok
+1,b,leo_narrow,256,X25519MLKEM768,on,ok
+2,b,leo_narrow,256,X25519MLKEM768,on,ok
+3,b,leo_narrow,256,X25519MLKEM768,on,ok

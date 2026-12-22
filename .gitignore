@@ -1,0 +1,49 @@
+build/
+*.o
+*.elf
+*.bin
+*.hex
+# E4 test vectors (stage 17): hex text, tracked so the commit pins them and the ground mirror carries them (the
+# first E4 smoke found them ignored and absent on the Pi: 2026-11-02)
+!ground/e4_vectors/*.hex
+*.uf2
+__pycache__/
+.venv/
+*.pcap
+*.pcapng
+data/raw/**/*.ppk
+data/raw/**/*.bin
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.pytest_cache/
+runs/
+references/*.pdf
+
+# Local files, never tracked
+parts/*.pdf
+# Board manuals (ST copyright), kept locally only; links in references/README.md
+parts/datasheets/*.pdf
+
+# project rule: the flashed ELF accompanies every harness run under
+# data/raw/<exp>/<board>/<run>/, hashed in the manifest; no other binaries in data/
+!data/raw/*/*/*/**/*.elf
+
+# Local files, never tracked
+private/
+
+# Energy figures: SVG committed, PNG for a quick look only (orchestrator/energy_plot.py).
+data/processed/**/figures/*.png
+
+# Campaign state (orchestrator/run.py): local progress, regenerated from data/raw by resume.
+campaigns/*.state.json
+campaigns/*.state.*.json
+campaigns/*.state.json.tmp
+
+# Results index: rebuilt from data/raw by orchestrator/index.py, never the record.
+data/index.sqlite
+data/processed/index_selection.md
+# vendor packages (proprietary, click-through licences): local only, never committed
+parts/vendor/
+# drafts, generators, clones, transcriptions (project rule: never /tmp)
+scratch/

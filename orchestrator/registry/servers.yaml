@@ -1,0 +1,18 @@
+# Ground servers for E2 (one process per trial, orchestrator/e2_servers.py): the ground side of
+# the E2 stack. qualified / qualified_by as for impls in libraries.yaml (docs/ONBOARDING.md).
+own:
+  binary: build/ground/e2_server/e2_server
+  binary_rn16: build/ground/e2_server-rn16/e2_server
+  build: make -C ground/e2_server RETRANS_RN={retrans_rn}
+  takes: [cookie, rto_s, retrans_rn, suite, cert, psk, group, mtu, seed]
+  seeded: true
+  qualified: true
+  qualified_by: docs/qualification/wolfssl.md
+example:
+  binary: build/wolfssl-host/examples/server/server
+  build: bash scripts/e2_server.sh build
+  takes: [cookie, mtu]
+  seeded: false
+  qualified: true
+  qualified_by: docs/qualification/wolfssl.md
+  note: wolfSSL's example server, kept for regression comparisons (1 s timer, RN 3)

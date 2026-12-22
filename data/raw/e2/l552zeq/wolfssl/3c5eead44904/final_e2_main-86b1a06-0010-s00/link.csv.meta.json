@@ -1,0 +1,93 @@
+{
+  "argv": [
+    "--profile",
+    "leo_broad",
+    "--seed",
+    "1",
+    "--serial",
+    "/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-1-if00-port0",
+    "--baud",
+    "921600",
+    "--udp-bind",
+    "127.0.0.1:46216",
+    "--udp-peer",
+    "127.0.0.1:45887",
+    "--log",
+    "/home/ground/PQC_testbed/runs/e2_ground/final_e2_main-86b1a06-0010-s00/link.csv",
+    "--rto-ms",
+    "1000",
+    "--mtu",
+    "1400",
+    "--flight",
+    "client:1000:1449",
+    "--flight",
+    "server:1000:1939",
+    "--trial-phase",
+    "240"
+  ],
+  "emulator_version": "0.2.0",
+  "flight_check": [
+    {
+      "collapse": false,
+      "flight_bytes": 1449,
+      "flight_ms": 115.9,
+      "rto_ms": 1000.0,
+      "side": "client"
+    },
+    {
+      "collapse": false,
+      "flight_bytes": 1939,
+      "flight_ms": 155.1,
+      "rto_ms": 1000.0,
+      "side": "server"
+    }
+  ],
+  "mode": "serial_udp",
+  "numpy": "2.5.4",
+  "profile_name": "leo_broad",
+  "profile_path": "/home/ground/PQC_testbed/emulator/profiles/leo_broad.yaml",
+  "profile_sha256": "b510f2c38d48d26bccabba19740a518768ed89185ff484defbabf87c26ba1984",
+  "python": "3.13.5",
+  "rto_check_mtu": 1400,
+  "rto_ms": 1000.0,
+  "seed": 1,
+  "started_utc": "2026-11-09T15:08:57.083+00:00",
+  "summary": {
+    "directions": {
+      "ground_to_mcu": {
+        "bytes_forwarded": 68691,
+        "crc_drop": 0,
+        "drop": 3,
+        "drop_closed": 0,
+        "drop_queue_full": 0,
+        "flushed": 0,
+        "forward": 245,
+        "oversize": 0,
+        "total": 248
+      },
+      "mcu_to_ground": {
+        "bytes_forwarded": 92198,
+        "crc_drop": 1,
+        "drop": 13,
+        "drop_closed": 0,
+        "drop_queue_full": 0,
+        "flushed": 0,
+        "forward": 187,
+        "oversize": 0,
+        "total": 201
+      }
+    },
+    "duration_s": 67.016404,
+    "profile": "leo_broad",
+    "reason": "stopped",
+    "seed": 1,
+    "trial_phase": "240.0",
+    "trials": 30
+  },
+  "tags": [],
+  "trial_phase": 240.0,
+  "trials_log": "link_trials.csv",
+  "wake_preamble_gap_s": null,
+  "wake_preamble_ms": null,
+  "wake_preambles": 0
+}

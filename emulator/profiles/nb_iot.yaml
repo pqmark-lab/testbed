@@ -1,0 +1,14 @@
+# NB-IoT cellular uplink/downlink as seen by an application. Continuous.
+name: nb_iot
+description: Continuous 20 kbps link, 200 ms one-way delay, 5 % independent loss.
+delay_ms: 200
+rate_bps: 20000
+# Assumption: 1280 bytes (IPv6 minimum MTU, commonly configured for NB-IoT).
+mtu_bytes: 1280
+# Assumption: 4096-byte transmit buffer per direction (small modem/UART FIFO class).
+queue_limit_bytes: 4096
+gilbert_elliott:
+  p_good_to_bad: 0.0
+  p_bad_to_good: 1.0
+  p_loss_good: 0.05
+  p_loss_bad: 0.05

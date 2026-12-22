@@ -1,0 +1,6 @@
+scheme,verify_ms_link,reject_ms_link
+ecdsa,13.81,13.81
+lms,144.66,144.66
+mldsa44,95.65,95.65
+mldsa44_extmu,22.40,22.40
+slhdsa128s,437.13,393.57

@@ -1,0 +1,42 @@
+{
+  "run_id": "e2_main-a5837dd-0050-s00",
+  "banner": {
+    "board": "l552zeq",
+    "fw": "a5837dd6efda",
+    "wolfssl": "5.9.4",
+    "crypto": "asm",
+    "cell": "a",
+    "clock_hz": "110000000",
+    "baud": "921600",
+    "mtu": "256",
+    "heap_capacity": "162968",
+    "stack_paint": "65536",
+    "rto_ms": "5000",
+    "retrans_rn": "3",
+    "vdd_mv": "3334"
+  },
+  "footprint": {
+    "flash": 302672,
+    "static_ram": 25444,
+    "flash_by_origin": {
+      "wolfssl": 280078,
+      "e2_client": 17119,
+      "link_harness": 3547,
+      "libc_startup": 2745
+    }
+  },
+  "rows": 100,
+  "flights": 1127,
+  "not_ok": 0,
+  "complete": true,
+  "errors": [],
+  "profile": "leo_narrow",
+  "link_seed": "1",
+  "cookie": "on",
+  "tags": "",
+  "server_mode": "per_trial",
+  "link_trials": 100,
+  "link_fault": false,
+  "dropped_trials": [],
+  "clock_hz": 110197688.65844117
+}

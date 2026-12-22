@@ -1,0 +1,45 @@
+# FINAL MATRIX, DRAFT (2026-11-06, the decision 12:45Z; reviewed before any run, the runner refuses a draft):
+# E1, the board-to-board variance: both NUCLEO-L552ZE-Q on the identical UART=vcp image, paired. A frozen copy of campaigns/e1_l552b_open.yaml; valid_from_commit c6a0836. Source header follows.
+# Board-to-board variance (the decision of 2026-11-06, item 4; paper 2's method section): the second
+# NUCLEO-L552ZE-Q (l552zeq_b) against the first (l552zeq), the cells of L552 #1's post-31 Oct E1 rows at CLOCK=ref:
+# pqclean_c (all six sets in one image), mlkem_native (512/768/1024) and mldsa_native (44/65/87), 400 iterations,
+# seed 1, 59-byte message, STACK_REGION=sram1, no energy.
+# The data link: L552 #1's post-31 Oct rows used UART=ftdi (FTDI #1), which is on the Pi now; FTDI #2 stays on the
+# Pico. The second L552 therefore runs UART=vcp, and the VCP image places code 8 bytes from the FTDI image's
+# (mlkem768_indcpa_keypair_derand 0x080052d8 against 0x080052d0; the L552 runs code from flash through its ICACHE).
+# So L552 #1 runs the same UART=vcp image here too: every pair is the identical image on the two boards, paired by
+# iteration within one commit. L552 #1's vcp rows against its ftdi rows of 31 Oct give the layout effect as a side
+# figure. l552zeq_b is not qualified yet (this campaign is its smoke run, ONBOARDING item 8): allow_unqualified.
+name: final_e1_l552b_open
+description: >
+  Both NUCLEO-L552ZE-Q, the identical UART=vcp image, stack in SRAM1: pqclean_c, mlkem_native, mldsa_native at
+  CLOCK=ref, 400 iterations, paired by iteration.
+valid_from_commit: c6a0836
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: true
+defaults:
+  e1: {lib: pqclean, impl: pqclean_c, clock: ref, iterations: 400, msg_bytes: 59, energy: false, idle_ms: 0,
+       algs: [ML-KEM-512, ML-KEM-768, ML-KEM-1024, ML-DSA-44, ML-DSA-65, ML-DSA-87], stack_region: sram1, uart: vcp}
+blocks:
+  - experiment: e1
+    board: l552zeq_b
+  - experiment: e1
+    board: l552zeq_b
+    fixed: {lib: mlkem_native, impl: c}
+    sweep: {algs: [[ML-KEM-512], [ML-KEM-768], [ML-KEM-1024]]}
+  - experiment: e1
+    board: l552zeq_b
+    fixed: {lib: mldsa_native, impl: c}
+    sweep: {algs: [[ML-DSA-44], [ML-DSA-65], [ML-DSA-87]]}
+  - experiment: e1
+    board: l552zeq
+  - experiment: e1
+    board: l552zeq
+    fixed: {lib: mlkem_native, impl: c}
+    sweep: {algs: [[ML-KEM-512], [ML-KEM-768], [ML-KEM-1024]]}
+  - experiment: e1
+    board: l552zeq
+    fixed: {lib: mldsa_native, impl: c}
+    sweep: {algs: [[ML-DSA-44], [ML-DSA-65], [ML-DSA-87]]}

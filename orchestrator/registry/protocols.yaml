@@ -1,0 +1,27 @@
+# What a run executes on the board, and the tool chain that captures it.
+e1_harness:
+  experiment: e1
+  firmware: firmware/harness
+  script: scripts/e1_harness.sh
+  unit: run                   # one image, ITERATIONS iterations per algorithm; resumes by rerunning the whole run
+  params: [lib, impl, algs, clock, iterations, seed, msg_bytes, energy, idle_ms]
+e2_client:
+  experiment: e2
+  firmware: firmware/e2_client
+  script: scripts/e2_run.sh
+  unit: trial                 # resumes at the first trial without a row (FIRST_TRIAL)
+  params: [cell, crypto, cookie, client_rto_ms, server_rto_ms, retrans_rn, mtu, baud, trials, seed, profile, pass_phase, server]
+e3_energy_session:
+  experiment: e3
+  firmware: null
+  script: null
+  unit: trial
+  params: []
+  note: not implemented yet (E3 energy per session)
+e4_fw_signature:
+  experiment: e4
+  firmware: null
+  script: null
+  unit: run
+  params: []
+  note: not implemented yet (E4 firmware-signature delivery)

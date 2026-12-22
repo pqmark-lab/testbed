@@ -1,0 +1,91 @@
+trial,event,utc,t_s,pid,rc,note
+0,start,2026-11-16T12:32:09.691+00:00,0.002,9140,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 1
+0,ready,2026-11-16T12:32:09.698+00:00,0.009,9140,,udp 46285 bound after 0.006 s
+0,stop,2026-11-16T12:32:26.556+00:00,16.867,9140,0,after trial 0 (ok)
+1,start,2026-11-16T12:32:26.557+00:00,16.868,9148,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 2
+1,ready,2026-11-16T12:32:26.564+00:00,16.874,9148,,udp 46285 bound after 0.006 s
+1,stop,2026-11-16T12:32:31.360+00:00,21.671,9148,0,after trial 1 (ok)
+2,start,2026-11-16T12:32:31.361+00:00,21.672,9149,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 3
+2,ready,2026-11-16T12:32:31.367+00:00,21.678,9149,,udp 46285 bound after 0.006 s
+2,stop,2026-11-16T12:32:35.977+00:00,26.287,9149,0,after trial 2 (ok)
+3,start,2026-11-16T12:32:35.978+00:00,26.289,9150,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 4
+3,ready,2026-11-16T12:32:35.984+00:00,26.295,9150,,udp 46285 bound after 0.006 s
+3,stop,2026-11-16T12:32:40.799+00:00,31.109,9150,0,after trial 3 (ok)
+4,start,2026-11-16T12:32:40.800+00:00,31.111,9151,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 5
+4,ready,2026-11-16T12:32:40.806+00:00,31.117,9151,,udp 46285 bound after 0.006 s
+4,stop,2026-11-16T12:32:50.630+00:00,40.941,9151,0,after trial 4 (ok)
+5,start,2026-11-16T12:32:50.631+00:00,40.942,9152,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 6
+5,ready,2026-11-16T12:32:50.638+00:00,40.949,9152,,udp 46285 bound after 0.006 s
+5,stop,2026-11-16T12:32:55.256+00:00,45.567,9152,0,after trial 5 (ok)
+6,start,2026-11-16T12:32:55.257+00:00,45.568,9153,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 7
+6,ready,2026-11-16T12:32:55.263+00:00,45.574,9153,,udp 46285 bound after 0.006 s
+6,stop,2026-11-16T12:33:01.058+00:00,51.369,9153,0,after trial 6 (ok)
+7,start,2026-11-16T12:33:01.059+00:00,51.370,9154,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 8
+7,ready,2026-11-16T12:33:01.066+00:00,51.376,9154,,udp 46285 bound after 0.006 s
+7,stop,2026-11-16T12:33:05.880+00:00,56.191,9154,0,after trial 7 (ok)
+8,start,2026-11-16T12:33:05.881+00:00,56.192,9155,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 9
+8,ready,2026-11-16T12:33:05.888+00:00,56.199,9155,,udp 46285 bound after 0.006 s
+8,stop,2026-11-16T12:33:10.706+00:00,61.017,9155,0,after trial 8 (ok)
+9,start,2026-11-16T12:33:10.707+00:00,61.018,9157,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 10
+9,ready,2026-11-16T12:33:10.714+00:00,61.025,9157,,udp 46285 bound after 0.006 s
+9,stop,2026-11-16T12:33:15.315+00:00,65.626,9157,0,after trial 9 (ok)
+10,start,2026-11-16T12:33:15.316+00:00,65.627,9158,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 11
+10,ready,2026-11-16T12:33:15.322+00:00,65.633,9158,,udp 46285 bound after 0.006 s
+10,stop,2026-11-16T12:33:20.130+00:00,70.441,9158,0,after trial 10 (ok)
+11,start,2026-11-16T12:33:20.132+00:00,70.442,9159,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 12
+11,ready,2026-11-16T12:33:20.138+00:00,70.449,9159,,udp 46285 bound after 0.006 s
+11,stop,2026-11-16T12:33:24.754+00:00,75.064,9159,0,after trial 11 (ok)
+12,start,2026-11-16T12:33:24.755+00:00,75.066,9160,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 13
+12,ready,2026-11-16T12:33:24.761+00:00,75.072,9160,,udp 46285 bound after 0.006 s
+12,stop,2026-11-16T12:33:34.980+00:00,85.291,9160,0,after trial 12 (ok)
+13,start,2026-11-16T12:33:34.981+00:00,85.292,9161,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 14
+13,ready,2026-11-16T12:33:34.987+00:00,85.298,9161,,udp 46285 bound after 0.006 s
+13,stop,2026-11-16T12:33:39.598+00:00,89.909,9161,0,after trial 13 (ok)
+14,start,2026-11-16T12:33:39.599+00:00,89.910,9162,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 15
+14,ready,2026-11-16T12:33:39.606+00:00,89.916,9162,,udp 46285 bound after 0.006 s
+14,stop,2026-11-16T12:33:44.413+00:00,94.724,9162,0,after trial 14 (ok)
+15,start,2026-11-16T12:33:44.414+00:00,94.725,9163,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 16
+15,ready,2026-11-16T12:33:44.421+00:00,94.732,9163,,udp 46285 bound after 0.006 s
+15,stop,2026-11-16T12:33:49.219+00:00,99.530,9163,0,after trial 15 (ok)
+16,start,2026-11-16T12:33:49.221+00:00,99.531,9164,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 17
+16,ready,2026-11-16T12:33:49.227+00:00,99.538,9164,,udp 46285 bound after 0.006 s
+16,stop,2026-11-16T12:33:53.848+00:00,104.159,9164,0,after trial 16 (ok)
+17,start,2026-11-16T12:33:53.849+00:00,104.160,9165,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 18
+17,ready,2026-11-16T12:33:53.855+00:00,104.166,9165,,udp 46285 bound after 0.006 s
+17,stop,2026-11-16T12:33:58.645+00:00,108.956,9165,0,after trial 17 (ok)
+18,start,2026-11-16T12:33:58.647+00:00,108.957,9166,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 19
+18,ready,2026-11-16T12:33:58.653+00:00,108.964,9166,,udp 46285 bound after 0.006 s
+18,stop,2026-11-16T12:34:03.250+00:00,113.561,9166,0,after trial 18 (ok)
+19,start,2026-11-16T12:34:03.251+00:00,113.562,9305,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 20
+19,ready,2026-11-16T12:34:03.257+00:00,113.568,9305,,udp 46285 bound after 0.006 s
+19,stop,2026-11-16T12:34:09.270+00:00,119.581,9305,0,after trial 19 (ok)
+20,start,2026-11-16T12:34:09.271+00:00,119.582,9306,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 21
+20,ready,2026-11-16T12:34:09.278+00:00,119.588,9306,,udp 46285 bound after 0.006 s
+20,stop,2026-11-16T12:34:14.084+00:00,124.395,9306,0,after trial 20 (ok)
+21,start,2026-11-16T12:34:14.085+00:00,124.396,9325,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 22
+21,ready,2026-11-16T12:34:14.091+00:00,124.402,9325,,udp 46285 bound after 0.006 s
+21,stop,2026-11-16T12:34:18.708+00:00,129.019,9325,0,after trial 21 (ok)
+22,start,2026-11-16T12:34:18.709+00:00,129.020,9326,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 23
+22,ready,2026-11-16T12:34:18.716+00:00,129.026,9326,,udp 46285 bound after 0.006 s
+22,stop,2026-11-16T12:34:31.729+00:00,142.040,9326,0,after trial 22 (ok)
+23,start,2026-11-16T12:34:31.730+00:00,142.041,9327,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 24
+23,ready,2026-11-16T12:34:31.737+00:00,142.047,9327,,udp 46285 bound after 0.006 s
+23,stop,2026-11-16T12:34:40.367+00:00,150.677,9327,0,after trial 23 (ok)
+24,start,2026-11-16T12:34:40.368+00:00,150.679,9328,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 25
+24,ready,2026-11-16T12:34:40.374+00:00,150.685,9328,,udp 46285 bound after 0.006 s
+24,stop,2026-11-16T12:34:45.172+00:00,155.483,9328,0,after trial 24 (ok)
+25,start,2026-11-16T12:34:45.173+00:00,155.484,9329,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 26
+25,ready,2026-11-16T12:34:45.180+00:00,155.490,9329,,udp 46285 bound after 0.006 s
+25,stop,2026-11-16T12:34:49.975+00:00,160.286,9329,0,after trial 25 (ok)
+26,start,2026-11-16T12:34:49.976+00:00,160.287,9330,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 27
+26,ready,2026-11-16T12:34:49.982+00:00,160.293,9330,,udp 46285 bound after 0.006 s
+26,stop,2026-11-16T12:35:01.413+00:00,171.724,9330,0,after trial 26 (ok)
+27,start,2026-11-16T12:35:01.415+00:00,171.725,9331,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 28
+27,ready,2026-11-16T12:35:01.421+00:00,171.732,9331,,udp 46285 bound after 0.006 s
+27,stop,2026-11-16T12:35:11.036+00:00,181.346,9331,0,after trial 27 (ok)
+28,start,2026-11-16T12:35:11.037+00:00,181.348,9332,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 29
+28,ready,2026-11-16T12:35:11.043+00:00,181.354,9332,,udp 46285 bound after 0.006 s
+28,stop,2026-11-16T12:35:15.863+00:00,186.173,9332,0,after trial 28 (ok)
+29,start,2026-11-16T12:35:15.864+00:00,186.175,9333,,e2_server-rn16 --cell a --port 46285 --mtu 256 --cookie on --rto-s 5 --seed 30
+29,ready,2026-11-16T12:35:15.870+00:00,186.181,9333,,udp 46285 bound after 0.006 s
+29,stop,2026-11-16T12:35:20.683+00:00,190.994,9333,0,after trial 29 (ok)

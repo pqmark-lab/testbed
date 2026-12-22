@@ -1,0 +1,124 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-07T15:45:00-05:00",
+  "board": {
+    "name": "Raspberry Pi Pico 2 (Cortex-M33 core)",
+    "mcu": "RP2350A (two Cortex-M33F and two Hazard3 RISC-V cores; core 0 used)",
+    "id": "pico2",
+    "probe": "cmsis-dap",
+    "probe_firmware": "2.0.0",
+    "debugprobe_firmware": "1.0.1",
+    "probe_vid_pid": "2e8a:000c",
+    "probe_serial": "PROBE-1",
+    "chip_id": "0x20004927",
+    "manufacturer": "0x927",
+    "part": "0x0004",
+    "revision": "2"
+  },
+  "clock": {
+    "sysclk_hz": 150000000,
+    "note": "XOSC 12 MHz -> PLL_SYS VCO 1500 MHz (FBDIV 125), POSTDIV 5 x 2 = 150 MHz (the board's default); code in SRAM (pico2.ld), clk_peri = clk_sys",
+    "measured_hz": 150002082,
+    "measured_deviation": 1.3883216982035762e-05,
+    "clock_check": {
+      "path": "data/raw/e1/pico2/clockcheck/20261107T181154Z_nominal_fwe4033f6525b4/clockcheck.json",
+      "sha256": "a170636ba7a52d034714736f1a115e5cd0dabcf28e6d72053225652a2253de56",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 150002082.4825473,
+          "max_residual_s": 0.00016557731249288192,
+          "span_s": 8.999747025,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "mldsa_native_c": "mldsa-native src/fips202/keccakf1600.c: portable C KeccakF1600 (same Van Keer 'simple' permutation as PQClean), stack contexts, x4 API as 4 sequential permutations"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0+dev-gacff23f (2026-09-05-14:14)",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "e4033f6525b4885d46c599211b337805c1c07bc7",
+    "dirty": false
+  },
+  "libs": {
+    "mldsa_native": {
+      "path": "libs/mldsa-native",
+      "commit": "6daba6073b1b51097e36c20c5ba61f644d0273cc",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m33 -mthumb -mfloat-abi=hard -mfpu=fpv5-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; libs -std=gnu99; link nosys.specs (full newlib)",
+  "seed": "1",
+  "iterations": "400",
+  "commands": [
+    "make -C firmware/harness BOARD=pico2 CLOCK=nominal STACK_REGION=sram4_7 LIB=mldsa_native ITERATIONS=400 SEED=1 MSG_BYTES=59 UART=ftdi ALGS=ML-DSA-65",
+    "python -m orchestrator.capture --cfg interface/cmsis-dap.cfg --cfg target/rp2350.cfg --image build/harness/pico2-mldsa_native-ml-dsa-65-nominal-ftdi/harness_pico2.elf --tty /dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-2-if00-port0 --baud 115200 --after '#end,' --until '\\n'"
+  ],
+  "images": {
+    "build/harness/pico2-mldsa_native-ml-dsa-65-nominal-ftdi/harness_pico2.elf": "0bc5ea97e1cf86eb7b9671cc81388dc933677214df7a77fa417114693f6b806f"
+  },
+  "files": {
+    "attempts.csv": "c22cc1d55b8de921d7dda8ebde26586e034dfa82f9dd82cbbc3074fc2b366275",
+    "attempts.json": "9fc0067c05d1ef48e51debb5ca98818f76399ace97e7b806baf186e603492b38",
+    "harness_pico2.elf": "0bc5ea97e1cf86eb7b9671cc81388dc933677214df7a77fa417114693f6b806f",
+    "harness_pico2.map": "fdf2df42e4a5b028af5d4e84be3fd6e7e19408cfbe62bddb48ffaa1a65ec9ca7",
+    "openocd.log": "eb0c005a447d7d012542c5ca7e17760b823cab47d73dbe45d8956cbc67ef1100",
+    "segment.json": "cc20c8a5cb9c1f37e0303dddb034ad87e0eb6c6ed40854ec3056012c60a3ba3e",
+    "serial.csv": "ed5ae0f4d0dc522d0f829b5ca57a044af8cfe20c2b693e6ec892c651c9045755"
+  },
+  "notes": [
+    "harness LIB=mldsa_native impl=c CLOCK=nominal ALGS=ML-DSA-65 UART=ftdi; serial: UART0 GP0/GP1 via FTDI Friend #2 (/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-2-if00-port0), 115200 8N1, text mode",
+    "capture exit status 0",
+    "e1_attempts exit 0: attempts.csv/attempts.json, ML-DSA signing attempts by host replay, signature digest checked per iteration"
+  ],
+  "campaign": {
+    "campaign": "final_e1_pico2_m33",
+    "commit": "e4033f6525b4885d46c599211b337805c1c07bc7",
+    "file_sha256": "5640c4b6567cd8b5af8c8feba6346f87d72b05d51e124c4df295dc6284d8d613",
+    "first_trial": 0,
+    "image_sha256": "0bc5ea97e1cf86eb7b9671cc81388dc933677214df7a77fa417114693f6b806f",
+    "index": 14,
+    "qualified": true,
+    "run_id": "final_e1_pico2_m33-e4033f6-0014",
+    "segment": "final_e1_pico2_m33-e4033f6-0014-s00",
+    "summarise": true
+  },
+  "algs": [
+    "ML-DSA-65"
+  ],
+  "stack_region": {
+    "region": "sram4_7",
+    "regions": [
+      "sram4_7"
+    ],
+    "stack_reserve": [
+      "0x20040000",
+      "0x20064000"
+    ],
+    "data_bss": [
+      "0x20007c70",
+      "0x2000d114"
+    ],
+    "data_bss_regions": [
+      "sram0_3"
+    ],
+    "code": [
+      "0x20000000",
+      "0x20007c68"
+    ],
+    "code_regions": [
+      "sram0_3"
+    ]
+  }
+}

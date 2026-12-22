@@ -1,0 +1,7 @@
+emulator: flight_collapse_client: profile ot_serial: a 1576 B flight takes 1313 ms at 9600 bit/s, more than RTO = 1000 ms
+emulator: flight_collapse_server: profile ot_serial: a 8965 B flight takes 7471 ms at 9600 bit/s, more than RTO = 1000 ms
+emulator: profile ot_serial (continuous), seed 1, trial phase restart, serial<->udp
+profile ot_serial, seed 1: ran 750.960 s, ended by stopped (trial phase restart, 30 trial markers)
+  mcu_to_ground  total    895  forward    841  drop     19  oversize     34  queue full      0  crc drop      1  bytes forwarded 130015
+  ground_to_mcu  total   6878  forward   3124  drop     70  oversize      0  queue full   3684  crc drop      0  bytes forwarded 705898
+log: /home/ground/PQC_testbed/runs/e2_ground/final_e2_main-86b1a06-0015-s00/link.csv (+ link.csv.meta.json, link_trials.csv)

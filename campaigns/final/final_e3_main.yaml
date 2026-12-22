@@ -1,0 +1,49 @@
+# FINAL MATRIX, DRAFT (2026-11-05, the decision; reviewed before any run, the runner refuses a draft):
+# E3: energy per session. A frozen copy of campaigns/e3_main.yaml; valid_from_commit 44159d4. Source header follows.
+# E3 main campaign (stage 16, step 3): energy per session on the Pi ground. Each trial is a DTLS 1.3 handshake, the
+# first echo, then a 60 s session from the handshake's end with an echo every 10 s and a key update at 30 s; the PPK2
+# (as supply) records the whole run and orchestrator/e2_energy.py splits each trial into handshake / echo / idle /
+# key update / tail (e3_segments.csv). Seeds are paired across runs (seed_base 1: trial k has seed k + 1 everywhere),
+# so IDLE=busy compares against IDLE=wfi asm by trial (orchestrator/e2_pair.py).
+name: final_e3_main
+description: >
+  E3: cells a, g, f, h, asm, IDLE=wfi, on ideal and leo_narrow (phase 240), 30 trials
+  over ideal; IDLE=busy on cell a ideal. 60 s sessions, echo every 10 s, key update at 30 s, energy recorded.
+valid_from_commit: 44159d4
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: false
+defaults:
+  e2:
+    crypto: asm
+    cookie: "on"
+    client_rto_ms: 1000
+    server_rto_ms: 1000
+    client_retrans_rn: 3
+    server_retrans_rn: 3
+    mtu: auto
+    baud: 921600
+    server: own
+    allow_rto_collapse: false
+    app_timeout_ms: 30000
+    throttle: "on"
+    energy: true
+    ground: pi4b
+    ground_ftdi_latency_ms: 1   # the ground's FTDI timer, required (the decision of 2026-11-07)
+    idle: wfi
+    session_ms: 60000
+    echo_ms: 10000
+    ku_ms: 30000
+blocks:
+  - experiment: e2
+    board: l552zeq
+    fixed: {profile: ideal, pass_phase: null, trials: 30}
+    sweep: {cell: [a, g, f, h]}
+  - experiment: e2
+    board: l552zeq
+    fixed: {profile: leo_narrow, pass_phase: 240, trials: 30, client_rto_ms: 5000, server_rto_ms: 5000}
+    sweep: {cell: [a, g, f, h]}
+  - experiment: e2
+    board: l552zeq
+    fixed: {profile: ideal, pass_phase: null, trials: 30, cell: a, idle: busy}

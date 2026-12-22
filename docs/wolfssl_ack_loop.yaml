@@ -1,0 +1,16 @@
+# Reproduction profile for docs/wolfssl_ack_loop.md: leo_narrow's MTU and
+# queue, a constant 9600 bit/s and 8 ms, no random loss, and one injected
+# loss: the 9th frame from the server (the first encrypted record of its
+# flight carrying the certificate, at MTU 256 with the cookie exchange).
+name: wolfssl_ack_loop
+description: 9600 bit/s, 8 ms, MTU 256, no random loss, drop server frame 9 (DTLS 1.3 ACK-loop reproduction).
+delay_ms: 8
+rate_bps: 9600
+mtu_bytes: 256
+queue_limit_bytes: 65536
+gilbert_elliott:
+  p_good_to_bad: 0.0
+  p_bad_to_good: 1.0
+  p_loss_good: 0.0
+  p_loss_bad: 0.0
+drop_frames: {ground_to_mcu: [9]}

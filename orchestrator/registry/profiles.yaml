@@ -1,0 +1,7 @@
+# Link profiles the emulator knows (emulator/profiles/<name>.yaml is the
+# definition; this list is what a campaign may name and what a UI shows).
+ideal:      {file: emulator/profiles/ideal.yaml, pass: false, note: "no rate limit, no loss"}
+leo_narrow: {file: emulator/profiles/leo_narrow.yaml, pass: true, note: "8 min UHF/VHF pass, 2.4-9.6 kbit/s, MTU 256"}
+leo_broad:  {file: emulator/profiles/leo_broad.yaml, pass: true, note: "pass, 0.1-1 Mbit/s"}
+nb_iot:     {file: emulator/profiles/nb_iot.yaml, pass: false, note: "20 kbit/s, MTU 1280"}
+ot_serial:  {file: emulator/profiles/ot_serial.yaml, pass: false, note: "9600 bit/s serial OT link"}

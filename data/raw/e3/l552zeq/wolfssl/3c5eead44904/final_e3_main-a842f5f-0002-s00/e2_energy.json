@@ -1,0 +1,32 @@
+{
+  "samples": 184963584,
+  "power_on_sample": 1082048,
+  "trigger_edges": 60,
+  "trigger_pulses": 30,
+  "trials": 30,
+  "v_supply": 3.33,
+  "v_supply_source": "vrefint",
+  "lost_samples": 0,
+  "clock_log_flags": [
+    {
+      "sample": 5602560,
+      "short": 2939
+    },
+    {
+      "sample": 65601984,
+      "short": 4326
+    },
+    {
+      "sample": 125602080,
+      "short": 3306
+    },
+    {
+      "sample": 166201248,
+      "short": 10466
+    }
+  ],
+  "join": "30 pulses joined to 30 trials",
+  "pulse_vs_counter_ms_max": 21.08400000000256,
+  "mean_gap_ma": 5.919245019283276,
+  "lost_samples_in_pulses": 0
+}

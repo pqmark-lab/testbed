@@ -1,0 +1,58 @@
+{
+  "manifest_version": 1,
+  "written": "2026-10-18T19:27:25-04:00",
+  "board": {
+    "name": "NUCLEO-L4R5ZI-P",
+    "mcu": "STM32L4R5ZIT6P (Cortex-M4F)",
+    "id": "l4r5zi",
+    "stlink_firmware": "V2J35M26",
+    "stlink_vid_pid": "0483:374B",
+    "target_voltage_v": "3.228180",
+    "dbgmcu_idcode": "0x101f6470",
+    "dev_id": "0x470",
+    "rev_id": "0x101f"
+  },
+  "clock": {
+    "sysclk_hz": 20000000,
+    "note": "HSI16 -> PLL M=1 N=10 R=/8, range 1, 0 WS, I/D-cache + prefetch (pqm4 CLOCK_BENCHMARK)",
+    "measured_hz": 20012444,
+    "measured_deviation": 0.0006221987683758812,
+    "clock_check": {
+      "path": "data/raw/e1/l4r5zi/clockcheck/20261018T232714Z_ref_fwd7d3e3e94854/clockcheck.json",
+      "sha256": "f274cae831fc8e371ed4dea6b17e6adcf2f14577e0f91482b4cdf04a78d0a937"
+    }
+  },
+  "keccak": {},
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "d7d3e3e948544eaef036d855cfd4292cb4850f95",
+    "dirty": false
+  },
+  "libs": {},
+  "flags": "",
+  "seed": "",
+  "iterations": "",
+  "commands": [
+    "make -C firmware/harness BOARD=l4r5zi CLOCK=ref LIB=pqclean CLOCK_CHECK=1",
+    "python -m orchestrator.clockcheck --cfg interface/stlink.cfg --cfg target/stm32l4x.cfg --image build/harness/l4r5zi-pqclean-clockcheck/harness_l4r5zi.elf --nominal-hz 20000000"
+  ],
+  "images": {
+    "build/harness/l4r5zi-pqclean-clockcheck/harness_l4r5zi.elf": "a61f11916c1b368871c2b4e237c8d50cd7f507a0eb506e9c89d3825cb0137970"
+  },
+  "files": {
+    "clockcheck.json": "f274cae831fc8e371ed4dea6b17e6adcf2f14577e0f91482b4cdf04a78d0a937",
+    "clockcheck.log": "f22b7f6b854fb5874e5fc3168473f23b993fa96c4ea0dbd406f71a4c89b391e9",
+    "harness_l4r5zi.elf": "a61f11916c1b368871c2b4e237c8d50cd7f507a0eb506e9c89d3825cb0137970",
+    "openocd.log": "db8e4b8c77870cf65242fa1d0186282953bcbaf41f61414509a323574581fe25"
+  },
+  "notes": [
+    "clock check: #clk,k every 20000000 cycles, host-timestamped on arrival, fit over k = 1..10"
+  ]
+}

@@ -1,0 +1,51 @@
+# FINAL MATRIX, DRAFT (2026-11-05, the decision; reviewed before any run, the runner refuses a draft):
+# E1 L552: pqclean_c, mlkem_native, mldsa_native. A frozen copy of campaigns/e1_pol_open.yaml; valid_from_commit 44159d4. Source header follows.
+# Stage 15 step 4, run group 1 of 4 (2026-10-30, the maintainer): every L552 E1 row re-measured with the whole
+# stack in SRAM1 (STACK_REGION=sram1, the policy); the old rows keep stack_region mixed / sram2 ("top" layout)
+# in the index. This group: the open ML-KEM / ML-DSA libraries, as e1_9e and the 2026-10-20 energy runs
+# measured them: pqclean_c (all six sets in one image), mlkem_native (512/768/1024) and mldsa_native
+# (44/65/87); cycles at CLOCK=ref and CLOCK=nominal (400 iterations; the nominal cycle runs are new for these
+# libraries, whose 110 MHz figures came from their energy runs), energy at both clocks (100 iterations,
+# IDLE_MS 8000) for the sets that had energy: all of mlkem_native and mldsa_native, pqclean_c ML-KEM-768
+# and ML-DSA-65. Seed 1, 59-byte message.
+name: final_e1_l552_open
+description: >
+  L552ZE-Q, stack in SRAM1: pqclean_c, mlkem_native, mldsa_native cycles at ref and nominal (400 iterations),
+  energy at both clocks (100 iterations).
+valid_from_commit: 44159d4
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: true
+defaults:
+  e1: {lib: pqclean, impl: pqclean_c, clock: ref, iterations: 400, msg_bytes: 59, energy: false, idle_ms: 0,
+       algs: [ML-KEM-512, ML-KEM-768, ML-KEM-1024, ML-DSA-44, ML-DSA-65, ML-DSA-87], stack_region: sram1, uart: vcp}
+# Amendment after the tag (2026-11-08, the decision 03:40Z): uart: vcp, since FTDI #1 is on the Pi for E2-E4 and
+# FTDI #2 unplugged; the vcp image differs from the ftdi image by at most 0.011 % in cycles on L552 #1 (2026-11-06,
+# 20 rows); the energy path is unchanged (the PPK2 meters the MCU rail at JP5). Each manifest records the uart.
+blocks:
+  # cycles
+  - experiment: e1
+    board: l552zeq
+    sweep: {clock: [ref, nominal]}
+  - experiment: e1
+    board: l552zeq
+    fixed: {lib: mlkem_native, impl: c}
+    sweep: {clock: [ref, nominal], algs: [[ML-KEM-512], [ML-KEM-768], [ML-KEM-1024]]}
+  - experiment: e1
+    board: l552zeq
+    fixed: {lib: mldsa_native, impl: c}
+    sweep: {clock: [ref, nominal], algs: [[ML-DSA-44], [ML-DSA-65], [ML-DSA-87]]}
+  # energy
+  - experiment: e1
+    board: l552zeq
+    fixed: {energy: true, iterations: 100, idle_ms: 8000, algs: [ML-KEM-768, ML-DSA-65]}
+    sweep: {clock: [ref, nominal]}
+  - experiment: e1
+    board: l552zeq
+    fixed: {lib: mlkem_native, impl: c, energy: true, iterations: 100, idle_ms: 8000}
+    sweep: {clock: [ref, nominal], algs: [[ML-KEM-512], [ML-KEM-768], [ML-KEM-1024]]}
+  - experiment: e1
+    board: l552zeq
+    fixed: {lib: mldsa_native, impl: c, energy: true, iterations: 100, idle_ms: 8000}
+    sweep: {clock: [ref, nominal], algs: [[ML-DSA-44], [ML-DSA-65], [ML-DSA-87]]}

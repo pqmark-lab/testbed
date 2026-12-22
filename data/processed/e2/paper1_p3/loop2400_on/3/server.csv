@@ -1,0 +1,4 @@
+trial,event,utc,t_s,pid,rc,note
+0,start,2026-12-02T09:15:45.371+00:00,0.006,731879,,e2_server --cell a --port 46785 --mtu 256 --cookie on --rto-s 1 --seed 3
+0,ready,2026-12-02T09:15:45.411+00:00,0.046,731879,,udp 46785 bound after 0.040 s
+0,stop,2026-12-02T09:16:07.588+00:00,22.223,731879,0,after trial 0 (ok)

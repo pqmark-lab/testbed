@@ -1,0 +1,149 @@
+# Crypto libraries behind the harness's one C interface (firmware/harness/crypto_iface.h).
+# Adding a library means one entry here, one adapter (firmware/harness/adapter_<name>.c)
+# and its submodule under libs/.
+# Every impl carries qualified (true | false) and qualified_by, its filled-in
+# checklist (docs/ONBOARDING.md) under docs/qualification/. The runner refuses a
+# campaign run whose impl is not qualified unless the campaign says
+# allow_unqualified: true (its runs are then tagged unqualified).
+pqclean:
+  submodule: libs/PQClean
+  adapter: firmware/harness/adapter_pqclean.c
+  impls:
+    pqclean_c: {fips202: pqclean, qualified: true, qualified_by: docs/qualification/pqclean.md}
+    pqclean_m4keccak: {fips202: pqm4, qualified: true, qualified_by: docs/qualification/pqclean.md}  # the decision of 2026-11-06; Arm only
+  algs: [ML-KEM-512, ML-KEM-768, ML-KEM-1024, ML-DSA-44, ML-DSA-65, ML-DSA-87]
+  one_alg_per_build: false
+  note: archived reference, read-only since 2026-08-04
+mlkem_native:
+  submodule: libs/mlkem-native
+  adapter: firmware/harness/adapter_mlkem_native.c
+  impls:
+    c: {qualified: true, qualified_by: docs/qualification/mlkem_native.md}
+  algs: [ML-KEM-512, ML-KEM-768, ML-KEM-1024]
+  one_alg_per_build: true
+mldsa_native:
+  submodule: libs/mldsa-native
+  adapter: firmware/harness/adapter_mldsa_native.c
+  impls:
+    c: {qualified: true, qualified_by: docs/qualification/mldsa_native.md}
+  algs: [ML-DSA-44, ML-DSA-65, ML-DSA-87]
+  one_alg_per_build: true
+pqm4:
+  submodule: libs/pqm4
+  adapter: firmware/harness/adapter_pqm4.c
+  # pqm4's own implementations, measured by its own framework (scripts/e1_l4r5zi.sh pqm4),
+  # not through the harness: listed for their qualification flag only (algs stays empty).
+  impls:
+    clean: {qualified: false, qualified_by: docs/qualification/pqm4.md}
+    m4f: {qualified: false, qualified_by: docs/qualification/pqm4.md}
+    m4fspeed: {qualified: false, qualified_by: docs/qualification/pqm4.md}
+    m4fstack: {qualified: false, qualified_by: docs/qualification/pqm4.md}
+  algs: []
+  one_alg_per_build: false
+  note: stub in the harness; pqm4's own benchmarks run through scripts/e1_l4r5zi.sh pqm4
+wolfssl:
+  submodule: libs/wolfssl
+  # public release (B2, the ruling, the maintainer's ok, 2026-11-14): an image that links wolfSSL is a GPLv3 binary
+  # (libs/wolfssl/COPYING, LICENSING); the export drops it and keeps its SHA-256 and the rebuild recipe
+  release: strip_gpl_images
+  adapter: null               # linked by the E2 client and server, not the harness
+  stack: true                 # the E2 DTLS 1.3 stack: its impls are the client's CRYPTO= builds
+  impls:
+    # qualified_since: runs whose fw descends from this commit count as qualified (orchestrator/e2_summary.py);
+    # every E2 run before it keeps qualified: no (docs/qualification/wolfssl.md)
+    asm: {crypto: asm, qualified: true, qualified_since: 10602555d200, qualified_by: docs/qualification/wolfssl.md}
+    generic: {crypto: generic, qualified: true, qualified_since: 10602555d200, qualified_by: docs/qualification/wolfssl.md}
+  algs: [X25519MLKEM768, ML-KEM-768, X25519, P-256, ML-DSA-44, ML-DSA-65]
+  one_alg_per_build: false
+wolfcrypt:
+  # wolfCrypt behind crypto_iface.h (stage 12a): the E2 client's wolfSSL tree (libs/wolfssl) and
+  # user_settings.h, through firmware/harness/wolfcrypt/user_settings.h, which only re-enables the sets
+  # and ML-DSA signing the client compiles out. crypto: the client's CRYPTO= (Makefile CRYPTO).
+  submodule: libs/wolfssl
+  release: strip_gpl_images   # as wolfssl (B2): GPLv3 images stay out of the public export
+  adapter: firmware/harness/adapter_wolfcrypt.c
+  impls:
+    wolfcrypt_asm: {crypto: asm, qualified: true, qualified_by: docs/qualification/wolfcrypt.md}
+    wolfcrypt_generic: {crypto: generic, qualified: true, qualified_by: docs/qualification/wolfcrypt.md}
+  algs: [ML-KEM-512, ML-KEM-768, ML-KEM-1024, ML-DSA-44, ML-DSA-65, ML-DSA-87]
+  one_alg_per_build: false
+  note: GPLv3 (with exceptions) or commercial; E1 RAM = painted stack + heap peak (#heap trailer lines)
+libcrux:
+  # Cryspen's libcrux (stage 12b), the C its release ships, portable code only, behind crypto_iface.h
+  # (firmware/harness/adapter_libcrux.c). Release libcrux-ml-kem-v0.0.11 = libcrux-ml-dsa-v0.0.11, commit
+  # 42d68bd49b24 (2026-10-07). ML-KEM-768/1024: libcrux-ml-kem/extracts/c/generated (C, generated from
+  # libcrux 517c2c29); ML-DSA-65: libcrux-ml-dsa/cg (header-only C++ syntax, generated from 348c2c1d,
+  # wrapped by firmware/harness/libcrux/mldsa65_glue.cc). Both: Charon e656e17b, Eurydice aaa9fa65,
+  # Karamel 8c19d414, F* 7b347386 (the headers' "generated with the following revisions"). The other sets
+  # have no C in the release. One family per build (ALGS). lcx_opt: Makefile LCX_OPT, the optimisation of
+  # the library objects (the harness stays at -O3); libcrux's own C build (CMakeLists.txt) documents -O3
+  # (Release) and -Og (Debug), so libcrux_os is this testbed's labelled size build, not libcrux's.
+  submodule: libs/libcrux
+  adapter: firmware/harness/adapter_libcrux.c
+  impls:
+    libcrux: {lcx_opt: O3, qualified: true, qualified_by: docs/qualification/libcrux.md}
+    libcrux_os: {lcx_opt: Os, qualified: true, qualified_by: docs/qualification/libcrux.md}
+  algs: [ML-KEM-768, ML-KEM-1024, ML-DSA-65]
+  one_alg_per_build: false
+  # Sets it is no longer measured with on a board (orchestrator/campaign.py refuses the run). Stage 15
+  # (the maintainer, 2026-10-30): the whole stack goes in SRAM1, and its ML-DSA-65 stack (232 KiB reserve; sign
+  # 232,736 B measured) exceeds the L552's SRAM1 (192 KiB), a measured property of the extraction; its old
+  # L552 rows stay in the index, labelled stack_region mixed. ML-KEM-768/1024 (libcrux_os, the build that fits
+  # the L552's flash) stay on the L552 (the maintainer, 2026-10-30: the rule is per set).
+  not_on:
+    l552zeq:
+      algs: [ML-DSA-65]
+      reason: "its ML-DSA-65 stack exceeds the L552's SRAM1 (192 KiB)"
+    l4r5zi:  # the L4R5's policy region is SRAM1 too (2026-10-30), also 192 KiB
+      algs: [ML-DSA-65]
+      reason: "its ML-DSA-65 stack exceeds the L4R5's SRAM1 (192 KiB)"
+  licence: 'SPDX-License-Identifier: MIT or Apache-2.0 (every generated C header); LICENSE (Apache 2.0), LICENSE-MIT; Cargo workspace license "Apache-2.0"'
+  # Verification claims, verbatim from the release's READMEs, nothing added.
+  verification_claims:
+    - source: libcrux-ml-kem/README.md:169-170
+      text: "The portable and AVX2 code for field arithmetic, NTT polynomial arithmetic, serialization, and the generic code for high-level algorithms is formally verified using [hax](https://cryspen.com/hax) and  [F*](https://fstar-lang.org)."
+    - source: libcrux-ml-dsa/README.md:9-10
+      text: "The portable and AVX2 code for field arithmetic, NTT polynomial arithmetic, and serialization is formally verified using [hax](https://cryspen.com/hax) and [F*](https://fstar-lang.org)."
+    - source: Readme.md:65
+      text: "Importantly, executables compiled from the code in this repository are *not* verified to be side-channel resistant, although we try to enforce that the source code is secret-independent (also sometimes called \u201cconstant-time\u201d)."
+  # Ours, not libcrux's: what the claims are about, as the release's own files describe it.
+  scope_note: >
+    The claims name the Rust code. libcrux-ml-kem/C-CODE.md describes the C as generated from that Rust by
+    Charon, Eurydice and KaRaMeL and makes no verification statement about the C; the testbed compiles that
+    C with arm-none-eabi-gcc 13.3 (and the ML-DSA extraction as C++17).
+  # Measured properties of this code path (E1, docs/qualification/libcrux.md), not defects.
+  measured: >
+    At -O3 an ML-KEM-768-only image does not fit the L552's 512 KiB flash (the linker overflows it by
+    77,804 B; both sets: 1,344,004 B text on the L4R5); ML-DSA-65 signing at -O3 peaks at 244,888 B of stack
+    on the L4R5 and 232,736 B on the L552 (228 KiB painted, its most). At -Os (libcrux_os) the L552
+    takes one ML-KEM set per image (ML-KEM-768 313,636 B text) and ML-DSA-65 (298,140 B). E1 images
+    (e1_lcx_ref2): -O3 ML-KEM-768 alone overflows the L552 by 80,676 B, ML-KEM-1024 alone by 404,932 B. At
+    110 MHz (5 wait states) -O3 ML-DSA-65 takes 1.10-1.21 times its 20 MHz cycles (libcrux_os 1.01-1.06).
+  note: no external-mu ML-DSA entry point (no sign_mu); encapsulate does not run the FIPS 203 ek check itself
+    (validate_public_key is a separate call, not made by the adapter)
+slhdsa_c:
+  # SLH-DSA (FIPS 205) for E4's firmware-signature verifier (stage 17; issue, 2026-11-02: the option 1,
+  # the maintainer allows running it, scoped to scratch/e4/slhdsa-c and libs/slhdsa-c). PQ Code Package's slhdsa-c, no
+  # release tags: pinned at aab31cdb07e7 (2026-10-30, "Avoid memcpy with overlapping buffers in WOTS+ c..."). Portable
+  # C90, its own SHA-2 / SHA-3. E4 uses SLH-DSA-SHAKE-128s, verify only on the board (slh_verify), keygen and sign on
+  # the host (the vector generator). Not behind crypto_iface.h: an E4 verifier, not an E1 harness library.
+  submodule: libs/slhdsa-c
+  role: e4_verifier
+  impls:
+    slhdsa_c: {qualified: true, qualified_by: docs/qualification/e4_verifiers.md}
+  algs: [SLH-DSA-SHAKE-128s]
+  one_alg_per_build: false
+  licence: 'SPDX-License-Identifier: Apache-2.0 OR ISC OR MIT (every source file); LICENSE quotes the ISC and MIT texts; README badges Apache-2.0, ISC, MIT'
+  # The README's caution, verbatim (the decision: into the registry entry).
+  caution: "slhdsa-c is work in progress. **WE DO NOT CURRENTLY RECOMMEND RELYING ON THIS LIBRARY IN A PRODUCTION ENVIRONMENT OR TO PROTECT ANY SENSITIVE DATA.** Once we have the first stable version, this notice will be removed."
+wolfcrypt_lms:
+  # LMS (RFC 8554) for E4's verifier: wolfCrypt's own LMS (wc_lms.c, wc_lms_impl.c) in the pinned wolfSSL tree, a
+  # new implementation of an already pinned library (stage 17). LMS_SHA256_M32_H10 with LMOTS_SHA256_N32_W8, one
+  # level (WC_LMS_PARM_L1_H10_W8): verify only on the board (WOLFSSL_LMS_VERIFY_ONLY), keygen and sign on the host.
+  submodule: libs/wolfssl
+  role: e4_verifier
+  impls:
+    wolfcrypt_lms: {qualified: true, qualified_by: docs/qualification/e4_verifiers.md}
+  algs: [LMS-SHA256-H10-W8]
+  one_alg_per_build: false
+  note: GPLv3 (with exceptions) or commercial, as the wolfssl entry

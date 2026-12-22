@@ -1,0 +1,79 @@
+# Ground platforms for E2: the machine that runs the link emulator and the ground
+# server (orchestrator/e2_servers.py) of a run. A campaign names one with the e2
+# parameter `ground` (default: the laptop, where every E2 run so far was made).
+# qualified / qualified_by as for impls in libraries.yaml; the checklist for a
+# ground platform is docs/ONBOARDING.md section G, setup in docs/ground_station.md.
+# reference: exactly one ground is the reference (the measurement ground). Since 2026-11-01 that is pi4b
+# (the maintainer's decision); the laptop is a labelled secondary ground. A campaign
+# still names its ground (`ground: pi4b`); one that names none is the laptop's, as every file before 2026-11-01.
+# platform: what was read off the machine on the date given (`recorded`, UTC).
+laptop:
+  name: Laptop, WSL2 (the ground side of every E2 run to 2026-10-27)
+  public_name: Laptop ground (x86-64, WSL2)   # the name the public bundle shows (a role, never a machine name; B4, 2026-11-15)
+  public_roles: [link emulator, DTLS 1.3 server]   # what runs on it in an E2 to E4 run (each run's ground.json; bundle schema 0.1.8)
+  host: localhost
+  repo: ~/PQC_testbed
+  platform:
+    model: Intel Core Ultra 9 285H, 16 logical CPUs
+    os: Ubuntu 26.04.1 LTS under WSL2 (networking mode mirrored)
+    kernel: 6.18.54.1-microsoft-standard-WSL2
+    cpu_governor: n/a (WSL2; the Windows power plan governs)
+    clocksource: tsc
+    time_sync: chrony 4.x (stratum 3, ntp-nts-3.ps6.canonical.com)
+    toolchain: {cc: gcc 15.2.0, cmake: 4.2.3, python: 3.14, arm_gcc: Arm GNU 13.3.Rel1 (arm-13.24)}
+    recorded: 2026-10-27
+  network: {link: none (emulator and server on the same host as the FTDI), measurement_ok: true}
+  qualified: true
+  qualified_by: docs/qualification/ground_laptop.md
+  reference: false            # secondary since 2026-11-01: its serial path (FTDI -> usbipd -> WSL) adds 2-3 ms per round trip
+pi4b:
+  # Named "pi5" at first (2026-10-27); the board answering as ground-host is a Raspberry Pi 4 Model B
+  # (device tree, revision code d03114, BCM2711), the intended board (the maintainer, 2026-10-27).
+  name: Raspberry Pi 4 Model B Rev 1.4, 8 GB (ground-host)
+  public_name: Raspberry Pi 4 ground station   # the name the public bundle shows (a role, never a machine name; B4, 2026-11-15)
+  public_roles: [link emulator, DTLS 1.3 server]   # what runs on it in an E2 to E4 run (each run's ground.json; bundle schema 0.1.8)
+  host: ground-host-eth        # the measured path: ssh alias, 192.0.2.2, direct cable to the laptop's eth3 (192.0.2.1)
+  mgmt_host: ground-host       # management and internet: ssh alias, 198.51.100.2 (Wi-Fi); mirror_ground.sh uses it
+  repo: ~/PQC_testbed         # a mirror rsync'd from the laptop (docs/ground_station.md), no GitHub credentials
+  platform:
+    model: Raspberry Pi 4 Model B Rev 1.4 (revision d03114, BCM2711, 4x Cortex-A72 at 1.8 GHz, 8 GB)
+    os: Debian GNU/Linux 13.7 (trixie), Raspberry Pi OS image 2026-10-06 (pi-gen stage4, desktop)
+    kernel: 6.18.50+rpt-rpi-v8 (SMP PREEMPT, aarch64)
+    firmware: VideoCore a8698392 (2026-09-14); bootloader EEPROM 2026-09-23, up to date
+    storage: SanDisk 3.2Gen1 USB flash, 57 GB, ext4 root
+    ftdi_latency_timer_ms: 1   # 2026-11-07, branch ftdi-lt1: the lt1 cross-check (docs/ground_station.md "FTDI
+                               # latency_timer", step (a)), set non-persistently by sysfs; the udev rule only on a
+                               # pass. Before: 16 (ftdi_sio default, read 2026-11-02, ttyUSB0, FTDI-1). ground_check
+                               # refuses a board run whose FTDI reads otherwise.
+    cpu_governor: >-
+      performance, pinned at boot by /etc/systemd/system/pqc-cpu-governor.service (enabled 2026-10-30;
+      ARM 1.8 GHz held across a reboot; boost 0). Was the kernel default ondemand (600-1800 MHz); the
+      image has no cpufrequtils and no raspi-config governor service. A measurement setting, like the
+      board's clock
+    power_thermal: >-
+      get_throttled 0x0 through the 4.9 GB mirror, 0xe0000 after the builds and the first gate
+      (2026-10-27 19:21Z, boot 16:56Z): frequency capped, throttled and soft temperature limit
+      occurred; no under-voltage bit (0x10000 / 0x1) and no under-voltage line in dmesg since that
+      boot. 64 C idle with the heatsink's thermal pad not in contact. Pad reseated 2026-10-29: idle
+      47-48 C, 3 min 4-core load peak 66.2 C at 1.8 GHz, get_throttled 0x0 throughout (2026-10-30
+      02:02Z); full gate on the Pi 2026-10-30 peak 58.4 C, 0x0 in all 28 samples. Two stops (2026-10-27 ~16:56Z, and 20:17-22:35Z):
+      power loss at an inline PiSwitch (found disconnected 2026-10-28, removed; supply now direct).
+    clocksource: arch_sys_counter (the only one available)
+    time_sync: chrony 4.6.1, synchronised (stratum 4, time.cloudflare.com; offset ~1 ms)
+    toolchain: {cc: gcc 14.2.0, cmake: 3.31.6, ninja: 1.12.1, python: 3.13.5, openssl: 3.5.7,
+                arm_gcc: Arm GNU 13.3.Rel1 (arm-13.24, aarch64 host)}
+    recorded: 2026-10-27
+  network:
+    link: >-
+      eth0 (bcmgenet, MAC 00:00:5e:00:53:02) 192.0.2.2/24, direct cable to the laptop's USB 3.0
+      Gigabit adapter (ASIX AX88179, WSL eth3, 192.0.2.1/24), 1000 Mb/s full duplex, no gateway or
+      DNS (netplan, 2026-10-30). From WSL, 200 pings at 0.2 s: avg 0.867 / min 0.448 / max 2.010 /
+      mdev 0.212 ms, 1 of 200 lost; Windows ping < 1 ms on 20 of 20. wlan0 (brcmfmac, MAC
+      00:00:5e:00:53:03) 198.51.100.2/24, default route and DNS: management only; power management
+      off since 2026-10-27 (Wi-Fi ping avg 5.9-6.1 ms, 54.6 with it on).
+    iface: eth0               # the measured path's interface on the ground (orchestrator/ground_check.py)
+    path: direct cable 192.0.2.0/24 (Pi eth0 192.0.2.2, laptop eth3 192.0.2.1)
+    measurement_ok: true      # 2026-11-01: criteria 1-4 met (docs/ground_station.md, "measurement_ok")
+  qualified: true             # 2026-11-01: G1-G9 met, G6 under rule (b) (the maintainer ok)
+  qualified_by: docs/qualification/ground_pi4b.md
+  reference: true             # the reference ground for E2, E3, E4 and the final campaign (2026-11-01)

@@ -1,0 +1,12 @@
+{
+  "vendor": "wolfcrypt",
+  "rule": "strip (gpl)",
+  "why": "a GPLv3 binary (wolfSSL): rebuild it from the manifest's commit and commands (the export README)",
+  "kept": null,
+  "removed": [
+    {
+      "file": "harness_l552zeq.elf",
+      "sha256": "5bd426dea9999aa0064e51e5cd6fb842e4401835bcb03f1ee99567c3d6569453"
+    }
+  ]
+}

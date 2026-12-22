@@ -1,0 +1,12 @@
+{
+ "campaign": "final_e1_pico2_rv",
+ "commit": "c7fe62eb0ec09e146357f4d34442108f1a559cac",
+ "file_sha256": "a61ac015f2282f79079c6d9f4acf0f6f57e494e22ad82fa3dbf2bf10a7f2cb61",
+ "first_trial": 0,
+ "image_sha256": "d7a4aabc3e5466ff9287cff4e12cd539e1b0af83752e8397b162b1064eba65ce",
+ "index": 9,
+ "qualified": true,
+ "run_id": "final_e1_pico2_rv-c7fe62e-0009",
+ "segment": "final_e1_pico2_rv-c7fe62e-0009-s00",
+ "summarise": true
+}

@@ -1,0 +1,3 @@
+trial,t_s,pass_phase_s,rate_bps,delay_ms,p_loss_good,p_loss_bad,mode,loss_seed,up_frames,up_forward,up_drop,up_crc_drop,down_frames,down_forward,down_drop,flushed,crc_drop_down,end
+0,1.015830,0.000,9600.0,8.000,0,0,restart,1:0,,,,,,,,,,open
+0,1.015830,0.000,9600.0,8.000,0,0,restart,1:0,2,2,0,0,2,1,1,0,0,end_marker

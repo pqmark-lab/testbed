@@ -1,0 +1,15 @@
+{
+  "samples": 8503808,
+  "power_on_sample": 1142560,
+  "trigger_edges": 40,
+  "trigger_pulses": 20,
+  "trials": 20,
+  "v_supply": 3.327,
+  "v_supply_source": "vrefint",
+  "lost_samples": 0,
+  "clock_log_flags": [],
+  "join": "20 pulses joined to 20 trials",
+  "pulse_vs_counter_ms_max": 7.75,
+  "mean_gap_ma": 3.3777891713335975,
+  "lost_samples_in_pulses": 0
+}

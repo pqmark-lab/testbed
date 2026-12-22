@@ -1,0 +1,12 @@
+{
+ "campaign": "final_e4_resume40",
+ "commit": "b304326b412108efac1d3809e6a37810f1b473ae",
+ "file_sha256": "a8a6d08e5f4ae56beaff1496a9e5ff90083fe197339b543ee77580494d4aeacf",
+ "first_trial": 0,
+ "image_sha256": "5e84bb4f82916f0a595d7a8d16188f4aef06810d3999b8ead58f059e558dc6d5",
+ "index": 1,
+ "qualified": true,
+ "run_id": "final_e4_resume40-b304326-0001",
+ "segment": "final_e4_resume40-b304326-0001-s00",
+ "summarise": false
+}

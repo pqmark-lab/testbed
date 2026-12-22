@@ -1,0 +1,42 @@
+# FINAL MATRIX, DRAFT (2026-11-05, the decision; reviewed before any run, the runner refuses a draft):
+# E4: resume after loss of signal (40 s gap). A frozen copy of campaigns/e4_resume40.yaml; valid_from_commit 44159d4. Source header follows.
+# E4 resume rerun e4_resume40 (the project on, 2026-11-03, within the E4 board-time ok): e4_resume's resume arm with
+# the collapsed gap at 40 s instead of 5 s. At 5 s most sessions that ran past pass 1 carried on in the same DTLS
+# session (the client's 30 s no-progress timeout and the ground's 5 s resend both span the gap): reported as "same
+# session across a short gap (a brief fade)". At 40 s, longer than the client's detection (30 s) plus one RTO, every
+# session that crosses ends as after a real ~90 min gap and the delivery resumes in a new session from the first chunk
+# the client lacks: "new session after loss of signal". Everything else as e4_resume's resume arm (phase 240, ecdsa
+# and slhdsa128s, 10 trials, the last corrupted, seeds as e4_main_g2's, so trial k pairs with g2's trial k).
+name: final_e4_resume40
+description: >
+  E4 resume rerun: ecdsa, slhdsa128s; cell g, asm, IDLE=stop1, pi4b; leo_narrow RTO 5 s; phase 240 with a second
+  pass 40 s later (a new session from the first missing chunk); 10 trials, the last corrupted; energy recorded.
+valid_from_commit: 44159d4
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: false
+defaults:
+  e2:
+    crypto: asm
+    cookie: "on"
+    client_rto_ms: 1000
+    server_rto_ms: 1000
+    client_retrans_rn: 3
+    server_retrans_rn: 3
+    mtu: auto
+    baud: 921600
+    server: own
+    allow_rto_collapse: false
+    app_timeout_ms: 30000
+    throttle: "on"
+    energy: true
+    ground: pi4b
+    ground_ftdi_latency_ms: 1   # the ground's FTDI timer, required (the decision of 2026-11-07)
+    idle: stop1
+blocks:
+  - experiment: e2
+    board: l552zeq
+    fixed: {profile: leo_narrow, pass_phase: 240, trials: 10, cell: g, client_rto_ms: 5000, server_rto_ms: 5000,
+            e4_resume_gap_s: 40}
+    sweep: {e4: [ecdsa, slhdsa128s]}

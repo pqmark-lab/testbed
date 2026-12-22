@@ -1,0 +1,31 @@
+# FINAL MATRIX, DRAFT (2026-11-07, the project on, 2026-11-06, item 2; reviewed before any run, the runner refuses a draft):
+# E1 energy on the Pico 2's Cortex-M33 (D5: the PPK2 on pin 36, 3V3_EN low, D0 on GP2; energy_capable since the
+# energy check of 2026-11-07, docs/qualification/pico2.md). The L552's energy blocks (final_e1_l552_open): all of
+# mlkem_native and mldsa_native, pqclean_c ML-KEM-768 and ML-DSA-65, at CLOCK=ref and nominal, 100 iterations,
+# IDLE_MS 8000, seed 1, stack SRAM4-7 / code SRAM0-3. The supply basis is the PPK2 setpoint (3.300 V; the RP2350
+# harness has no VREFINT reading: "#vdd,0"; metered 3.316 V on pin 36). It runs first on Monday, while the PPK2 is on the
+# Pico (README order).
+name: final_e1_pico2_m33_energy
+description: >
+  Pico 2 Cortex-M33 energy rows: pqclean_c (ML-KEM-768, ML-DSA-65), mlkem_native and mldsa_native (all sets), at ref
+  and nominal, 100 iterations, the PPK2 on 3V3.
+valid_from_commit: 199f107
+draft: false
+seed_base: 1
+link_seed: 1
+summarise: true
+defaults:
+  e1: {lib: pqclean, impl: pqclean_c, clock: ref, iterations: 100, msg_bytes: 59, energy: true, idle_ms: 8000,
+       algs: [ML-KEM-768, ML-DSA-65], stack_region: sram4_7}
+blocks:
+  - experiment: e1
+    board: pico2
+    sweep: {clock: [ref, nominal]}
+  - experiment: e1
+    board: pico2
+    fixed: {lib: mlkem_native, impl: c}
+    sweep: {clock: [ref, nominal], algs: [[ML-KEM-512], [ML-KEM-768], [ML-KEM-1024]]}
+  - experiment: e1
+    board: pico2
+    fixed: {lib: mldsa_native, impl: c}
+    sweep: {clock: [ref, nominal], algs: [[ML-DSA-44], [ML-DSA-65], [ML-DSA-87]]}

@@ -1,0 +1,16 @@
+case,run,outcome,err,handshake_s,frames_up,frames_down,dropped,finished_up,first_finished_s
+loop2400,1,killed at 180 s (still in the handshake),,,625,604,0,594,13.3
+loop2400,2,killed at 180 s (still in the handshake),,,626,605,0,595,13.3
+loop2400,3,killed at 180 s (still in the handshake),,,626,605,0,595,13.3
+loop2400,4,killed at 180 s (still in the handshake),,,626,605,0,595,13.3
+loop2400,5,killed at 180 s (still in the handshake),,,626,605,0,595,13.3
+loop2400_on,1,ok,0,20.309,39,25,0,6,13.3
+loop2400_on,2,ok,0,20.307,39,25,0,6,13.3
+loop2400_on,3,ok,0,20.301,39,25,0,6,13.3
+loop2400_on,4,ok,0,20.307,39,25,0,6,13.3
+loop2400_on,5,ok,0,20.309,39,25,0,6,13.3
+hrr,1,hs_fail,-308,127.158,2,2,1,0,
+hrr,2,hs_fail,-308,127.154,2,2,1,0,
+hrr,3,hs_fail,-308,127.155,2,2,1,0,
+hrr,4,hs_fail,-308,127.154,2,2,1,0,
+hrr,5,hs_fail,-308,127.154,2,2,1,0,

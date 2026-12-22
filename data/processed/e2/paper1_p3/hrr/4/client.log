@@ -1,0 +1,9 @@
+#e2_client,board=host,fw=85230a61482f,wolfssl=5.9.4,cell=a,kex=X25519MLKEM768,auth=p256,rto_ms=1000,retrans_rn=3,throttle=on,link=slip_fd
+e2_raw_schema,board,fw,lib,lib_commit,cell,kex,auth,mtu,seed,trial,counter,result,err,total,handshake,app,flights,bytes_up,bytes_down,datagrams_up,datagrams_down,records_up,records_down,app_bytes_up,app_bytes_down,timeouts,retx_rounds,retx_datagrams,retx_bytes,rx_dropped,rx_overruns,flight_overflow,peak_stack,stack_saturated,peak_heap,heap_allocs,heap_failures,hs_result,app_result,app_retries,rx_crc_dropped
+#flight_header,trial,idx,phase,dir,datagrams,bytes,records,t_first,t_last
+#flight,0,0,hs,up,2,230,2,1784101,1001748513
+#flight,0,1,hs,down,1,47,1,1154226420,1154226420
+2,host,85230a61482f,wolfssl,v5.9.4-stable-3c5eead44904,a,X25519MLKEM768,p256,256,4,0,clock_monotonic_ns,hs_fail,-308,127153831481,127153735770,0,2,230,47,2,1,2,1,0,0,7,1,1,115,0,0,0,1592,0,24608,143,0,hs_fail,none,0,0
+#tmark,0,79871,127153815641,0
+#temp,0,-32768
+#end,1

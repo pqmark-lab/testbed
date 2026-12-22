@@ -1,0 +1,148 @@
+{
+  "manifest_version": 1,
+  "written": "2026-10-22T05:20:33-04:00",
+  "board": {
+    "name": "NUCLEO-L552ZE-Q",
+    "mcu": "STM32L552ZET6Q (Cortex-M33F, TrustZone disabled)",
+    "id": "l552zeq",
+    "stlink_firmware": "V2J34M25",
+    "stlink_vid_pid": "0483:374B",
+    "target_voltage_v": "3.261214",
+    "dbgmcu_idcode": "unknown"
+  },
+  "clock": {
+    "sysclk_hz": 110000000,
+    "note": "",
+    "measured_hz": 110197689,
+    "measured_deviation": 0.0017971696221925626,
+    "clock_check": {
+      "path": "/home/user/PQC_testbed/data/raw/e1/l552zeq/clockcheck/20261021T203114Z_nominal_fwa5837dd6efda/clockcheck.json",
+      "sha256": "2ad6cf0f6a1eba5804083812e5d892beb1e5daa8215a3b316c8d6ba8fcfe9a2f",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 110197688.65844117,
+          "max_residual_s": 0.0008869116157602568,
+          "span_s": 8.983730791,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {},
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "a5837dd6efda0b0bfdccdcb8abeb067c72275100",
+    "dirty": false
+  },
+  "libs": {
+    "wolfssl": {
+      "path": "libs/wolfssl",
+      "commit": "3c5eead44904df64e6a5a1f4ebdce377d35a849a",
+      "dirty": false
+    }
+  },
+  "flags": "",
+  "seed": "",
+  "iterations": "",
+  "commands": [],
+  "images": {
+    "/home/user/PQC_testbed/data/raw/e2/l552zeq/wolfssl/3c5eead44904/e2_main-a5837dd-0051-s00/e2_client_l552zeq.elf": "9484ebc598a5b002ff915e50d0ffecaa438a6dee02705150b2c1e73f7be8cbaf"
+  },
+  "files": {
+    "e2.csv": "89cf4a4ceb945cdc8ca4d7ff08869dc88543093841c0397a15d015530c835c6d",
+    "e2.json": "4b9c710f1a7404f22d95ff606b5b11320503dde30877b0bcb3b4f8b16a3e0ca7",
+    "e2_client_l552zeq.elf": "9484ebc598a5b002ff915e50d0ffecaa438a6dee02705150b2c1e73f7be8cbaf",
+    "e2_client_l552zeq.map": "84b5a4c7783cf719b409ec42dc32308984a4cfe3c7b21669597368b2c674f419",
+    "e2_flights.csv": "62158447fcfb2426dbddd913ff0d467fe537ccae9a213f1af55a7a3dbd5259b4",
+    "e2_server_flights.csv": "a8cc68427be83fa2700bd843b807d29c694ca7c8dc4eefcef2a3bede3d672e86",
+    "emulator.log": "320701e903ad7f98a44196cd4072d2179501c4878f34ebe189bd6ca0ce237677",
+    "link.csv": "b3c650356efa241ff1bde7bfea9087d69d7dee33ed692424319d67bbd889c1ee",
+    "link.csv.meta.json": "aaf808f9143a25c05527d5ab579546ff88f918b1e58bccb3732cef390d5800df",
+    "link_trials.csv": "a98ad23e22fa230b005074e1ec0dcdfdbe393c3894847874e888a9324813a064",
+    "openocd.log": "960acc665fcc6e61deecfe9d6f689334b54302ca3fee9bd32d2c9205dade61ea",
+    "segment.json": "f9020a0e52eb683f2bbd48b3d0e0202790a4bf596971bf6eafb1c9ee83b9913e",
+    "server.csv": "0cc816ddd16de938d1955304a499d05d9ba6412019fac3893d46d15a0043d549",
+    "server_t00.log": "234a1e5fffdd851017965a1122170aaca349f6fbdca6415978917357f7f98012",
+    "server_t01.log": "95d015247ac31ad1a7b516734d01162a3f93efea5eb52de964926d2ab10791e9",
+    "server_t02.log": "2df918ea78f8276a54b490393d483dbe4e1c0c9fbd1ca2be7e78260100ead8bd",
+    "server_t03.log": "9df544d9b51a2bd7c5d504c944bcda4e68d9b7f5e8d52e317227656f0b76ec0d",
+    "server_t04.log": "64f7f474b2d4c7a280cb46a767fb833697136e65b82f6d9a2be164faee9a5b33",
+    "server_t05.log": "caeb2835334597b064b19210e6b27271f06784c802be017d9b2c3c258a08c37a",
+    "server_t06.log": "b6cfd78e09c21476d89a1974d16543a69a3265a35ccdc5e90dad98c44a1ed6b3",
+    "server_t07.log": "5cd7901347887fe53024a4cc377f96074242fd340b8fc8c5c6ae00ed3cd91871",
+    "server_t08.log": "1c89878624faef785ee9fb6e86bf00d47b427babb00d1befbaa72f470e7b9106",
+    "server_t09.log": "558e8934c72bbd0bea8f301484795054e21df9ae20b97f907c1c74e1508c758e",
+    "server_t10.log": "94a0fd7d70254e70c8b5951fe6f962d5d4cb83709f09090f26e20b26dabbad47",
+    "server_t11.log": "89aa90bb5def7de55d4180573691d3f7e847013d480d3e70b701d5a30ef933f5",
+    "server_t12.log": "999aad9998a07e78a61d595b698f9b1a50adb36ad6ffc25c17cef6078d7a306a",
+    "server_t13.log": "5e621a073504f3ebdc347d6a4ff5817beaf51f01ac51e3fb4a02370401268aa3",
+    "server_t14.log": "42e0687a8df5421886f5952e0f98e59e81c43315f1cbb2dfaa8b8065e592a971",
+    "server_t15.log": "0e82c836453957461d3520781a1a06181aba1291186fd86e1600ff4e25992ace",
+    "server_t16.log": "a0609de650392fa4110153111f2ae902cbd88f01ab44b4d0790c31072b2b5c9e",
+    "server_t17.log": "6c4f20e9ef0a0003309979307b078a3174a189d65ce7801a685668c6b3606998",
+    "server_t18.log": "cad9c74dc5973b3048b306127af5cdbd3275e25a0a83fa4697e556f9610abf2d",
+    "server_t19.log": "5e51a7fc3fd2a7fe479a3172a4885054bc186e9621b9b9853853dc4bdf897c90",
+    "server_t20.log": "6bf220cdd599ad7c7dfc53d28ad8cd89a3cd1064074d294f8111abd445e40fd7",
+    "server_t21.log": "11f090649df71629667722a92a3082c792d529633f853051a9ce48d21e67a8b1",
+    "server_t22.log": "91c96e876be2b17ef86face5571acfe9ec4e42202bdb8944075b3930b9eff619",
+    "server_t23.log": "7926e65c83c2d6408b8d52d8dda69e6c83e6547ea81788f4a46c692e4b95f517",
+    "server_t24.log": "08fb567fe0e201d6cb38c3a0ac0ff5332d8a0dbcdf21fa28885d0913447b389f",
+    "server_t25.log": "3fd539b92786084605b553b2743e607846072f38e565c19937b6802e437c1f12",
+    "server_t26.log": "98d4749e26673359b06714c521217547135c4e428ee9c249901611c6de40f4e7",
+    "server_t27.log": "5ae0fce2bd8bfc436594c502d1dca2bcc7996760852fbd63e3e70cc2d2d09e11",
+    "server_t28.log": "8cb491c3717e8ff01a89ad55b6bffff4420f9776824c34e616aaa17ea6cfdb82",
+    "server_t29.log": "b341c9effe756cceca4612992269ce07a4ae50fee07a521714e0f973844764e9",
+    "server_t30.log": "09a260fd745f1a40b9b8d03789742916ea76d7c60d1a1b7cd19dd7268b6f64c3",
+    "server_t31.log": "a5a50007f149053c094fca31386e59ace1786e745d3acfe9a04704d6b5d15529",
+    "server_t32.log": "88b08b421a46b81f932a22cbae0923bfaa6dc19a0c138aaeb7f75d34ed59ea76",
+    "server_t33.log": "44bc6a9a7db64f9ef1d541f4137a729f12d88fe05ddc0bed27b5c3ab8289a48f",
+    "server_t34.log": "4cf32ddbf8e3a4cdfe33e5e620ecf5ce9310bc1aa12943ef22eca6e108e9f64a",
+    "server_t35.log": "1d778becc4277e56049f76a0d12c17ce197885e86530b37a95875a2dc9e5dd5c",
+    "server_t36.log": "6cd5b7956533a06cc28ce0add6f83a759af4a8c66b5d3f9dc36b8d1d47604400",
+    "server_t37.log": "002226dfab6c2a30dde3ee9c300751e0be2e310324d1922dc344d2eefa27129a",
+    "server_t38.log": "642d89a4dbe903ba022d9748698859727a3f1c559e83d61b047da34e2b0ac0df",
+    "server_t39.log": "8a3addb9f30731710273d1454d7780233f5a79eef4c125cc60c05f3123117683",
+    "server_t40.log": "f39b47536bccd39f3891ca2eb9be8f0defb771064b569f1698c24c870d45ddfd",
+    "server_t41.log": "1c33d43fbd5f9abd109f6d34a611530415ef9df1b9e67153869c1d4fcbd4c731",
+    "server_t42.log": "276047d07278c7e42b5fa20f1a8cd08adc412252c5cebb7224d42ed0e5ae382a",
+    "server_t43.log": "aec555c367725f38ef89c98f9567a46f60d2e43f87289357f98cff4766675125",
+    "server_t44.log": "b1f0e0ab5533639e5140a367e7eed74979e210c2b739853cb1bcc0cc7aa46a71",
+    "server_t45.log": "a674d62b35e0b97d99959c03dc269a319723a26079333b869481907f0f1fae7c",
+    "server_t46.log": "2caa7e29957eee1987a45f3c7224880558cb29a6b2b5d78d333dc2a1fb730721",
+    "server_t47.log": "60673549842bd579769f6b9babc5aebb8ebfde6d24151813ae1dc75f9f91d365",
+    "server_t48.log": "47b9104f084bd0bdeb08926e40354035490536f359407e6066c8bf260d5e4966",
+    "server_t49.log": "9c00132631c3fd48881e4976af25464ebdf03eb4e49d96b51089d337ef8c09fa",
+    "server_t50.log": "bcea8635614295a7bd3497fcee4f1d59a277f1559526c49a2e4cc29fcc405050",
+    "server_t51.log": "75224fbcd7f19180740e05701ef8e035705521243d0c65e7a85b1c13715371b6",
+    "server_t52.log": "c85b33ef3b530fb1ce2512d093f2761088e4607acdac3bdcfa457f525d9b1b30",
+    "server_t53.log": "d6403674efc35542d7292b3daf698f03b794d787add22adc5e366b7dd94b1f66",
+    "server_t54.log": "367f89e9f6d45d60f35a7dacc46076c466beda2fc78265f25dbfed83a0139967",
+    "server_t55.log": "15a3e6316a45b0140122c595155b53f71bd112b2c0e0ccb232d072603235ad15",
+    "servers.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vcp.log": "fcd92d936dde04c267d64330b5e54a89e8e253e913397d37ba9bb2ce697f4500"
+  },
+  "notes": [
+    "interrupted segment, finished by orchestrator.run at 2026-10-22T09:20:33+00:00"
+  ],
+  "campaign": {
+    "campaign": "e2_main",
+    "commit": "a5837dd6efda0b0bfdccdcb8abeb067c72275100",
+    "file_sha256": "0531e5d89ea1f91f3df4b006ce7567956da6bedf26580641f7c77a7f75dd2b60",
+    "first_trial": 0,
+    "run_id": "e2_main-a5837dd-0051",
+    "segment": "e2_main-a5837dd-0051-s00",
+    "summarise": true
+  },
+  "valid": true,
+  "valid_reason": "campaign segment, interrupted: 55 complete trial rows recovered from vcp.live by orchestrator.run; the run continues in its next segment"
+}

@@ -1,0 +1,7 @@
+emulator: flight_collapse_client: profile leo_narrow: a 1519 B flight takes 5063 ms at 2400 bit/s, more than RTO = 5000 ms
+emulator: flight_collapse_server: profile leo_narrow: a 8908 B flight takes 29693 ms at 2400 bit/s, more than RTO = 5000 ms
+emulator: profile leo_narrow (pass), seed 1, trial phase 120.0, serial<->udp
+profile leo_narrow, seed 1: ran 3911.304 s, ended by stopped (trial phase 120.0, 100 trial markers)
+  mcu_to_ground  total  11116  forward  10696  drop    351  oversize     68  queue full      0  crc drop      1  bytes forwarded 643000
+  ground_to_mcu  total  16935  forward  15690  drop    505  oversize      0  queue full    740  crc drop      0  bytes forwarded 3399875
+log: /home/ground/PQC_testbed/runs/e2_ground/final_e2_main-86b1a06-0070-s00/link.csv (+ link.csv.meta.json, link_trials.csv)

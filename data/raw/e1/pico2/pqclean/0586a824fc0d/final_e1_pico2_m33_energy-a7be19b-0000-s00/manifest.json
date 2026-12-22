@@ -1,0 +1,167 @@
+{
+  "manifest_version": 1,
+  "written": "2026-11-07T12:38:00-05:00",
+  "board": {
+    "name": "Raspberry Pi Pico 2 (Cortex-M33 core)",
+    "mcu": "RP2350A (two Cortex-M33F and two Hazard3 RISC-V cores; core 0 used)",
+    "id": "pico2",
+    "probe": "cmsis-dap",
+    "probe_firmware": "2.0.0",
+    "debugprobe_firmware": "1.0.1",
+    "probe_vid_pid": "2e8a:000c",
+    "probe_serial": "PROBE-1",
+    "chip_id": "0x20004927",
+    "manufacturer": "0x927",
+    "part": "0x0004",
+    "revision": "2"
+  },
+  "clock": {
+    "sysclk_hz": 20000000,
+    "note": "XOSC 12 MHz -> PLL_SYS VCO 1200 MHz (FBDIV 100), POSTDIV 6 x 5 = 40 MHz, clk_sys /2 = 20 MHz; code in SRAM (pico2.ld), clk_peri = clk_sys",
+    "measured_hz": 20002368,
+    "measured_deviation": 0.0001184113552836763,
+    "clock_check": {
+      "path": "data/raw/e1/pico2/clockcheck/20261107T173151Z_ref_fwa7be19bb2807/clockcheck.json",
+      "sha256": "8858c83c5ceb0a93bb098c7f88301b8c5124a8982ddb9cdc6a38636aec5c5804",
+      "accepted": true,
+      "max_residual_limit_s": 0.004,
+      "attempts": [
+        {
+          "attempt": 1,
+          "measured_hz": 20206737.46091186,
+          "max_residual_s": 0.12877046040363577,
+          "span_s": 8.805576189,
+          "accepted": false
+        },
+        {
+          "attempt": 2,
+          "measured_hz": 20002368.227105673,
+          "max_residual_s": 0.0022650374967806124,
+          "span_s": 8.999816018,
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "keccak": {
+    "pqclean_c": "PQClean common/fips202.c: portable C KeccakF1600 (Van Keer 'simple', 2 rounds unrolled, 64-bit lanes), contexts malloc'd"
+  },
+  "toolchain": {
+    "arm-none-eabi-gcc": "arm-none-eabi-gcc (Arm GNU Toolchain 13.3.Rel1 (Build arm-13.24)) 13.3.1 20240614",
+    "openocd": "Open On-Chip Debugger 0.12.0+dev-gacff23f (2026-09-05-14:14)",
+    "python": "3.14.4",
+    "pyserial": "3.5",
+    "ppk2-api": "0.9.2",
+    "host": "Linux 6.18.54.1-microsoft-standard-WSL2"
+  },
+  "repo": {
+    "path": "/home/user/PQC_testbed",
+    "commit": "a7be19bb280761986fcbcf6678a4fc08c667d613",
+    "dirty": false
+  },
+  "libs": {
+    "pqclean": {
+      "path": "libs/PQClean",
+      "commit": "0586a824fc0d49df0b6b6e9179d8d15d06d0974f",
+      "dirty": false
+    }
+  },
+  "flags": "-O3 -mcpu=cortex-m33 -mthumb -mfloat-abi=hard -mfpu=fpv5-sp-d16 -ffreestanding -fno-common -ffunction-sections -fdata-sections; libs -std=gnu99; link nosys.specs (full newlib)",
+  "seed": "1",
+  "iterations": "100",
+  "commands": [
+    "make -C firmware/harness BOARD=pico2 CLOCK=ref STACK_REGION=sram4_7 LIB=pqclean ITERATIONS=100 SEED=1 MSG_BYTES=59 UART=ftdi IDLE_MS=8000 FIPS202=pqclean ALGS=ML-KEM-768 ML-DSA-65",
+    "python -m orchestrator.energy --ppk2 /dev/serial/by-id/usb-Nordic_Semiconductor_PPK2_PPK2-1-if01 --vdd-mv 3300 --cfg interface/stlink.cfg --cfg target/rp2350.cfg --image build/harness/pico2-pqclean-ftdi/harness_pico2.elf --tty /dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-2-if00-port0 --baud 115200 --after '#end,' --until '\\n' --clock-hz 20002368.227105673"
+  ],
+  "images": {
+    "build/harness/pico2-pqclean-ftdi/harness_pico2.elf": "33d7026f2ac5624246194390e0bd93939eeb664cc61d408d27c423e77fd99d05"
+  },
+  "files": {
+    "attempts.csv": "bb21ba3de5c6edad068931e3691aaa6163744808ab6243674569f8bc143892f2",
+    "attempts.json": "7dea888b1753ac81ab1886936cf87d2228808fcf4f74277cca3555087ccba4d8",
+    "energy.csv": "9462bdddf40300dc672202c77b0280d24dd93b85bf90393dae10ec7624318774",
+    "energy_segments.csv": "42c080d8b1fdbafc8834bdd0d01992f1656d6d8bd145b416cd8c9d0e3611b92d",
+    "harness_pico2.elf": "33d7026f2ac5624246194390e0bd93939eeb664cc61d408d27c423e77fd99d05",
+    "harness_pico2.map": "adb356936e43640bf285401ceda6fb333d2a44dee51c95d2d04d65f9864af4ec",
+    "openocd.log": "39401c2613c04cc55b289721bd41689d175315c4d1baf2ca88e568bd47ecf2e6",
+    "ppk2.json": "778912eaded4d8365b49fc262e75b9e1cd6be50379099dbd3a6bd133e9725443",
+    "ppk2_raw.bin": "eac86a570f888cd1ab55b6a6948218c823485d51ef5279f1f9d841b31afcf90a",
+    "segment.json": "e5d000775fc0a4fb35030923df0bacefc25cc4f1ccd2a429b8d8f59e23275ebd",
+    "serial.csv": "aeacdd39f2cdae49203967d43e78bc426b2c9565c523d8aa5417b46be73614de"
+  },
+  "notes": [
+    "harness LIB=pqclean impl=pqclean_c CLOCK=ref ALGS=ML-KEM-768 ML-DSA-65 UART=ftdi; serial: UART0 GP0/GP1 via FTDI Friend #2 (/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_FTDI-2-if00-port0), 115200 8N1, text mode",
+    "capture exit status 0",
+    "e1_attempts exit 0: attempts.csv/attempts.json, ML-DSA signing attempts by host replay, signature digest checked per iteration"
+  ],
+  "campaign": {
+    "campaign": "final_e1_pico2_m33_energy",
+    "commit": "a7be19bb280761986fcbcf6678a4fc08c667d613",
+    "file_sha256": "4fe898862160265561b7f8281a1a4c7a37b4b93b484580d843b8a9a2741363ac",
+    "first_trial": 0,
+    "image_sha256": "33d7026f2ac5624246194390e0bd93939eeb664cc61d408d27c423e77fd99d05",
+    "index": 0,
+    "qualified": true,
+    "run_id": "final_e1_pico2_m33_energy-a7be19b-0000",
+    "segment": "final_e1_pico2_m33_energy-a7be19b-0000-s00",
+    "summarise": true
+  },
+  "archive_sha256": "21772b6a28c7ab339fa9f6bface8abe45b818329c1f6eb5ea26046008ccf1d6e",
+  "archive_location": [
+    "/raw-archive/e1_pico2_pqclean_0586a824fc0d_final_e1_pico2_m33_energy-a7be19b-0000-s00.tar"
+  ],
+  "energy": {
+    "idle_ma": 4.564179163782152,
+    "idle_sd_ma": 0.04113460019396095,
+    "idle_window_samples": [
+      674005,
+      874005
+    ],
+    "v_supply": 3.3,
+    "vdd_mv": 3300,
+    "sample_hz": 100000,
+    "off_ms": 500,
+    "trigger_edges": 1400,
+    "trigger_pulses": 700,
+    "samples": 19789344,
+    "lost_samples": 0,
+    "lost_samples_in_pulses": 0,
+    "join": "700 pulses joined to 700 rows",
+    "ppk2_port": "/dev/serial/by-id/usb-Nordic_Semiconductor_PPK2_PPK2-1-if01",
+    "ppk2_raw_sha256": "eac86a570f888cd1ab55b6a6948218c823485d51ef5279f1f9d841b31afcf90a",
+    "decoder": "orchestrator.energy.decode (= ppk2-api 0.9.2 get_samples)",
+    "ppk2_hw": "40007",
+    "ppk2_json": {
+      "path": "data/raw/e1/pico2/pqclean/0586a824fc0d/final_e1_pico2_m33_energy-a7be19b-0000-s00/ppk2.json",
+      "sha256": "778912eaded4d8365b49fc262e75b9e1cd6be50379099dbd3a6bd133e9725443"
+    }
+  },
+  "algs": [
+    "ML-KEM-768",
+    "ML-DSA-65"
+  ],
+  "stack_region": {
+    "region": "sram4_7",
+    "regions": [
+      "sram4_7"
+    ],
+    "stack_reserve": [
+      "0x20040000",
+      "0x20064000"
+    ],
+    "data_bss": [
+      "0x20008000",
+      "0x2000d73c"
+    ],
+    "data_bss_regions": [
+      "sram0_3"
+    ],
+    "code": [
+      "0x20000000",
+      "0x20007ff8"
+    ],
+    "code_regions": [
+      "sram0_3"
+    ]
+  }
+}
