@@ -79,7 +79,7 @@ def figure(run_id_of: Callable[[Path], str]) -> dict[str, Any]:
                 continue
             c = want[k]
             series.setdefault(str(c["comparison"]), []).append(
-                {"x": f"cell {r['cell']}, phase {r['phase']}", "y": float(r["dur_median_ratio"]),
+                {"x": _label(r["cell"], r["phase"]), "y": float(r["dur_median_ratio"]),
                  "low": float(r["dur_ratio_ci_low"]), "high": float(r["dur_ratio_ci_high"]),
                  "run_ids": [run_id_of(pp.run_dir(r["run_a"])), run_id_of(pp.run_dir(r["run_b"]))]})
     return {"id": "e2_paired_ratio", "experiment": EXP_ID, "chart": "bar", "basis": "measured",
@@ -123,6 +123,14 @@ CONFIG = {"a": "hybrid key exchange (X25519 + ML-KEM-768) with an ECDSA P-256 ce
           "b": "hybrid key exchange (X25519 + ML-KEM-768) with an ML-DSA-44 certificate",
           "f": "classical key exchange (X25519) with an ECDSA P-256 certificate"}
 PHASE = {"0": "early in the pass (phase 0)", "240": "late in the pass (phase 240)"}
+
+
+def _label(cell: str, phase: str) -> str:
+    """A point's label in the registry's names (release 1.0.1): the cell's key exchange and authentication, and the pass
+    phase."""
+    from orchestrator.bundle import CELLS, PHASES
+    k, a = CELLS[cell]
+    return f"{k} + {a.split(' (')[0].replace(' certificate', '')}, {PHASES[f'{float(phase):.1f}'][0]}"
 
 
 def _cap(t: str) -> str:

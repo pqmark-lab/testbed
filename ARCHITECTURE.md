@@ -20,7 +20,7 @@ a link model or a ground can be replaced without touching the others.
 For E2 to E4 the link emulator runs on the Raspberry Pi beside the ground server (`docs/ground.md`); the board, its
 debug probe and the power analyser stay on the bench computer.
 
-| Layer | Lives in | In release 1.0 (registry: `orchestrator/registry/`) |
+| Layer | Lives in | In release 1.0.1 (registry: `orchestrator/registry/`) |
 |---|---|---|
 | 1. Firmware | `firmware/harness/` (E1 images), `firmware/e2_client/` (E2 to E4), one directory per board | NUCLEO-L4R5ZI-P, NUCLEO-L552ZE-Q (two units), Raspberry Pi Pico 2 (Cortex-M33 and Hazard3 cores) |
 | 2. Link emulator | `emulator/`, profiles in `emulator/profiles/` | ideal, LEO narrow and broad, NB-IoT, OT serial |
@@ -78,7 +78,7 @@ station is a Raspberry Pi 4 (`docs/ground.md`).
   `data/raw/` into `data/processed/` and `docs/`; `orchestrator/index.py` builds the results index;
   `scripts/regen_reports.sh` reruns every generator (the top-level README, "How to run").
 - **The data bundle:** `orchestrator/bundle.py` writes the data bundle (schema in `release/pqmark_schema.json`) from
-  the source record `release/sources/1.0.json`.
+  the source record `release/sources/1.0.1.json`.
 
 ## Reproducibility: what "reproducible from its commit" means
 

@@ -97,9 +97,9 @@ OPERATIONS = {
 # E3's idle states (registry boards' idle_ma_*; docs/e3_report.md): how the client waits between events
 IDLE_STATES = {
     "busy": ("busy wait", "the core spins between events (no sleep)"),
-    "wfi": ("WFI sleep", "Sleep mode: the core halts on WFI, clocks running"),
+    "wfi": ("Light sleep (WFI)", "Sleep mode: the core halts on WFI, clocks running"),
     "stop1": ("Stop 1", "STM32L5 Stop 1 between events; the USART's HSI16 kept running (HSIKERON) to wake on a frame"),
-    "stop1lp": ("Stop 1, HSI16 on demand", "Stop 1 with the USART's HSI16 started on demand; the ground sends a 20 ms wake preamble"),
+    "stop1lp": ("Stop 1, UART clock on demand (HSI16)", "Stop 1 with the USART's HSI16 started on demand; the ground sends a 20 ms wake preamble"),
 }
 # the project, 2026-11-12 (from the site's UX review): names for the last raw values, a classification per cell
 # (a category, nothing that ranks), and the "unqualified" note explained.
@@ -120,7 +120,7 @@ VERIFIER_INFO = {"ecdsa": ("ECDSA P-256", "classical signature, 64-byte signatur
                  "lms": ("LMS", "stateful hash-based signature (LMS L1 H10 W8)"),
                  "mldsa44": ("ML-DSA-44", "lattice signature (FIPS 204)"),
                  "mldsa44_extmu": ("ML-DSA-44, external μ", "ML-DSA-44 hashing the image while it arrives"),
-                 "slhdsa128s": ("SLH-DSA-128s", "stateless hash-based signature (SLH-DSA-SHAKE-128s, FIPS 205)")}
+                 "slhdsa128s": ("SLH-DSA-SHAKE-128s", "stateless hash-based signature (SLH-DSA-SHAKE-128s, FIPS 205)")}
 PHASES = {"restart": ("start of the profile", "each trial starts the link profile over (phase 0); the profiles without "
                                              "a pass do not change over time"),
           "0.0": ("0 s into the pass", "every trial starts at the beginning of the satellite pass"),
@@ -131,10 +131,23 @@ CONDITIONS = {"single pass": ("one pass", "the whole delivery within one link co
               "phase 240 + 2nd pass after 40 s (new session after loss of signal)":
                   ("two passes, 40 s apart", "from 240 s into one pass, then a second pass 40 s after loss of signal; "
                                              "a new session resumes the delivery")}
+# The E2 rows a note explains by their link profile and pass phase (release 1.0.1; the note rests on the released
+# link.csv and e2.csv of the eight leo_broad runs 240 s into the pass)
+BURST_NOTE = "burst-leo_broad-240"
+PHASE_NOTES = {("leo_broad", "240.0"): BURST_NOTE}
 NOTES = {"unqualified": ("unqualified at measurement",
                          "the row's own library and implementation, board, server or ground was not yet qualified "
                          "(docs/ONBOARDING.md) in the testbed's registry at the commit its run was built from. "
-                         "Measured the same way as every other row.")}
+                         "Measured the same way as every other row."),
+         # release 1.0.1: the leo_broad rows 240 s into the pass
+         BURST_NOTE: ("Trials start inside the pass's loss burst",
+                      "At this point of the pass every trial starts inside the profile's short loss burst, and each "
+                      "trial's losses are seeded. Every configuration therefore loses its first ClientHello in the same "
+                      "trials and waits for the retransmission timer. Whether the server's first reply also meets the "
+                      "burst decides the median: for the hybrid key exchange with a certificate it leaves just after "
+                      "the burst ends; for the other configurations it leaves while the burst is still on, so more of "
+                      "their trials wait for the timer. The difference is timing against the burst, not the cost of the "
+                      "key exchange (see the finding \"A seeded link fixes the loss draws, not which packet is lost\").")}
 # The handshake cells, as firmware/e2_client/e2_cells.c defines them: (key exchange, authentication)
 CELLS = {"a": ("X25519MLKEM768", "ECDSA P-256 certificate"), "b": ("X25519MLKEM768", "ML-DSA-44 certificate"),
          "c": ("X25519MLKEM768", "ML-DSA-65 certificate"), "d": ("ML-KEM-768", "ECDSA P-256 certificate"),
@@ -492,10 +505,10 @@ E2_RESULT = {"hs_fail": "the handshake failed", "app_timeout": "the handshake co
               "exchange timed out"}
 
 
-E2_WHY = {"hs_fail": "The same trials fail identically in the earlier E2 campaign: deterministic in their seeds "
-                     "(docs/e2_report.md, the final campaign's failures).",
-          "app_timeout": "The same seed succeeded in the earlier E2 campaign; the faster ground moved the seeded losses onto the "
-                         "echo (docs/e2_report.md, the final campaign's failures)."}
+E2_WHY = {"hs_fail": "The same trials fail identically in the earlier handshake campaign: deterministic in their seeds "
+                     "(the handshake report, `docs/e2_report.md`).",
+          "app_timeout": "The same seed succeeded in the earlier handshake campaign; the faster ground moved the seeded losses "
+                         "onto the echo (the handshake report, `docs/e2_report.md`)."}
 
 
 def e2_failures(run_id: str) -> list[tuple[int, int, str]]:
@@ -536,7 +549,8 @@ def e2_rows() -> list[dict]:
                                   "flights": num(g["flights"]), "bytes_up": num(g["bytes_up"]),
                                   "bytes_down": num(g["bytes_down"]), "retransmissions": num(g["retransmissions"]),
                                   "trials": num(g["trials"]), "completed": num(g["ok"])},
-                     "note": (f"failures-{g['run_id']}" if g["ok"] != g["trials"] else None) or row_note(g["run_id"], [("libraries", "wolfssl", "impls", g["crypto"]),
+                     "note": (f"failures-{g['run_id']}" if g["ok"] != g["trials"] else None)
+                     or PHASE_NOTES.get((g["profile"], g["trial_phase"])) or row_note(g["run_id"], [("libraries", "wolfssl", "impls", g["crypto"]),
                                                     ("boards", g["board"]),
                                                     ("servers", E2_SERVER_ENTRY.get(g["server_impl"], g["server_impl"])),
                                                     ("grounds", g.get("ground") or GROUND)])})
@@ -1003,7 +1017,7 @@ def _e3_pair(metric: str, a_idle_campaign: str) -> dict[str, str]:
 
 IDLE_ORDER = ["busy", "wfi", "stop1", "stop1lp"]
 VERIFIERS = {"ecdsa": "ECDSA P-256", "lms": "LMS", "mldsa44": "ML-DSA-44", "mldsa44_extmu": "ML-DSA-44, external μ",
-             "slhdsa128s": "SLH-DSA-128s"}
+             "slhdsa128s": "SLH-DSA-SHAKE-128s"}
 IDLE_NAME = {k: v[0] for k, v in IDLE_STATES.items()}
 
 
@@ -1015,7 +1029,7 @@ def figures() -> list[dict]:
     pts = [{"x": cname[r["dimensions"]["cell"]], "y": r["measures"]["handshake_ms"], "run_ids": [r["run_id"]]}
            for r in sorted(e2, key=lambda r: r["dimensions"]["cell"])]
     figs.append({"id": "e2_ideal_handshake", "experiment": "E2", "chart": "bar", "basis": "measured",
-                 "caption": "Handshake time per cell on the ideal link (median of 100 completed handshakes).",
+                 "caption": "Handshake time per configuration on the ideal link (median of 100 completed handshakes).",
                  "x_axis": {"label": "Cell", "unit": None}, "y_axis": {"label": "Handshake time", "unit": "ms"},
                  "series": [{"label": "wolfSSL DTLS 1.3 client", "basis": "measured", "library": "wolfssl",
                              "points": pts}]})
@@ -1025,13 +1039,13 @@ def figures() -> list[dict]:
           if r["dimensions"]["cell"] == "a" and r["dimensions"]["link_profile"] == "ideal"
           and r["dimensions"]["crypto"] == "asm"}
     figs.append({"id": "e3_idle_power", "experiment": "E3", "chart": "bar", "basis": "measured",
-                 "caption": "Idle power per idle state (cell a, ideal link, 3.3 V).",
+                 "caption": "Idle power per idle state (X25519MLKEM768 + ECDSA P-256, ideal link, 3.3 V).",
                  "x_axis": {"label": "Idle state", "unit": None}, "y_axis": {"label": "Idle power", "unit": "mW"},
                  "series": [{"label": "L552, wolfSSL client", "basis": "measured",
                              "points": [{"x": IDLE_NAME[i], "y": e3[i]["measures"]["idle_mw"], "run_ids": [e3[i]["run_id"]]}
                                         for i in IDLE_ORDER]}]})
     figs.append({"id": "e3_handshake_share", "experiment": "E3", "chart": "bar", "basis": "measured",
-                 "caption": "The handshake's share of a 15-minute pass's energy, per idle state (cell a, ideal link): "
+                 "caption": "The handshake's share of a 15-minute pass's energy, per idle state (X25519MLKEM768 + ECDSA P-256, ideal link): "
                             "it rises as idle power falls.",
                  "x_axis": {"label": "Idle state", "unit": None}, "y_axis": {"label": "Handshake share", "unit": "%"},
                  "series": [{"label": "L552, wolfSSL client", "basis": "measured",
@@ -1048,7 +1062,8 @@ def figures() -> list[dict]:
             "points": [{"x": VERIFIERS[a["scheme"]], "y": round(100 * int(a["delivered"]) / int(a["trials"]), 1),
                         "run_ids": [_rid(a["run"])]} for a in two]}]
     figs.append({"id": "e4_leo_narrow_delivered", "experiment": "E4", "chart": "bar", "basis": "measured",
-                 "caption": "Firmware images delivered and verified on leo_narrow (phase 240), per verifier: one pass, "
+                 "caption": "Firmware images delivered and verified on the narrowband LEO pass, starting 240 s into the pass, "
+                            "per verifier: one pass, "
                             "and with a second pass 40 s after loss of signal.",
                  "x_axis": {"label": "Verifier", "unit": None}, "y_axis": {"label": "Delivered", "unit": "%"},
                  "series": ser})
@@ -1072,17 +1087,17 @@ def findings() -> list[dict]:
     f.append({"id": "handshake_share_by_idle_state",
               "title": "The handshake's share of a pass rises as idle power falls",
               "text": (f"Over a 15-minute pass on the L552 the handshake is {share['busy']:.3f} % of the energy when the "
-                       f"device busy-waits, {share['wfi']:.3f} % in light sleep, {share['stop1']:.2f} % in Stop 1 and "
-                       f"{share['stop1lp']:.2f} % in Stop 1 with the UART clock on demand. Idle dominates in every "
+                       f"device is in busy wait, {share['wfi']:.3f} % in light sleep, {share['stop1']:.2f} % in Stop 1 and "
+                       f"{share['stop1lp']:.2f} % in Stop 1, UART clock on demand. Idle dominates in every "
                        "state, but the cheaper the idle, the more the handshake counts.\n\n"
-                       f"Energy per pass: {pw['busy']:,.0f} mJ busy, {pw['wfi']:,.0f} mJ light sleep, "
-                       f"{pw['stop1']:,.0f} mJ Stop 1, {pw['stop1lp']:,.0f} mJ Stop 1 with the UART clock on demand "
-                       "(cell a, ideal link, one handshake, one key update and an echo every 10 s)."),
+                       f"Energy per pass: {pw['busy']:,.0f} mJ busy wait, {pw['wfi']:,.0f} mJ light sleep, "
+                       f"{pw['stop1']:,.0f} mJ Stop 1, {pw['stop1lp']:,.0f} mJ Stop 1, UART clock on demand "
+                       "(X25519MLKEM768 + ECDSA P-256, ideal link, one handshake, one key update and an echo every 10 s)."),
               "design_rule": "State the handshake's cost per idle state, never as one bound for all.",
               "evidence": {"run_ids": e3runs, "figure_ids": ["e3_handshake_share", "e3_idle_power"]}})
     f.append({"id": "deep_idle_wake_cost",
-              "title": "The deepest idle state costs time and energy at every wake, and still wins over a pass",
-              "text": (f"Against Stop 1 on the same 30 seeds, the variant that starts the UART clock on demand adds "
+              "title": "The deepest idle state tested costs time and energy at every wake, and still wins over a pass",
+              "text": (f"Against Stop 1 on the same 30 seeds, Stop 1, UART clock on demand (HSI16), adds "
                        f"{float(hs_ms['median_diff']):.1f} ms and {float(hs_mj['median_diff']):.3f} mJ to every "
                        f"handshake (longer in {int(hs_ms['n']) - int(hs_ms['b_lower'])} of {hs_ms['n']} pairs). Its lower idle current repays "
                        f"that many times over a pass: {pw['stop1lp']:,.0f} mJ against {pw['stop1']:,.0f} mJ."),
@@ -1117,11 +1132,11 @@ def findings() -> list[dict]:
               "evidence": {"run_ids": sorted({_rid(a["run"]) for a in ideal}), "figure_ids": []}})
     f.append({"id": "ideal_link_three_effects",
               "title": "The final campaign's handshakes are faster for three measured reasons",
-              "text": ("On the ideal link the final campaign's handshakes are 51 to 85 ms faster than the earlier E2 "
+              "text": ("On the ideal link the final campaign's handshakes are 51 to 85 ms faster than the earlier handshake "
                        "campaign's. Three effects, each measured in its own paired check, account for it: the client's "
                        "stack in the faster memory region, the ground station moved to its own computer, and the "
                        "serial adapter's 1 ms latency setting. For a small and a large handshake they sum to within "
-                       "0.7 ms of what was observed (the E2 report)."),
+                       "0.7 ms of what was observed (the handshake report, `docs/e2_report.md`)."),
               "evidence": {"run_ids": sorted({rid2(c, "ideal", "restart") for c in "ah"}),
                            "figure_ids": ["e2_ideal_handshake"]}})
     f.append({"id": "seeded_links_move_losses",

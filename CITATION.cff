@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this dataset or its code, please cite it as below."
 title: "PQMark Dataset: post-quantum cryptography on constrained microcontrollers over emulated satellite, IoT and industrial links"
-version: "1.0"
+version: "1.0.1"
 date-released: "2026-12-22"
 type: dataset
 authors:
@@ -15,11 +15,11 @@ authors:
     orcid: "https://orcid.org/0000-0002-4193-6062"
 license: CC-BY-4.0
 repository-code: "https://github.com/pqmark-lab/testbed"
-doi: 10.5281/zenodo.25175173
+doi: 10.5281/zenodo.25531425
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.25175173
-    description: "The data and code of release 1.0 (https://doi.org/10.5281/zenodo.25175173)"
+    value: 10.5281/zenodo.25531425
+    description: "The data and code of release 1.0.1 (https://doi.org/10.5281/zenodo.25531425)"
 keywords:
   - post-quantum cryptography
   - ML-KEM

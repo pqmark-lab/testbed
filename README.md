@@ -1,10 +1,15 @@
-# PQMark Testbed, release 1.0
+# PQMark Testbed, release 1.0.1
 
 Hardware-in-the-loop measurements of post-quantum cryptography (ML-KEM, ML-DSA, SLH-DSA, LMS) on constrained
 microcontrollers, over emulated satellite, IoT and industrial links. This repository is the code, the recorded runs
-and the commands that regenerate every table, report and figure of release 1.0 from those runs.
+and the commands that regenerate every table, report and figure of release 1.0.1 from those runs.
 
-## What release 1.0 contains
+**Release 1.0.1** corrects names and wording in the data bundle and the documentation, and adds one note. No measurement
+or run changed from release 1.0 (tag `v1.0`, DOI [10.5281/zenodo.25175173](https://doi.org/10.5281/zenodo.25175173)),
+which stays available; under `data/`, the only difference is the title line of `data/raw/NOTICE`. The results can be
+browsed at [pqmark.org](https://pqmark.org).
+
+## What release 1.0.1 contains
 
 | experiment | what it measures | boards | runs |
 | --- | --- | --- | --: |
@@ -44,7 +49,7 @@ The tree and the counts below are listed file by file in [`EXPORT_CHANGES.md`](E
 - **The PPK2 sample captures** (`ppk2_raw.bin`, from 7 MB to over 700 MB per run) are not in the repository. Their SHA-256 is
   in each run's manifest; the energies computed from them (`e2_energy.csv`, `e3_segments.csv` and the E1 energy
   rows) are.
-- **Runs, libraries and boards not in release 1.0** are not here, and nor are the development history, notes and
+- **Runs, libraries and boards not in release 1.0.1** are not here, and nor are the development history, notes and
   drafts. Commit identifiers are explained below.
 
 **Code for other libraries and boards.** The source keeps build options and code paths for libraries and boards that
@@ -62,9 +67,10 @@ recorded: `data/raw/EXPORT_SHA256SUMS.tsv` gives both hashes for each (`data/raw
 
 **Commit identifiers** in the run manifests and in the data bundle (`testbed_commit`; a manifest's `repo.commit` and
 `campaign.commit`) refer to the development history, which is not published. The published source for all of them
-is the release tag `v1.0`; [`release/sources/1.0.json`](release/sources/1.0.json) records the development commit the
-bundle was built from beside that tag, a manifest's `campaign.file_sha256` is that of the campaign file as it stood at
-its run's commit, and the library commits (`libs.<name>.commit`) are those of the libraries' own repositories.
+is the release tag `v1.0.1` (`v1.0` for release 1.0); [`release/sources/1.0.1.json`](release/sources/1.0.1.json)
+records the development commit the bundle was built from beside that tag, a manifest's `campaign.file_sha256` is
+that of the campaign file as it stood at its run's commit, and the library commits (`libs.<name>.commit`) are those
+of the libraries' own repositories.
 
 **Run identifiers** (the run directory names) are data and are kept as recorded: campaign names are historical labels
 and carry no meaning beyond identifying the campaign.
@@ -84,7 +90,7 @@ from this release's runs. They ship as recorded:
 ## Clone and set up
 
 ```sh
-git clone --recurse-submodules <url> pqmark-testbed
+git clone --recurse-submodules https://github.com/pqmark-lab/testbed.git pqmark-testbed
 cd pqmark-testbed
 python3 -m venv .venv          # Python 3.12 to 3.14
 .venv/bin/pip install -r requirements.txt
@@ -94,7 +100,7 @@ The libraries are git submodules under `libs/`, pinned at the commits listed in 
 modified. `libs/pico-sdk`'s own submodules are not needed: `git submodule update --init libs/pico-sdk` without
 `--recursive` skips them. Starting from the archive of this release instead of a clone (it has no `.git` directory
 and no library files), fetch each library into `libs/<name>/` from the repository `.gitmodules` names, at the commit
-that [`release/sources/1.0.json`](release/sources/1.0.json) lists under `submodules`.
+that [`release/sources/1.0.1.json`](release/sources/1.0.1.json) lists under `submodules`.
 
 Toolchains (pinned in `orchestrator/registry/toolchains.yaml`, release and archive SHA-256):
 - Arm GNU Toolchain 13.3.Rel1 (`arm-none-eabi`), in `/opt/arm-gnu-toolchain-13.3.rel1`: every Cortex-M image;
@@ -137,7 +143,7 @@ released E2 runs' link captures, whether the server answered a fragmented second
 **The data bundle** (every result row, with its run, seed and firmware hashes):
 
 ```sh
-.venv/bin/python -m orchestrator.bundle runs/bundle --source release/sources/1.0.json
+.venv/bin/python -m orchestrator.bundle runs/bundle --source release/sources/1.0.1.json
 ```
 
 **The paper's host reproductions** (about 25 minutes, no hardware):
@@ -181,6 +187,6 @@ with its manifest.
 ## How to cite
 
 N. Quadar and A. Chehri, "PQMark Dataset: post-quantum cryptography on constrained microcontrollers over emulated
-satellite, IoT and industrial links", version 1.0, Zenodo, 2026. https://doi.org/10.5281/zenodo.25175173
+satellite, IoT and industrial links", version 1.0.1, Zenodo, 2026. https://doi.org/10.5281/zenodo.25531425
 
 [`CITATION.cff`](CITATION.cff) has the same reference in machine-readable form. It covers the data and the code.

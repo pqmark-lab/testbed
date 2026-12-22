@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 from pathlib import Path
 
@@ -120,7 +121,12 @@ def test_row_note_follows_the_registry_at_the_runs_commit() -> None:
         parts = [("libraries", d["library"], "impls", d["implementation"]), ("boards", d["board"])]
         assert (r.get("note") == "unqualified") == bool(b.unqualified_at(b.run_commit(r["run_id"]), parts))
     assert not [r for r in e1 if r.get("note")]  # every component qualified at its run, today
-    assert all(r["note"].startswith("failures-") for r in b.e2_rows() if r.get("note"))  # N6's notes only
+    e2 = b.e2_rows()
+    assert all(r["note"].startswith("failures-") or r["note"] in b.PHASE_NOTES.values() for r in e2 if r.get("note"))
+    # the failure notes, and (release 1.0.1) the burst note on every leo_broad row 240 s into the pass that has no failure
+    burst = [r for r in e2 if r.get("note") == b.BURST_NOTE]
+    assert len(burst) == 8 and all((r["dimensions"]["link_profile"], r["dimensions"]["pass_phase"])
+                                   == ("leo_broad", "240.0") for r in burst)
 
 
 def test_a_row_unqualified_at_its_commit_carries_the_note(monkeypatch) -> None:
@@ -314,3 +320,26 @@ def test_the_manifest_base_url_is_a_parameter(tmp_path) -> None:
     bundle.build(tmp_path, "final-2026-11-07-complete-2", base_url="https://example.invalid/blob/{tag}/")
     b = json.loads((tmp_path / "bundle.json").read_text())
     assert b["source"]["manifest_base_url"] == "https://example.invalid/blob/final-2026-11-07-complete-2/"
+
+
+def test_readme_bundle_command_names_this_release() -> None:
+    """The README's bundle command rebuilds this release's bundle: the source record it names has options.release equal
+    to CITATION.cff's version (release 1.0.1: a command left at 1.0.json built a bundle that was neither release's)."""
+    version = re.search(r'^version: "([^"]+)"$', (bundle.ROOT / "CITATION.cff").read_text(), re.M).group(1)
+    readmes = [bundle.ROOT / "README.md", bundle.ROOT / "release" / "export" / "release_files" / "README.md"]
+    named = [m for f in readmes if f.exists()
+             for m in re.findall(r"-m orchestrator\.bundle \S+ --source (release/sources/\S+\.json)", f.read_text())]
+    assert named, "no bundle command in the README"
+    for src in named:
+        assert json.loads((bundle.ROOT / src).read_text())["options"]["release"] == version, src
+
+
+def test_release_titles_name_this_release() -> None:
+    """The titles that name the release (README line 1, NOTICE line 1) carry CITATION.cff's version (release 1.0.1:
+    NOTICE's title was left at 1.0). In the development tree they are the release's own files under release_files/."""
+    version = re.search(r'^version: "([^"]+)"$', (bundle.ROOT / "CITATION.cff").read_text(), re.M).group(1)
+    overlay = bundle.ROOT / "release" / "export" / "release_files"
+    base = overlay if overlay.is_dir() else bundle.ROOT
+    for name, prefix in (("README.md", "# PQMark Testbed, release "), ("NOTICE", "PQMark Testbed, release ")):
+        first = (base / name).read_text().split("\n", 1)[0]
+        assert first == prefix + version, (name, first)

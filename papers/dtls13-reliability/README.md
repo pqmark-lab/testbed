@@ -4,8 +4,8 @@ This folder maps every result number of the paper, as submitted on 19 December 2
 states it, the runs behind it and the generator that writes the file. Every file named here is regenerated from
 `data/raw` by the commands in the top-level README ("How to run"), except the recorded inputs listed below.
 
-The paper, "Beyond Packet Counts: How DTLS 1.3 Reliability Mechanisms Fail Under Post-Quantum Handshakes on Narrow Satellite Links", is submitted and not yet published. It cites this release as its dataset: DOI
-10.5281/zenodo.25175173 (https://doi.org/10.5281/zenodo.25175173).
+The paper, "Beyond Packet Counts: How DTLS 1.3 Reliability Mechanisms Fail Under Post-Quantum Handshakes on Narrow Satellite Links", is submitted and not yet published. It cites release 1.0 as its dataset: DOI
+10.5281/zenodo.25175173 (https://doi.org/10.5281/zenodo.25175173). Every number it maps is identical in release 1.0.1.
 
 Where the paper refers to "the dataset documentation", it means [`DOCUMENTATION.md`](DOCUMENTATION.md) in this folder:
 the stack's implementation details, the link model and experimental details, the disclosure record, the artifact
@@ -173,7 +173,7 @@ a file that states them.
 | 5.5 | 90 to 95% | – | – | – | setting |
 | 5.5 | three | `data/processed/e2/late_server.csv`, `data/processed/e2/e2_link.csv` | final_e2_main-86b1a06-0019 | `orchestrator/e2_late_server.py; orchestrator/e2_link.py` | exact |
 | Responsible disclosure | #12022, 5 November 2026; #12136, 15 November 2026; pull requests #12205 and #12224; 1 December 2026 (1732ec31); 9 December 2026 (245f21d) | [`DOCUMENTATION.md`](DOCUMENTATION.md), section 3; `docs/wolfssl_ack_loop.md` (#12022); `docs/wolfssl_hrr_loss.md` (#12136) | – | – | record |
-| Data availability | 10.5281/zenodo.25175173; CC BY 4.0; Apache-2.0 | `README.md` (Licence; How to cite); `CITATION.cff` | – | – | record |
+| Data availability | 10.5281/zenodo.25175173; CC BY 4.0; Apache-2.0 | `README.md` (the top paragraph; Licence); `release/sources/1.0.json` (`options.dataset_doi`) | – | – | record |
 
 ## The documentation file
 
