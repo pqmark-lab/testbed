@@ -54,22 +54,74 @@ def test_the_figure_points_sit_in_their_intervals_and_cite_both_runs():
 
 
 def test_the_findings_numbers_are_the_csvs():
-    """The decision of 2026-12-09 09:00 ET, ruling 1: the four findings, their numbers equal paper1_pairs.csv's, the cells
-    named in words, design_rule None, each citing the ratio figure."""
+    """The decision of 2026-12-09 09:00 ET, ruling 1, and release 1.0.2 (the decision of 2026-12-25): two
+    findings, their numbers equal paper1_pairs.csv's and paper1_hrr.csv's, the configurations in the bundle's names,
+    design_rule None, each citing the ratio figure; the window and RTO findings stay off."""
     fs = bp.findings(_rid)
-    assert [f["id"] for f in fs] == ["e2p_rate_limit_shortens", "e2p_window_with_limit", "e2p_cookie", "e2p_rto"]
+    assert [f["id"] for f in fs] == ["e2p_rate_limit_shortens", "e2p_cookie"]
     R = bp._csv_rows()
     for f in fs:
         assert f["design_rule"] is None and f["evidence"]["figure_ids"] == ["e2_paired_ratio"] and f["evidence"]["run_ids"]
-        assert "cell a" not in f["text"] and "cell b" not in f["text"] and "cell f" not in f["text"]
+        assert "cell a" not in f["text"] and "cell b" not in f["text"] and "phase 240" not in f["text"]
         assert f["comparison"] == bp.COMPARISON
+        assert len(f["text"].split("\n\n")) in (2, 3) and f["text"].split("\n\n")[-1].startswith("Reported to wolfSSL")
     b240 = R[("B1", "rate limit off -> on, window 3", "b", "240")]
     t = fs[0]["text"]
     assert f"{float(b240['dur_median_ratio']):.3f} (95 % interval {float(b240['dur_ratio_ci_low']):.3f}–" in t
     assert f"the {b240['hs_b_only']} handshakes that failed" in t
+    assert t.startswith("On the narrowband LEO pass, with X25519MLKEM768 + ML-DSA-44, ")
     k3 = R[("B3", "cookie off -> on (the lost HelloRetryRequest)", "a", "0")]
-    assert f"exact McNemar p {k3['hs_in_step_mcnemar_p']})" in fs[2]["text"] and k3["hs_mcnemar_p"] not in fs[2]["text"]
-    assert fs[2]["text"].startswith("With the server's cookie exchange on")
+    c = fs[1]["text"]
+    assert f"exact McNemar p {k3['hs_in_step_mcnemar_p']})" in c and k3["hs_mcnemar_p"] not in c
+    assert f"Over the {k3['hs_in_step_pairs']} pairs where neither trial was late" in c
+    assert c.startswith("On the narrowband LEO pass, 0 s into the pass, with X25519MLKEM768 + ECDSA P-256")
+
+
+def test_the_cookie_finding_counts_are_paper1_hrr():
+    """Release 1.0.2: the first paragraph leads with the HelloRetryRequest's fate, counted from the released per-trial
+    file it names (the ruling: the file named in the text, evidence takes run and figure ids only)."""
+    import csv
+    from orchestrator import paper1_hrr
+    rows = list(csv.DictReader(paper1_hrr.OUT_CSV.open(newline="")))
+    c = bp.findings(_rid)[1]["text"].split("\n\n")[0]
+    assert "`data/processed/e2/paper1_hrr.csv`" in c and paper1_hrr.OUT_CSV.relative_to(ROOT).as_posix() in c
+    for arm, words in (("off", "without the cookie exchange it was lost in {lost} of {n} trials"),
+                       ("on", "with it, it was lost in {lost} of {n} trials")):
+        ot = [r for r in rows if r["cookie"] == arm and r["late"] == "0"]
+        assert words.format(lost=sum(r["hrr"] == "drop" for r in ot), n=len(ot)) in c, arm
+
+
+def test_the_wolfssl_pin_is_the_released_one():
+    """The finding's pin is libs/wolfssl in the source record of the data it carries (release 1.0.1's, 5.9.4)."""
+    rec = json.loads((ROOT / "release/sources/1.0.1.json").read_text())
+    assert rec["submodules"]["libs/wolfssl"].startswith(bp.PIN)
+    for f in bp.findings(_rid):
+        assert f"(pin `{bp.PIN}`)" in f["text"] and bp.WOLFSSL[f["id"]][4] in f["text"]
+
+
+def _largest_difference_ms(a: dict, b: dict) -> tuple[float, int]:
+    """The largest |A - B| handshake time (ms) over the pairs whose durations the statistic uses (both completed,
+    neither late), read from the runs' per-trial e2.csv at their recorded precision; and the number of such pairs."""
+    keep = [t for t in a.keys() & b.keys() if a[t]["hs_result"] == b[t]["hs_result"] == "ok"
+            and not a[t]["late"] and not b[t]["late"] and a[t]["handshake_s"] is not None and b[t]["handshake_s"] is not None]
+    return max((abs(a[t]["handshake_s"] - b[t]["handshake_s"]) * 1e3 for t in keep), default=0.0), len(keep)
+
+
+def test_less_than_3_ms_holds_in_every_pair():
+    """Release 1.0.2 (a review: one pair differs by 2.471 ms in e2.csv, 2 ms in the bundle's rounded rows): the fixed
+    words "differ by less than 3 ms" of e2p_rate_limit_shortens hold for every pair of the ECDSA P-256, 240 s comparison."""
+    r = bp._csv_rows()[("B1", "rate limit off -> on, window 3", "a", "240")]
+    text = bp.findings(_rid)[0]["text"]
+    assert "differ by less than 3 ms" in text
+    worst, n = _largest_difference_ms(e2_pair.trials([bp.pp.run_dir(r["run_a"])]), e2_pair.trials([bp.pp.run_dir(r["run_b"])]))
+    assert n == int(r["dur_pairs"]) and worst < 3.0, (worst, n)
+
+
+def test_the_3_ms_bound_fails_when_a_pair_reaches_it():
+    t = lambda s: {"hs_result": "ok", "late": False, "handshake_s": s}
+    assert _largest_difference_ms({1: t(3.5106), 2: t(1.0)}, {1: t(3.5130), 2: t(1.0)})[0] < 3.0
+    assert _largest_difference_ms({1: t(3.5100), 2: t(1.0)}, {1: t(3.5130), 2: t(1.0)})[0] >= 3.0 - 1e-9
+    assert _largest_difference_ms({1: t(3.5100)}, {1: {**t(9.9), "late": True}}) == (0.0, 0)
 
 
 def test_the_findings_keep_the_algorithm_names_case():

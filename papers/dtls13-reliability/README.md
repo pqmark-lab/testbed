@@ -173,7 +173,7 @@ a file that states them.
 | 5.5 | 90 to 95% | – | – | – | setting |
 | 5.5 | three | `data/processed/e2/late_server.csv`, `data/processed/e2/e2_link.csv` | final_e2_main-86b1a06-0019 | `orchestrator/e2_late_server.py; orchestrator/e2_link.py` | exact |
 | Responsible disclosure | #12022, 5 November 2026; #12136, 15 November 2026; pull requests #12205 and #12224; 1 December 2026 (1732ec31); 9 December 2026 (245f21d) | [`DOCUMENTATION.md`](DOCUMENTATION.md), section 3; `docs/wolfssl_ack_loop.md` (#12022); `docs/wolfssl_hrr_loss.md` (#12136) | – | – | record |
-| Data availability | 10.5281/zenodo.25175173; CC BY 4.0; Apache-2.0 | `README.md` (the top paragraph; Licence); `release/sources/1.0.json` (`options.dataset_doi`) | – | – | record |
+| Data availability | 10.5281/zenodo.25175173; CC BY 4.0; Apache-2.0 | `README.md` (Releases; Licence); `release/sources/1.0.json` (`options.dataset_doi`) | – | – | record |
 
 ## The documentation file
 

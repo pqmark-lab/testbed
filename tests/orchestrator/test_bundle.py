@@ -335,11 +335,15 @@ def test_readme_bundle_command_names_this_release() -> None:
 
 
 def test_release_titles_name_this_release() -> None:
-    """The titles that name the release (README line 1, NOTICE line 1) carry CITATION.cff's version (release 1.0.1:
-    NOTICE's title was left at 1.0). In the development tree they are the release's own files under release_files/."""
+    """The README's title carries CITATION.cff's version (release 1.0.1: NOTICE's title was left at 1.0); NOTICE's title
+    names no version (release 1.0.2: data/raw/NOTICE is its copy, so a version there would change data/ in every
+    patch release). In the development tree they are the release's own files under release_files/."""
     version = re.search(r'^version: "([^"]+)"$', (bundle.ROOT / "CITATION.cff").read_text(), re.M).group(1)
     overlay = bundle.ROOT / "release" / "export" / "release_files"
     base = overlay if overlay.is_dir() else bundle.ROOT
-    for name, prefix in (("README.md", "# PQMark Testbed, release "), ("NOTICE", "PQMark Testbed, release ")):
-        first = (base / name).read_text().split("\n", 1)[0]
-        assert first == prefix + version, (name, first)
+    first = (base / "README.md").read_text().split("\n", 1)[0]
+    assert first == "# PQMark Testbed, release " + version, first
+    if overlay.is_dir():  # the development tree's own NOTICE is the development title; the release's is version-free
+        assert (overlay / "NOTICE").read_text().split("\n", 1)[0] == "PQMark Testbed"
+    else:
+        assert (base / "NOTICE").read_text().split("\n", 1)[0] == "PQMark Testbed"
